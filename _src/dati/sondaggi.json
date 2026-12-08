@@ -1,0 +1,179 @@
+{
+ "nota_legge": "Dal quindicesimo giorno prima del voto la legge vieta di pubblicare sondaggi (L. 28/2000, art. 8): li abbiamo tolti da tutto il sito.",
+ "in_breve": [
+  "<b>Due rilevazioni, due quadri diversi sul sindaco.</b> Per Piepoli (maggio 2026) il 78% dà un giudizio negativo su Rapinese e il 68% vuole cambiare amministrazione. Per LAB21 (per Affaritaliani, 1–12 novembre 2026, 600 interviste per città) il gradimento è al 51,5%, 62° su 83 sindaci. [[sondaggio-piepoli|il-sondaggio-etv|indice-di-gradimento]]",
+  "<b>Il primo problema è il traffico.</b> Lo indica il 60%, seguito da viabilità e parcheggi; lo stadio il 7%. [[sondaggio-piepoli]]"
+ ],
+ "rilevazioni": [
+  {
+   "id": "piepoli",
+   "titolo": "Istituto Piepoli per EspansioneTv",
+   "scheda": [
+    [
+     "Istituto",
+     "Istituto Piepoli"
+    ],
+    [
+     "Committente",
+     "EspansioneTv"
+    ],
+    [
+     "Date",
+     "19–25 maggio 2026"
+    ],
+    [
+     "Campione",
+     "600 residenti di Como"
+    ],
+    [
+     "Margine",
+     "circa ±4 punti: calcolo standard al 95% su 600 interviste. Le testate non riportano metodo e margine d'errore."
+    ],
+    [
+     "Nota informativa",
+     "non risulta pubblicata sul sito ufficiale <a href=\"https://www.sondaggipoliticoelettorali.it\" rel=\"noopener\">sondaggipoliticoelettorali.it</a> (verifica dell'8 dicembre 2026)."
+    ]
+   ],
+   "fonti": "[[sondaggio-piepoli|il-sondaggio-etv]]"
+  },
+  {
+   "id": "lab21",
+   "titolo": "LAB21 per Affaritaliani",
+   "scheda": [
+    [
+     "Istituto",
+     "LAB21"
+    ],
+    [
+     "Committente",
+     "Affaritaliani"
+    ],
+    [
+     "Date",
+     "1–12 novembre 2026"
+    ],
+    [
+     "Campione",
+     "600 interviste per città"
+    ],
+    [
+     "Metodo",
+     "misto, telefonico e online"
+    ],
+    [
+     "Risultato",
+     "gradimento del sindaco 51,5%, 62° su 83 sindaci"
+    ]
+   ],
+   "fonti": "[[indice-di-gradimento]]"
+  }
+ ],
+ "grafici": [
+  {
+   "id": "giudizio",
+   "titolo": "Come la vedono i comaschi",
+   "nota": "Sondaggio Istituto Piepoli per EspansioneTv, interviste dal 19 al 25 maggio 2026 a 600 residenti di Como.",
+   "righe": [
+    {
+     "voce": "Giudizio negativo sul sindaco",
+     "valore": 78
+    },
+    {
+     "voce": "Vuole cambiare amministrazione",
+     "valore": 68
+    },
+    {
+     "voce": "Qualità della vita peggiorata",
+     "valore": 51
+    },
+    {
+     "voce": "Giudizio positivo sul sindaco",
+     "valore": 22
+    }
+   ]
+  },
+  {
+   "id": "coalizioni",
+   "titolo": "Coalizione preferita",
+   "nota": "Stesso sondaggio. Per partito: FdI 27%, PD 22%, Lega 10%, FI 9%, AVS 8,5%, M5S 7%.",
+   "righe": [
+    {
+     "voce": "Centrodestra",
+     "valore": 35
+    },
+    {
+     "voce": "Centrosinistra",
+     "valore": 32
+    },
+    {
+     "voce": "Liste civiche",
+     "valore": 19,
+     "stile": "neutro"
+    }
+   ]
+  },
+  {
+   "id": "problemi",
+   "titolo": "I problemi della città",
+   "nota": "Stesso sondaggio. Più risposte possibili. Elenco completo riportato da ComoZero; EspansioneTv indica anche il turismo di massa, per circa un comasco su tre. [[il-sondaggio-etv|sondaggio-piepoli]]",
+   "righe": [
+    {
+     "voce": "Traffico",
+     "valore": 60
+    },
+    {
+     "voce": "Viabilità",
+     "valore": 43
+    },
+    {
+     "voce": "Tariffe dei parcheggi",
+     "valore": 41
+    },
+    {
+     "voce": "Inquinamento",
+     "valore": 25
+    },
+    {
+     "voce": "Spazi pubblici agli esercenti",
+     "valore": 24
+    },
+    {
+     "voce": "Sanità",
+     "valore": 19
+    },
+    {
+     "voce": "Trasporti",
+     "valore": 18
+    },
+    {
+     "voce": "Extracomunitari",
+     "valore": 15
+    },
+    {
+     "voce": "Fasce deboli e sicurezza percepita",
+     "valore": 9
+    },
+    {
+     "voce": "Microcriminalità",
+     "valore": 8
+    },
+    {
+     "voce": "Scuola",
+     "valore": 7
+    },
+    {
+     "voce": "Nuovo stadio",
+     "valore": 7
+    },
+    {
+     "voce": "Attività culturali",
+     "valore": 5
+    },
+    {
+     "voce": "Rifiuti",
+     "valore": 3
+    }
+   ]
+  }
+ ]
+}

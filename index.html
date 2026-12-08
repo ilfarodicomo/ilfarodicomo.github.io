@@ -3,319 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Il Faro di Como · Como 2027</title>
+<title>Il Faro di Como · Como 2027: chi si candida e che città trova</title>
 <meta name="description" content="Guida indipendente alle comunali di Como 2027: candidati, programmi e fattibilità, conti del Comune, temi della città. Solo fatti con fonte, aggiornata ogni settimana.">
+<link rel="canonical" href="https://farodicomo.it/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Il Faro di Como · Como 2027: chi si candida e che città trova">
-<meta property="og:description" content="Candidati, programmi, conti del Comune e temi della città in un unico posto. Solo fatti con fonte, aggiornato ogni settimana.">
-<meta property="og:image" content="https://farodicomo.it/og.png">
-<meta property="og:url" content="https://farodicomo.it/">
 <meta property="og:site_name" content="Il Faro di Como">
 <meta property="og:locale" content="it_IT">
-<link rel="canonical" href="https://farodicomo.it/">
+<meta property="og:title" content="Il Faro di Como · Como 2027: chi si candida e che città trova">
+<meta property="og:description" content="Candidati, programmi, conti del Comune e temi della città in un unico posto. Solo fatti con fonte, aggiornato ogni settimana.">
+<meta property="og:url" content="https://farodicomo.it/">
+<meta property="og:image" content="https://farodicomo.it/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="fonts.css">
+<meta name="theme-color" content="#0f3b57">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin-1ab1ad.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-2a392e.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stile.css">
+<script>document.documentElement.classList.add('js');(function(){var h=location.hash.slice(1);if(!h)return;var M={candidati:'/candidati/',cap2:'/candidati/',schede:'/candidati/#schede',centrodestra:'/candidati/#centrodestra',temi:'/temi/',cap3:'/temi/',mobilita:'/temi/#mobilita',stadio:'/temi/#stadio',turismo:'/temi/#turismo',edifici:'/temi/#edifici',cultura:'/temi/#cultura',altri:'/temi/#altri',conti:'/conti/',cap4:'/conti/',bilancio:'/conti/#bilancio',agenda:'/voto/#calendario',cap5:'/voto/',novita:'/voto/#novita',scrivi:'/voto/#scrivi',fonti:'/progetto/#fonti',cap1:'/#sintesi'};var u=/^c-[a-z]+$/.test(h)?'/candidati/#'+h:M[h];if(u&&u!=='/#'+h)location.replace(u)})();</script>
+<script defer src="/faro.js"></script>
 <script data-goatcounter="https://ilfarodicomo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1820);--ink:light-dark(#121a20,#e6edf1);--mut:light-dark(#5a6670,#93a3ae);--rule:light-dark(#dfe4e8,#24343f);--lake:light-dark(#0f3b57,#7fb6d6);--lakebg:light-dark(#0f3b57,#0f2a3b);--red:light-dark(#c8102e,#ff5a6e);--soft:light-dark(#f3f6f8,#122330);--ok:light-dark(#1f6b3a,#7fd19a);--mid:light-dark(#9a6200,#f0b856);--lo:light-dark(#b0122b,#ff7b8a)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-html{scroll-padding-top:20px}
-h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
-h1{font-size:clamp(32px,5vw,50px);font-weight:800;text-wrap:balance;max-width:22ch}
-h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:14px;text-wrap:balance;max-width:32ch}
-h3{font-size:22px;font-weight:800}
-h4{font-size:17px;font-weight:700;margin:22px 0 8px}
-p{margin:0 0 12px;max-width:70ch}
-a{color:var(--lake)}
-ul.f{margin:0 0 12px;padding-left:18px;max-width:75ch}
-ul.f li{margin-bottom:7px}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.in{max-width:1240px;margin:0 auto}
-.top{background:var(--lakebg);color:#fff}
-.hd{padding-bottom:0}
-.brand{font:700 14px/1 Archivo,sans-serif;color:#f2c46d;letter-spacing:.04em;text-transform:uppercase;margin:0 0 14px}
-.top a{color:#fff}
-.top .lead{font-size:18px;color:#d8e6ee;margin-top:14px;max-width:66ch}
-.meta{font-size:14px;color:#b6cbd8;margin-top:10px}
-.scene{height:clamp(150px,22vw,280px);margin-top:clamp(4px,1.5vw,16px)}
-.scene svg{display:block;width:100%;height:100%}
-.scroll{overflow-x:auto;display:flex;gap:18px;flex-wrap:nowrap;font-size:15px}
-.scroll a{flex:none;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding:6px 0}
-.alt{background:var(--soft)}
-.sec-lab{font-size:14px;font-weight:600;color:var(--red);margin-bottom:6px}
-.note{font-size:14px;color:var(--mut)}
-.five{margin:0 0 22px;padding:0;list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:10px 24px}
-.five li{counter-increment:f;position:relative;padding:12px 0 12px 44px;border-top:2px solid var(--ink);font-size:15px}
-.five li::before{content:counter(f);position:absolute;left:0;top:10px;font:800 28px/1 Archivo,sans-serif;color:var(--red)}
-.five b{display:block;font-family:Archivo,sans-serif;font-size:17px;margin-bottom:2px}
-.dash{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
-.tile{background:var(--bg);border-radius:6px;padding:16px 18px;grid-column:span 4}
-.tile.w6{grid-column:span 6}.tile.w8{grid-column:span 8}.tile.w12{grid-column:span 12}
-.tile h3{font-size:16px;font-weight:700;margin-bottom:10px;letter-spacing:0}
-.tile .big{font:800 clamp(40px,6vw,64px)/1 Archivo,sans-serif;color:var(--lake)}
-.tile.cd{background:var(--lakebg);color:#fff}
-.tile.cd .big{color:#fff}
-.tile.cd p{color:#cfe0ea;font-size:14px;margin:8px 0 0}
-.chipl{display:flex;flex-wrap:wrap;gap:8px}
-.chipl a{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:18px;background:var(--soft);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
-.chipl i{width:9px;height:9px;border-radius:50%;background:var(--ok)}
-.chipl i.an{background:var(--mid)}.chipl i.at{background:none;border:1.5px dashed var(--mut)}
-.hb{display:grid;gap:7px}
-.hb div{display:grid;grid-template-columns:minmax(6.5em,9.5em) minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:14px}
-.hb b{height:14px;background:var(--lake);border-radius:2px;display:block}
-.hb b.r{background:var(--red)}.hb b.g{background:var(--mut)}
-.hb em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
-.kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px}
-.kn div b{display:block;font:800 clamp(24px,3vw,30px)/1.05 Archivo,sans-serif;color:var(--lake)}
-.kn div span{font-size:13px;color:var(--mut)}
-.mini{margin:0;padding-left:18px;font-size:15px}
-.mini li{margin-bottom:6px}
-.mini time{color:var(--mut);font-size:13px;white-space:nowrap}
-.ov{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18em),1fr));gap:14px;margin-top:8px}
-.oc{border:1px solid var(--rule);border-top:4px solid var(--lake);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
-.oc.cdx{border-top-style:dashed;border-top-color:var(--mut)}
-.oc h3{font-size:21px}
-.oc .ar{font-size:13px;font-weight:600;color:var(--lake)}
-.oc p{font-size:15px;margin:0}
-.oc .pf{font-size:14px}
-.oc .pf b{color:var(--ok)}.oc .pf b.m{color:var(--red)}
-.oc a.more{font-size:14px;font-weight:600;margin-top:auto}
-.fig{position:relative;min-height:340px;margin-top:26px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font:14px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th{text-align:left;font-weight:600;color:var(--mut);font-size:14px;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0;vertical-align:bottom}
-td{border-bottom:1px solid var(--rule);padding:10px 10px 10px 0;vertical-align:top}
-td b{font-weight:600}
-.tw{overflow-x:auto}
-.mx td{font-size:14px;line-height:1.4}
-.mx td:first-child{font-weight:600;white-space:nowrap}
-.mx td span{display:block;border-left:3px solid var(--rule);padding-left:8px}
-.mx .c{border-color:var(--ok)}.mx .g{border-color:var(--mid)}.mx .a{border-color:var(--rule);color:var(--mut)}
-.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin-top:12px}
-.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
-.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 44px}
-.cal{list-style:none;margin:0;padding:0}
-.cal li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
-.cal li time{font-weight:700;color:var(--lake)}
-.cal li.v time{color:var(--red)}
-.todo{list-style:none;margin:0;padding:0}
-.todo li{padding:10px 0 10px 28px;border-bottom:1px solid var(--rule);position:relative;font-size:15px}
-.todo li::before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;border:2px solid var(--red);border-radius:3px}
-.todo li b{display:block}
-.wf{max-width:720px}
-.wf fieldset{border:0;padding:0;margin:0 0 18px}
-.wf legend{font-weight:700;font-size:16px;margin-bottom:8px}
-.wf .chips{display:flex;flex-wrap:wrap;gap:8px}
-.wf .chips label{position:relative;cursor:pointer}
-.wf .chips input{position:absolute;opacity:0;inset:0}
-.wf .chips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--rule);border-radius:22px;background:var(--bg);font-size:15px}
-.wf .chips input:checked+span{background:var(--lake);border-color:var(--lake);color:var(--bg);font-weight:600}
-.wf .chips input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
-.wf .fld{display:block;margin-bottom:14px}
-.wf .fld b{display:block;font-size:15px;margin-bottom:6px}
-.wf .fld small{color:var(--mut);font-weight:400}
-.wf input[type=text],.wf input[type=email],.wf input[type=url],.wf select,.wf textarea{width:100%;font:16px Inter,sans-serif;padding:11px 13px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
-.wf textarea{min-height:130px;resize:vertical}
-.wf input:focus,.wf select:focus,.wf textarea:focus{outline:2px solid var(--lake);outline-offset:1px}
-.wf .hp{position:absolute;left:-9999px}
-.wf .send{border:0;border-radius:24px;background:#c8102e;color:#fff;font:700 16px Inter,sans-serif;padding:13px 26px;min-height:48px;cursor:pointer}
-.wf .send[disabled]{opacity:.6;cursor:wait}
-.wf .msg{margin-top:12px;font-size:15px}
-.wf .msg.ok{color:var(--ok)}.wf .msg.ko{color:var(--lo)}
-.wf .step2[hidden]{display:none}
-.rules{background:var(--soft);border-radius:6px;padding:14px 16px;margin-top:16px;font-size:15px}
-.rules ul{margin:6px 0 0;padding-left:18px}
-.dos{padding-block:clamp(28px,4vw,52px);border-top:2px solid var(--ink)}
-.kfs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin:18px 0 8px}
-.kf b{display:block;font:800 clamp(26px,3.4vw,34px)/1.05 Archivo,sans-serif;color:var(--lake)}
-.kf span{font-size:14px;color:var(--mut)}
-.pos{background:var(--soft);padding:16px 18px;border-radius:6px;align-self:start}
-.pos h4{margin-top:0}
-.pos dl{margin:0}
-.pos dt{font-weight:600;font-size:15px;margin-top:10px}
-.pos dd{margin:2px 0 0;font-size:15px}
-.take{border-left:3px solid var(--red);padding:4px 0 4px 14px;margin:18px 0 0;max-width:75ch}
-.take b{font-family:Archivo,sans-serif}
-.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:560px}
-.bar{display:grid;grid-template-columns:4.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
-.bar div{height:18px;background:var(--lake);border-radius:2px}
-.bar div.p{background:none;border:1.5px dashed var(--lake)}
-.bar em{font-style:normal;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.nv{margin-top:18px;border:1px solid var(--rule);border-radius:6px;padding:12px 16px}
-.nv:empty{display:none}
-.nv h4{margin:0 0 6px;font-size:15px;color:var(--red)}
-.nv ul{margin:0;padding-left:18px;font-size:15px}
-.nv li{margin-bottom:6px}
-.nv time{color:var(--mut);font-size:13px;white-space:nowrap}
-.op{background:var(--soft);border-top:4px solid var(--lake)}
-.opint{color:var(--mut)}
-.opg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:16px;margin-top:18px}
-.opc{background:var(--bg);border-radius:6px;padding:16px 18px;border-left:3px solid var(--mut)}
-.opc h3{font-size:19px;margin-bottom:8px}
-.opc ul{margin:0;padding-left:18px;font-size:15px}
-.opc li{margin-bottom:7px}
-.opc.ok{border-left-color:var(--ok)}
-.opc.ok h3{color:var(--ok)}
-.opc.no{border-left-color:var(--mid)}
-.opc.no h3{color:var(--mid)}
-.opc.ct h3,.opc.ef h3{color:var(--ink)}
-.oprep{margin:18px 0 0;font-size:15px;color:var(--mut)}
-.opend{font:600 clamp(17px,1.9vw,19px)/1.45 Archivo,sans-serif;margin:22px 0 0;max-width:68ch}
-.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px 44px;padding:30px 0;border-top:1px solid var(--rule)}
-.card:first-of-type{border-top:2px solid var(--ink)}
-.who .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:3px;background:var(--soft);color:var(--lake);margin:8px 0 12px}
-.who dl{margin:0}
-.who dt{font-weight:600;font-size:14px;color:var(--mut);margin-top:12px}
-.who dd{margin:2px 0 0}
-.card h4{margin-top:0}
-.fz{font-size:13px;font-weight:600;white-space:nowrap}
-.fz::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:currentColor}
-.hi{color:var(--ok)}.md{color:var(--mid)}.lo{color:var(--lo)}.na{color:var(--mut)}
-.verdict{border-left:3px solid var(--red);padding:4px 0 4px 14px;margin-top:16px}
-.cdx-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
-.cdx-g div{background:var(--bg);padding:14px 16px;border-radius:6px}
-.cdx-g b{display:block;font-family:Archivo,sans-serif;font-size:18px}
-.cdx-g span{font-size:14px;color:var(--mut)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
-.chips button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--lake);border-color:var(--lake);color:var(--bg)}
-.chips button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22em),1fr));gap:14px}
-.it{background:var(--bg);border-radius:6px;padding:14px 16px;border-top:3px solid var(--lake)}
-.it time,.it .tg{font-size:13px;color:var(--mut)}
-.it .tg{margin-left:8px;font-weight:600;color:var(--lake)}
-.it h4{margin:4px 0 6px;font-size:17px}
-.it p{font-size:15px;margin:0 0 6px}
-.it a{font-size:14px}
-details{border-top:1px solid var(--rule);padding:10px 0}
-summary{cursor:pointer;font-weight:600;min-height:32px}
-.src{columns:2 22em;font-size:14px;padding-left:18px;margin-top:10px}
-.src li{margin-bottom:6px;break-inside:avoid;overflow-wrap:anywhere}
-footer{font-size:14px;color:var(--mut)}
-.lakeband{background:#0b2738;height:14px}
-.tabs{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule);padding:0 max(5vw,16px)}
-.tabs .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-.tabs a{flex:none;display:flex;align-items:center;gap:7px;padding:12px 12px 10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border-bottom:3px solid transparent}
-.tabs a span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--soft);font-size:12px;color:var(--lake)}
-.tabs a.on{border-bottom-color:var(--red)}
-.tabs a.on span{background:var(--red);color:#fff}
-html{scroll-padding-top:64px}
-.ct{font-size:20px;margin:0 0 6px}
-.inv{display:grid;gap:9px;margin:12px 0 10px;max-width:900px}
-.inv>div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 11em 6.5em;gap:10px;align-items:center;font-size:14px}
-.inv span i{display:block;font-style:normal;font-size:11px;color:var(--red)}
-.inv .tr{height:20px;background:light-dark(#dbe6ee,#1d3443);border-radius:2px;overflow:hidden}
-.inv .tr b{display:block;height:100%;background:var(--lake)}
-.inv em{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
-.inv em.pg{color:var(--mut)}
-.mis div{grid-template-columns:minmax(7em,11em) minmax(0,1fr) 2.6em 3.2em}
-.mis em.dv{color:var(--mut);font-weight:400}
-@media(max-width:600px){.inv>div{grid-template-columns:3.4em minmax(0,1fr) 7.5em}.inv em.pg{display:none}.inv span i{display:none}.mis div{grid-template-columns:7em minmax(0,1fr) 2.4em 3em}}
-.brand{display:flex;align-items:center;gap:8px}
-.brand .logo{width:22px;height:22px;flex:none}
-.scene .beams{opacity:.22;transform-origin:350px 96px;animation:spin 16s linear infinite;mix-blend-mode:screen}
-.scene .halo{animation:pulse 4s ease-in-out infinite;transform-origin:350px 97px}
-.scene .funi{animation:funi 22s ease-in-out infinite}
-.scene .f2{animation-delay:-11s}
-.scene .waves{animation:drift 26s linear infinite}
-.scene .waves .w2{animation:drift2 18s linear infinite}
-.scene .boat{animation:bob 5s ease-in-out infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes pulse{50%{opacity:.6;transform:scale(1.3)}}
-@keyframes funi{0%,6%{transform:translate(0,0)}44%,56%{transform:translate(-94px,-100px)}94%,100%{transform:translate(0,0)}}
-@keyframes drift{to{transform:translateX(-180px)}}
-@keyframes drift2{to{transform:translateX(160px)}}
-@keyframes bob{50%{transform:translate(-14px,1.5px)}}
-sup.fn{font-size:.68em;line-height:0;margin-left:2px;white-space:nowrap}
-sup.fn a{display:inline-block;min-width:1.5em;padding:0 3px;margin-left:1px;border-radius:7px;background:var(--soft);color:var(--lake);text-decoration:none;font-weight:600;text-align:center}
-sup.fn a:hover{background:var(--lake);color:var(--bg)}
-.top sup.fn a,.chapter sup.fn a{background:rgba(255,255,255,.15);color:#fff}
-.flash{outline:3px solid #f2c46d;outline-offset:4px;border-radius:4px;transition:outline-color .4s}
-.askbtn{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border:0;border-radius:28px;background:#0f3b57;color:#fff;font:700 15px Archivo,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.28);cursor:pointer}
-.askbtn svg{width:24px;height:24px}
-.askbtn:focus-visible,.ask button:focus-visible,.ask input:focus-visible{outline:2px solid #f2c46d;outline-offset:2px}
-.askbtn[aria-expanded=true]{opacity:0;pointer-events:none}
-.ask{position:fixed;right:18px;bottom:18px;z-index:31;width:min(400px,calc(100vw - 24px));height:min(620px,calc(100dvh - 36px));display:flex;flex-direction:column;background:var(--bg);border-radius:14px;box-shadow:0 12px 48px rgba(0,0,0,.35);overflow:hidden;border:1px solid var(--rule)}
-.ask[hidden]{display:none}
-.askh{position:relative;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:16px 16px 22px;background:#0f3b57 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60 L0 40 Q50 18 100 30 Q160 6 220 26 Q290 8 340 28 Q370 36 400 26 L400 60Z' fill='%232f5c7a'/%3E%3C/svg%3E") bottom/100% 60% no-repeat;color:#fff}
-.askh b{display:block;font:800 19px Archivo,sans-serif}
-.askh span{font-size:13px;color:#cfe0ea}
-.askx{border:0;background:rgba(255,255,255,.12);color:#fff;width:34px;height:34px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer;flex:none}
-.asklog{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;font-size:15px}
-.msg{max-width:92%;padding:10px 12px;border-radius:12px;line-height:1.45}
-.msg.me{align-self:flex-end;background:#0f3b57;color:#fff;border-bottom-right-radius:4px}
-.msg.bot{align-self:flex-start;background:var(--soft);border-bottom-left-radius:4px}
-.msg .lead2{margin:0 0 6px;font-weight:600}
-.hit{background:var(--bg);border-radius:8px;padding:10px;margin-top:8px;border-left:3px solid #f2c46d}
-.hit .where{display:block;font-size:12px;font-weight:600;color:var(--red);margin-bottom:4px}
-.hit p{margin:0 0 6px;font-size:14px}
-.hit mark{background:light-dark(#fff1c2,#5a4a12);color:inherit;border-radius:2px;padding:0 1px}
-.hit .fo{font-size:12.5px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 8px}
-.hit .fo a{color:var(--lake)}
-.hit .go{margin-top:8px;border:0;background:none;color:var(--lake);font:600 13px Inter,sans-serif;padding:4px 0;cursor:pointer}
-.asksug{display:flex;gap:6px;overflow-x:auto;padding:0 14px 8px;scrollbar-width:none}
-.asksug button{flex:none;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:16px;padding:6px 11px;font:500 13px Inter,sans-serif;cursor:pointer}
-.askf{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--rule)}
-.askf input{flex:1;min-width:0;border:1px solid var(--rule);border-radius:20px;padding:10px 14px;font:15px Inter,sans-serif;background:var(--bg);color:var(--ink)}
-.askf button{border:0;border-radius:20px;background:#c8102e;color:#fff;font:700 14px Inter,sans-serif;padding:0 16px;cursor:pointer}
-.askn{margin:0;padding:0 14px 10px;font-size:11.5px;color:var(--mut)}
-@media(max-width:600px){.ask{right:0;bottom:0;width:100vw;height:100dvh;border-radius:0}.askbtn{right:12px;bottom:12px}}
-.chapter{position:relative;overflow:hidden}
-.chapter::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100 L0 70 Q60 30 120 50 Q190 10 260 40 Q330 0 410 36 Q470 60 530 30 Q570 16 600 40 L600 100Z' fill='%235b88a6' opacity='.35'/%3E%3Cpath d='M0 100 L0 85 Q90 50 180 62 Q300 75 360 70 Q460 45 540 60 Q580 66 600 70 L600 100Z' fill='%232a5674' opacity='.6'/%3E%3C/svg%3E") right bottom/min(720px,100%) 100% no-repeat}
-.chapter::after,.lakeedge::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='10'%3E%3Cpath d='M0 5 q15 -5 30 0 t30 0 t30 0 t30 0' stroke='%237fb6d6' stroke-width='1.3' fill='none' opacity='.6'/%3E%3C/svg%3E") repeat-x 0 0/120px 10px;animation:flow 14s linear infinite}
-.chapter .in{position:relative;z-index:1}
-.band.alt{position:relative}
-.band.alt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='8'%3E%3Cpath d='M0 4 q20 -4 40 0 t40 0 t40 0 t40 0' stroke='%235b88a6' stroke-width='1' fill='none' opacity='.35'/%3E%3C/svg%3E") repeat-x 0 0/160px 8px;animation:flow 30s linear infinite reverse;pointer-events:none}
-@keyframes flow{to{background-position-x:-120px}}
-footer{position:relative}
-@media (prefers-reduced-motion:reduce){.scene *,.chapter::after,.band.alt::after{animation:none!important}}
-.chapter{background:var(--lakebg);color:#fff;padding:22px max(5vw,16px)}
-.chapter .in{display:flex;align-items:center;gap:16px}
-.chapter span{font:800 44px/1 Archivo,sans-serif;color:#f2c46d}
-.chapter b{display:block;font:800 clamp(22px,2.6vw,28px)/1.1 Archivo,sans-serif}
-.chapter em{font-style:normal;color:#b6cbd8;font-size:15px}
-details.more{border:0;border-top:1px solid var(--rule);margin-top:14px;padding:4px 0}
-details.more>summary{list-style:none;display:flex;align-items:center;gap:8px;color:var(--lake);font-size:15px;padding:8px 0}
-details.more>summary::-webkit-details-marker{display:none}
-details.more>summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border:1.5px solid var(--lake);border-radius:50%;font-weight:700;line-height:1}
-details.more[open]>summary::before{content:"−"}
-.dos .take{margin:4px 0 6px;font-size:17px}
-details.card{display:block;border:0;border-top:1px solid var(--rule);padding:0}
-details.card>summary h3 .tag{font:600 13px Inter,sans-serif;letter-spacing:0;vertical-align:middle;margin:0 0 0 8px}
-details.card:first-of-type{border-top:2px solid var(--ink)}
-details.card>summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 0;min-height:56px}
-details.card>summary::-webkit-details-marker{display:none}
-details.card>summary h3{font-size:21px}
-details.card>summary .tag{margin:0}
-details.card>summary .sv{grid-column:1;font-size:15px;color:var(--mut);font-weight:400}
-details.card>summary .op2{grid-row:1/3;grid-column:2;font-size:14px;font-weight:600;color:var(--lake);white-space:nowrap}
-details.card[open]>summary .op2::after{content:" ▲"}
-details.card:not([open])>summary .op2::after{content:" ▼"}
-.cardin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px 44px;padding:6px 0 30px}
-@media(max-width:820px){.cardin{grid-template-columns:minmax(0,1fr);gap:14px}}
-
-@media(max-width:900px){.tile,.tile.w6,.tile.w8{grid-column:span 6}.tile.w12{grid-column:span 12}}
-@media(max-width:820px){.cols,.card{grid-template-columns:minmax(0,1fr);gap:14px}}
-@media(max-width:600px){.tile,.tile.w6,.tile.w8,.tile.w12{grid-column:span 12}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-size:12px;font-weight:600}.stack td:empty{display:none}.mx td:first-child{white-space:normal}.bar{grid-template-columns:3.6em minmax(0,1fr) 5em}.cal li{grid-template-columns:minmax(0,1fr);gap:2px}.hb div{grid-template-columns:7em minmax(0,1fr) 2.8em}}
-</style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Il Faro di Como", "url": "https://farodicomo.it/", "inLanguage": "it-IT", "description": "Guida indipendente alle comunali di Como 2027: candidati, programmi e fattibilità, conti del Comune, temi della città. Solo fatti con fonte, aggiornata ogni settimana."}</script>
 </head>
-<body>
-
-<header class="top">
-<div class="band hd">
-<div class="in">
-<p class="brand"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 22h4l-.6-12h-2.8z" fill="#f2c46d"/><rect x="9" y="8.6" width="6" height="1.4" fill="#f2c46d"/><rect x="10.4" y="4.6" width="3.2" height="4" fill="#fff"/><path d="M10.2 4.6 12 2.6l1.8 2z" fill="#f2c46d"/><path d="M14 6.6 24 3.6v2z" fill="#fff" opacity=".7"/><path d="M14 6.6 24 7v2z" fill="#ff5a6e" opacity=".8"/><path d="M10 6.6 0 4v2z" fill="#7fd19a" opacity=".8"/></svg>Il Faro di Como · osservatorio indipendente</p>
-<h1>Como 2027: chi si candida e che città trova</h1>
-<p class="lead">Cinque candidati annunciati, il centrodestra ancora senza nome, altre liste in arrivo. Chi corre, cosa propone, come stanno i conti del Comune: tutto con la fonte. Il quadro in due minuti, i dettagli quando vuoi.</p>
-<p class="meta" id="tg" hidden></p>
-<p class="meta">Aggiornato al <span id="upd">8 dicembre 2026</span> · novità aggiunte di solito il lunedì · si vota tra il 15 aprile e il 15 giugno 2027</p>
+<body data-pagina="home" data-agg="2026-12-08" data-spegnimento="2027-03-31" data-spento="0">
+<a class="skip" href="#main">Salta al contenuto</a>
+<header class="hdr" id="hdr">
+<div class="wrap hdr-in">
+<a class="logo" href="/"><svg class="logo-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 22h4l-.6-12h-2.8z" fill="#f2c46d"/><rect x="9" y="8.6" width="6" height="1.4" fill="#f2c46d"/><rect x="10.4" y="4.6" width="3.2" height="4" fill="#fff"/><path d="M10.2 4.6 12 2.6l1.8 2z" fill="#f2c46d"/><path d="M14 6.6 24 3.6v2z" fill="#fff" opacity=".7"/><path d="M14 6.6 24 7v2z" fill="#ff5a6e" opacity=".8"/><path d="M10 6.6 0 4v2z" fill="#7fd19a" opacity=".8"/></svg><span class="logo-t">Il Faro di Como</span><span class="logo-s">Como 2027</span></a>
+<nav class="nav" id="nav" aria-label="Sezioni del sito"><ul><li><a href="/candidati/">Candidati</a></li><li><a href="/temi/">Temi</a></li><li><a href="/conti/">Conti e mandato</a></li><li><a href="/voto/">Il voto</a></li><li><a href="/progetto/">Il progetto</a></li></ul></nav>
+<button type="button" class="hbtn ask-open" aria-haspopup="dialog" aria-controls="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span>Chiedi al Faro</span></button>
+<button type="button" class="hbtn menu-b" id="menu-b" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg><span class="vh">Menu</span></button>
 </div>
+</header>
+<main id="main" class="home"><div class="hero">
+<div class="wrap hero-in">
+<p class="kicker">Comunali di Como 2027 · osservatorio indipendente</p>
+<h1>Como 2027: chi si candida e che città trova</h1>
+<p class="lead"><b>Como sceglie chi la governerà fino al 2032.</b> Per scegliere servono informazioni complete, verificabili e uguali per tutti. Il Faro le raccoglie in un posto solo: chi si candida, cosa propone, cosa si può fare davvero, come stanno i conti della città.</p>
+<p class="meta">Aggiornato al <span class="upd">8 dicembre 2026</span> · novità aggiunte di solito il lunedì · si vota tra il 15 aprile e il 15 giugno 2027</p>
 </div>
 <div class="scene" aria-hidden="true">
 <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice">
@@ -356,890 +81,92 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <path class="wake" d="M800 300 Q860 296 930 300" stroke="#cfe0ea" stroke-width="1.5" fill="none" opacity=".4"/>
 </svg>
 </div>
-<div class="lakeband"></div>
-</header>
-<nav class="tabs" id="tabs" aria-label="Capitoli"><div class="in"><a href="#cap1"><span>1</span>In sintesi</a><a href="#cap2"><span>2</span>Candidati</a><a href="#cap3"><span>3</span>Temi</a><a href="#cap4"><span>4</span>Conti e mandato</a><a href="#cap5"><span>5</span>Da qui al voto</a></div></nav>
+</div>
 
-<div class="chapter" id="cap1"><div class="in"><span>1</span><div><b>In sintesi</b><em>il quadro in due minuti</em></div></div></div>
-<section class="band alt" id="sintesi">
-<div class="in">
+<section class="band come" id="come-funziona" aria-labelledby="come-h">
+<div class="wrap">
+<h2 class="h-sm" id="come-h">Come funziona</h2>
+<ul class="come-l">
+<li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg></span><b>Solo fatti con fonte</b><span>Ogni dato ha il suo link.</span></li>
+<li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg></span><b>Stessa misura per tutti</b><span>Stesse domande a ogni candidato, in ordine alfabetico, con diritto di replica.</span></li>
+<li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4h-4"/></svg></span><b>Aggiornato</b><span>Novità di solito il lunedì, correzioni pubbliche.</span></li>
+<li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><b>Indipendente</b><span>Nessuna affiliazione, nessuna pubblicità, nessun cookie.</span></li>
+</ul>
+<p class="come-more"><a href="/progetto/">Come lavora il Faro →</a></p>
+</div>
+</section>
+
+<section class="band" id="sintesi" aria-labelledby="sintesi-h">
+<div class="wrap">
 <p class="sec-lab">In sintesi</p>
-<h2>Il quadro in un colpo d'occhio</h2>
-<p class="note" id="pollnote" hidden>Dal quindicesimo giorno prima del voto la legge vieta di pubblicare sondaggi (L. 28/2000, art. 8): li abbiamo tolti da tutta la pagina.</p>
+<h2 id="sintesi-h">Il quadro in un colpo d'occhio</h2>
 <ol class="five">
-<li><b>La corsa è aperta.</b> Il centrodestra non ha ancora un candidato<span data-sondaggio> ed è primo nei sondaggi (35%)</span>; il centrosinistra ha scelto Giuseppe Cosenza; corrono anche tre civici. [[sondaggio-piepoli|e-ufficiale-giuseppe-cosenza]]</li>
-<li data-sondaggio><b>Due rilevazioni, due quadri diversi sul sindaco.</b> Per Piepoli (maggio 2026) il 78% dà un giudizio negativo su Rapinese e il 68% vuole cambiare amministrazione. Per LAB21 (per Affaritaliani, 1–12 novembre 2026, 600 interviste per città) il gradimento è al 51,5%, 62° su 83 sindaci. [[sondaggio-piepoli|il-sondaggio-etv|indice-di-gradimento]]</li>
-<li data-sondaggio><b>Il primo problema è il traffico.</b> Lo indica il 60%, seguito da viabilità e parcheggi; lo stadio il 7%. [[sondaggio-piepoli]]</li>
-<li><b>Il Comune ha i soldi ma non li spende.</b> 39 milioni di avanzo libero e 163 in cassa, ma nel 2025 impegnato solo il 18% degli investimenti previsti. [[Relazione-sulla-gestione-Rendiconto-2025|Parere-Revisori]]</li>
-<li><b>Le grandi scelte toccano al prossimo sindaco.</b> Stadio, Ticosa, Muggiò, scuola Corridoni, parcheggio di San Giovanni: nessuna ha un cantiere aperto. [[ecco-il-nuovo-progetto|vola-a-36|muggio-nuovo-bando|scuola-da-abbattere|ex-scalo-merci]]</li>
+<li><b>La corsa è aperta.</b> Il centrodestra non ha ancora un candidato; il centrosinistra ha scelto Giuseppe Cosenza; corrono anche tre civici.<button type="button" class="fnb" popovertarget="fg-1" aria-label="Fonti di questo punto: EspansioneTv, almeno otto candidati; EspansioneTv, Cosenza ufficiale">2 fonti</button></li>
+<li><b>Il Comune ha i soldi ma non li spende.</b> 39 milioni di <button type="button" class="gl" popovertarget="gl-avanzo-libero">avanzo libero</button> e 163 in cassa, ma nel 2025 <button type="button" class="gl" popovertarget="gl-impegnato">impegnato</button> solo il 18% degli investimenti previsti.<button type="button" class="fnb" popovertarget="fg-2" aria-label="Fonti di questo punto: Comune, relazione sulla gestione rendiconto 2025; Comune, parere dei revisori sul rendiconto 2025">2 fonti</button></li>
+<li><b>Le grandi scelte toccano al prossimo sindaco.</b> Stadio, Ticosa, Muggiò, scuola Corridoni, parcheggio di San Giovanni: nessuna ha un cantiere aperto.<button type="button" class="fnb" popovertarget="fg-3" aria-label="Fonti di questo punto: EspansioneTv, nuovo progetto; La Provincia, Ticosa a 36 milioni; ComoZero, Muggiò nuovo bando; ComoZero, scuola Corridoni; QuiComo, parcheggio ex scalo San Giovanni">5 fonti</button></li>
+<li><b>Meno residenti, più turisti.</b> I residenti sono scesi del 3,4% dal 2019: 83.035 a inizio 2026 (stima Istat). Le presenze turistiche in città sono state 912 mila nel 2024, +8% sul 2023.<button type="button" class="fnb" popovertarget="fg-4" aria-label="Fonti di questo punto: Tuttitalia, popolazione dei capoluoghi; Tuttitalia, andamento demografico di Como; ComoZero, Spallino: città per residenti o turisti">3 fonti</button></li>
+<li><b>Come si vota.</b> Si eleggono il sindaco e 32 consiglieri. Vince al primo turno chi supera il 50% dei voti validi; altrimenti <button type="button" class="gl" popovertarget="gl-ballottaggio">ballottaggio</button> tra i primi due due settimane dopo.<button type="button" class="fnb" popovertarget="fg-5" aria-label="Fonti di questo punto: Tuttitalia, comunali 2027; Sky TG24, legge elettorale dei comuni">2 fonti</button></li>
 </ol>
+</div>
+</section>
+
+<section class="band alt" id="quadro" aria-labelledby="quadro-h">
+<div class="wrap">
+<h2 class="vh" id="quadro-h">Da qui al voto</h2>
 <div class="dash">
-<div class="tile cd"><h3>Alla finestra di voto</h3><div class="big" id="cd">—</div><p>giorni al 15 aprile 2027, primo giorno utile. Data non ancora fissata: l'ipotesi più citata è maggio.</p></div>
-<div class="tile w8"><h3>In corsa</h3><div class="chipl" id="chipl"></div><p class="note" style="margin:12px 0 0"><span style="color:var(--ok)">●</span> ufficiale &nbsp; <span style="color:var(--mid)">●</span> annunciato &nbsp; ◌ in attesa del nome</p></div>
-<div class="tile w6" data-sondaggio><h3>Come la vedono i comaschi</h3><div class="hb" id="hb1"></div><p class="note" style="margin:10px 0 0">Sondaggio Istituto Piepoli per EspansioneTv, interviste dal 19 al 25 maggio 2026 a 600 residenti di Como. La nota informativa non risulta pubblicata sul sito ufficiale <a href="https://www.sondaggipoliticoelettorali.it" target="_blank" rel="noopener">sondaggipoliticoelettorali.it</a> (verifica dell'8 dicembre 2026); le testate non riportano metodo e margine d'errore.</p></div>
-<div class="tile w6" data-sondaggio><h3>Coalizione preferita</h3><div class="hb" id="hb2"></div><p class="note" style="margin:10px 0 0">Stesso sondaggio. Per partito: FdI 27%, PD 22%, Lega 10%, FI 9%, AVS 8,5%, M5S 7%.</p></div>
-<div class="tile w6" data-sondaggio><h3>I problemi della città</h3><div class="hb" id="hb3"></div><p class="note" style="margin:10px 0 0">Più risposte possibili. Elenco completo riportato da ComoZero; EspansioneTv indica anche il turismo di massa, per circa un comasco su tre.</p></div>
-<div class="tile w6"><h3>La città in cifre</h3><div class="kn">
-<div><b>−3,4%</b><span>residenti dal 2019: 83.035 a inizio 2026 (stima Istat) [[capoluoghi/popolazione|andamento-demografico]]</span></div>
-<div><b>+8%</b><span>presenze turistiche 2024</span></div>
-<div><b>18%</b><span>investimenti 2025 impegnati [[Relazione-sulla-gestione-Rendiconto-2025]]</span></div>
-<div><b>39,1 mln</b><span>avanzo libero del Comune [[Parere-Revisori]]</span></div>
+<div class="tile cd"><h3>Alla finestra di voto</h3><div class="big" id="cd" data-voto="2027-04-15">128</div><p id="cd-t">giorni al 15 aprile 2027, primo giorno utile. Data non ancora fissata: l'ipotesi più citata è maggio.</p></div>
+<div class="tile w8"><h3>In corsa</h3><ul class="chipl"><li><a href="/candidati/#c-bottone"><i class="an" aria-hidden="true"></i>Luigi Bottone<span class="vh"> (annunciato)</span></a></li><li><a href="/candidati/#c-cecconi"><i class="ok" aria-hidden="true"></i>Alessandro Cecconi<span class="vh"> (ufficiale)</span></a></li><li><a href="/candidati/#c-clark"><i class="ok" aria-hidden="true"></i>Adam C. Clark<span class="vh"> (ufficiale)</span></a></li><li><a href="/candidati/#c-cosenza"><i class="ok" aria-hidden="true"></i>Giuseppe Cosenza<span class="vh"> (ufficiale)</span></a></li><li><a href="/candidati/#c-rapinese"><i class="ok" aria-hidden="true"></i>Alessandro Rapinese<span class="vh"> (ufficiale)</span></a></li><li><a href="/candidati/#centrodestra"><i class="at" aria-hidden="true"></i>Centrodestra<span class="vh"> (in attesa)</span></a></li></ul><p class="note legend"><span class="dot ok" aria-hidden="true"></span> ufficiale <span class="dot an" aria-hidden="true"></span> annunciato <span class="dot at" aria-hidden="true"></span> in attesa del nome</p></div>
+<div class="tile w6"><h3>Ultime notizie</h3><ul class="mini" id="lastn"><li><time datetime="2026-12-07">7 dic 2026</time> · Futuro Nazionale: Roscio si candida, il partito smentisce</li><li><time datetime="2026-12-07">7 dic 2026</time> · Almeno otto candidati possibili, si raffredda Tambini</li><li><time datetime="2026-12-05">5 dic 2026</time> · Forza Italia: nessun nome, decisione a gennaio</li><li><time datetime="2026-12-05">5 dic 2026</time> · Il centrosinistra si presenta compatto su Cosenza</li></ul><a class="tlink" href="/voto/#novita">Tutte le novità →</a></div>
+<div class="tile w6"><h3>Prossime scadenze</h3><ul class="mini" id="nextd"><li data-d="2026-12-31"><time datetime="2026-12-31">Entro dicembre</time> · Inséma promette il programma completo con costi e coperture.</li><li data-d="2026-12-31"><time datetime="2026-12-31">31 dicembre</time> · Scade la convenzione del Comune con il Teatro Sociale.</li><li data-d="2027-01-01"><time datetime="2027-01-01">1 gennaio</time> · Altri 120 posti auto gratuiti diventano a pagamento (stima della stampa).<sup class="fn"><a href="https://comozero.it/attualita/como-la-giunta-mette-a-pagamento-decine-di-parcheggi-in-altre-vie-e-aumenta-i-permessi-residenti/" target="_blank" rel="noopener" title="ComoZero, nuove vie a pagamento" aria-label="Fonte 15: ComoZero, nuove vie a pagamento">15</a></sup></li><li data-d="2027-01-31"><time datetime="2027-01-31">Gennaio</time> · Atteso il candidato del centrodestra.</li><li data-d="2027-03-01"><time datetime="2027-03-01">1 marzo</time> · Entra in vigore la nuova imposta di soggiorno su 7 notti.</li></ul><a class="tlink" href="/voto/#calendario">Tutto il calendario →</a></div>
+<div class="tile w12"><h3>La città in cifre</h3><div class="kn">
+<div><b>−3,4%</b><span>residenti dal 2019: 83.035 a inizio 2026 (stima Istat)<sup class="fn"><a href="https://www.tuttitalia.it/capoluoghi/popolazione/" target="_blank" rel="noopener" title="Tuttitalia, popolazione dei capoluoghi" aria-label="Fonte 10: Tuttitalia, popolazione dei capoluoghi">10</a><a href="https://www.tuttitalia.it/lombardia/18-como/statistiche/popolazione-andamento-demografico/" target="_blank" rel="noopener" title="Tuttitalia, andamento demografico di Como" aria-label="Fonte 11: Tuttitalia, andamento demografico di Como">11</a></sup></span></div>
+<div><b>+8%</b><span>presenze turistiche 2024<sup class="fn"><a href="https://comozero.it/punti-di-vista/como-2046-citta-per-residenti-o-per-turisti-i-cinque-pezzi-non-facili-di-lorenzo-spallino/" target="_blank" rel="noopener" title="ComoZero, Spallino: città per residenti o turisti" aria-label="Fonte 12: ComoZero, Spallino: città per residenti o turisti">12</a></sup></span></div>
+<div><b>18%</b><span>investimenti 2025 impegnati<sup class="fn"><a href="https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/4_Relazione-sulla-gestione-Rendiconto-2025.pdf" target="_blank" rel="noopener" title="Comune, relazione sulla gestione rendiconto 2025" aria-label="Fonte 3: Comune, relazione sulla gestione rendiconto 2025">3</a></sup></span></div>
+<div><b>39,1 mln</b><span>avanzo libero del Comune<sup class="fn"><a href="https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/Relazione-al-rendiconto-2025-Parere-Revisori.pdf" target="_blank" rel="noopener" title="Comune, parere dei revisori sul rendiconto 2025" aria-label="Fonte 4: Comune, parere dei revisori sul rendiconto 2025">4</a></sup></span></div>
 <div><b>0</b><span>cantieri sulle grandi opere</span></div>
-<div><b>80 anni</b><span>concessione chiesta per lo stadio [[nuovo-sinigaglia-quanto-costa]]</span></div>
+<div><b>80 anni</b><span>concessione chiesta per lo stadio<sup class="fn"><a href="https://www.calcioefinanza.it/2026/11/30/nuovo-sinigaglia-quanto-costa-como/" target="_blank" rel="noopener" title="Calcio e Finanza, quanto costa" aria-label="Fonte 16: Calcio e Finanza, quanto costa">16</a></sup></span></div>
 </div></div>
-<div class="tile w6"><h3>Prossime scadenze</h3><ul class="mini" id="nextd"></ul><a href="#agenda" style="font-size:14px;font-weight:600">Tutto il calendario</a></div>
-<div class="tile w6"><h3>Ultime notizie</h3><ul class="mini" id="lastn"><li class="note">Caricamento…</li></ul><a href="#novita" style="font-size:14px;font-weight:600">Tutte le novità</a></div>
 </div>
 </div>
 </section>
 
-<div class="chapter" id="cap2"><div class="in"><span>2</span><div><b>I candidati</b><em>chi sono, cosa propongono, quanto è fattibile</em></div></div></div>
-<section class="band" id="candidati">
-<div class="in">
-<p class="sec-lab">I candidati</p>
-<h2>Cinque candidati annunciati, il centrodestra in arrivo: chi sono in breve</h2>
-<p class="note">In ordine alfabetico. Ogni scheda completa è più in basso, con le proposte e la loro fattibilità. Altre candidature sono possibili ma non ancora ufficiali: Futuro Nazionale ha indicato Piercarlo Roscio, smentito lo stesso giorno dal coordinatore provinciale, con decisione attesa entro Natale. [[futuro-nazionale-ha-il-suo-candidato|smentisce-roscio]]</p>
-<div class="ov" id="ov"></div>
-<div class="fig"><svg id="s" role="img" aria-label="Corsie dei candidati dalla data di discesa in campo alla finestra di voto"></svg></div>
-<p class="note">Quando sono scesi in campo. La linea rossa è oggi, la fascia blu la finestra di voto.</p>
+<section class="band" id="sondaggi-box">
+<div class="wrap">
+<p class="note pollnote" id="pollnote" hidden>Dal quindicesimo giorno prima del voto la legge vieta di pubblicare sondaggi (L. 28/2000, art. 8): li abbiamo tolti da tutto il sito.</p>
+<div class="sond" id="sondaggi" data-sondaggio><p class="sec-lab">Sondaggi</p><h2 id="sond-h">I sondaggi pubblicati finora</h2><p class="note">Per ogni rilevazione: istituto, committente, date e campione. Dal quindicesimo giorno prima del voto la legge vieta di pubblicare sondaggi (L. 28/2000, art. 8): da quel giorno questo riquadro non comparirà più.</p><ul class="sond-breve"><li><b>Due rilevazioni, due quadri diversi sul sindaco.</b> Per Piepoli (maggio 2026) il 78% dà un giudizio negativo su Rapinese e il 68% vuole cambiare amministrazione. Per LAB21 (per Affaritaliani, 1–12 novembre 2026, 600 interviste per città) il gradimento è al 51,5%, 62° su 83 sindaci.<sup class="fn"><a href="https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/" target="_blank" rel="noopener" title="EspansioneTv, sondaggio Piepoli" aria-label="Fonte 17: EspansioneTv, sondaggio Piepoli">17</a><a href="https://comozero.it/politica/como-il-sondaggio-etv-stronca-totalmente-il-sindaco-rapinese-il-78-dice-no-o-quasi-no-e-il-centrodestra-supera-di-poco-il-centrosinistra-tutti-i-dati/" target="_blank" rel="noopener" title="ComoZero, tutti i dati del sondaggio" aria-label="Fonte 18: ComoZero, tutti i dati del sondaggio">18</a><a href="https://www.espansionetv.it/2026/11/16/indice-di-gradimento-dei-sindaci-italiani-la-classifica-rapinese-apprezzato-dal-515-dei-comaschi/" target="_blank" rel="noopener" title="EspansioneTv, gradimento dei sindaci (LAB21)" aria-label="Fonte 19: EspansioneTv, gradimento dei sindaci (LAB21)">19</a></sup></li><li><b>Il primo problema è il traffico.</b> Lo indica il 60%, seguito da viabilità e parcheggi; lo stadio il 7%.<sup class="fn"><a href="https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/" target="_blank" rel="noopener" title="EspansioneTv, sondaggio Piepoli" aria-label="Fonte 17: EspansioneTv, sondaggio Piepoli">17</a></sup></li></ul><div class="ril-g"><article class="ril" id="sond-piepoli"><h3>Istituto Piepoli per EspansioneTv</h3><dl><dt>Istituto</dt><dd>Istituto Piepoli</dd><dt>Committente</dt><dd>EspansioneTv</dd><dt>Date</dt><dd>19–25 maggio 2026</dd><dt>Campione</dt><dd>600 residenti di Como</dd><dt>Margine</dt><dd>circa ±4 punti: calcolo standard al 95% su 600 interviste. Le testate non riportano metodo e margine d'errore.</dd><dt>Nota informativa</dt><dd>non risulta pubblicata sul sito ufficiale <a href="https://www.sondaggipoliticoelettorali.it" rel="noopener">sondaggipoliticoelettorali.it</a> (verifica dell'8 dicembre 2026).</dd></dl><p class="note">Fonti<sup class="fn"><a href="https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/" target="_blank" rel="noopener" title="EspansioneTv, sondaggio Piepoli" aria-label="Fonte 17: EspansioneTv, sondaggio Piepoli">17</a><a href="https://comozero.it/politica/como-il-sondaggio-etv-stronca-totalmente-il-sindaco-rapinese-il-78-dice-no-o-quasi-no-e-il-centrodestra-supera-di-poco-il-centrosinistra-tutti-i-dati/" target="_blank" rel="noopener" title="ComoZero, tutti i dati del sondaggio" aria-label="Fonte 18: ComoZero, tutti i dati del sondaggio">18</a></sup></p></article><article class="ril" id="sond-lab21"><h3>LAB21 per Affaritaliani</h3><dl><dt>Istituto</dt><dd>LAB21</dd><dt>Committente</dt><dd>Affaritaliani</dd><dt>Date</dt><dd>1–12 novembre 2026</dd><dt>Campione</dt><dd>600 interviste per città</dd><dt>Metodo</dt><dd>misto, telefonico e online</dd><dt>Risultato</dt><dd>gradimento del sindaco 51,5%, 62° su 83 sindaci</dd></dl><p class="note">Fonti<sup class="fn"><a href="https://www.espansionetv.it/2026/11/16/indice-di-gradimento-dei-sindaci-italiani-la-classifica-rapinese-apprezzato-dal-515-dei-comaschi/" target="_blank" rel="noopener" title="EspansioneTv, gradimento dei sindaci (LAB21)" aria-label="Fonte 19: EspansioneTv, gradimento dei sindaci (LAB21)">19</a></sup></p></article></div><div class="dash"><div class="tile w6" id="sond-giudizio"><h3>Come la vedono i comaschi</h3><div class="hb"><div><span>Giudizio negativo sul sindaco</span><b style="width:78%"></b><em>78%</em></div><div><span>Vuole cambiare amministrazione</span><b style="width:68%"></b><em>68%</em></div><div><span>Qualità della vita peggiorata</span><b style="width:51%"></b><em>51%</em></div><div><span>Giudizio positivo sul sindaco</span><b style="width:22%"></b><em>22%</em></div></div><p class="note">Sondaggio Istituto Piepoli per EspansioneTv, interviste dal 19 al 25 maggio 2026 a 600 residenti di Como.</p></div><div class="tile w6" id="sond-coalizioni"><h3>Coalizione preferita</h3><div class="hb"><div><span>Centrodestra</span><b style="width:35%"></b><em>35%</em></div><div><span>Centrosinistra</span><b style="width:32%"></b><em>32%</em></div><div><span>Liste civiche</span><b class="g" style="width:19%"></b><em>19%</em></div></div><p class="note">Stesso sondaggio. Per partito: FdI 27%, PD 22%, Lega 10%, FI 9%, AVS 8,5%, M5S 7%.</p></div><div class="tile w12" id="sond-problemi"><h3>I problemi della città</h3><div class="hb"><div><span>Traffico</span><b style="width:60%"></b><em>60%</em></div><div><span>Viabilità</span><b style="width:43%"></b><em>43%</em></div><div><span>Tariffe dei parcheggi</span><b style="width:41%"></b><em>41%</em></div><div><span>Inquinamento</span><b style="width:25%"></b><em>25%</em></div><div><span>Spazi pubblici agli esercenti</span><b style="width:24%"></b><em>24%</em></div><div><span>Sanità</span><b style="width:19%"></b><em>19%</em></div><div><span>Trasporti</span><b style="width:18%"></b><em>18%</em></div><div><span>Extracomunitari</span><b style="width:15%"></b><em>15%</em></div><div><span>Fasce deboli e sicurezza percepita</span><b style="width:9%"></b><em>9%</em></div><div><span>Microcriminalità</span><b style="width:8%"></b><em>8%</em></div><div><span>Scuola</span><b style="width:7%"></b><em>7%</em></div><div><span>Nuovo stadio</span><b style="width:7%"></b><em>7%</em></div><div><span>Attività culturali</span><b style="width:5%"></b><em>5%</em></div><div><span>Rifiuti</span><b style="width:3%"></b><em>3%</em></div></div><p class="note">Stesso sondaggio. Più risposte possibili. Elenco completo riportato da ComoZero; EspansioneTv indica anche il turismo di massa, per circa un comasco su tre.<sup class="fn"><a href="https://comozero.it/politica/como-il-sondaggio-etv-stronca-totalmente-il-sindaco-rapinese-il-78-dice-no-o-quasi-no-e-il-centrodestra-supera-di-poco-il-centrosinistra-tutti-i-dati/" target="_blank" rel="noopener" title="ComoZero, tutti i dati del sondaggio" aria-label="Fonte 18: ComoZero, tutti i dati del sondaggio">18</a><a href="https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/" target="_blank" rel="noopener" title="EspansioneTv, sondaggio Piepoli" aria-label="Fonte 17: EspansioneTv, sondaggio Piepoli">17</a></sup></p></div></div></div>
 </div>
 </section>
 
-<section class="band" id="schede" style="padding-top:0">
-<div class="in">
-<h2>Le schede complete: apri un candidato per vedere le proposte e la loro fattibilità</h2>
-<p class="note">In ordine alfabetico. Fattibilità: <span class="fz hi">alta</span> &nbsp; <span class="fz md">media</span> &nbsp; <span class="fz lo">bassa</span> &nbsp; <span class="fz na">non valutabile</span>. È una stima su competenze del Comune, costi, norme e tempi.</p>
-<div id="cards"></div>
+<section class="band ingressi-b" id="sezioni" aria-labelledby="sez-h">
+<div class="wrap">
+<p class="sec-lab">Approfondisci</p>
+<h2 id="sez-h">Le cinque sezioni del Faro</h2>
+<ul class="ingressi"><li><a class="ing" href="/candidati/"><span class="ing-n">1</span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="33" cy="18" r="5"/><path d="M6 38c0-7 5-12 11-12s11 5 11 12M27 38c0-5 2.5-10 6-10s9 3 9 10"/></svg><b>Candidati</b><span class="ing-t">Cinque candidati annunciati e il centrodestra ancora senza nome: chi sono, cosa propongono e quanto è fattibile.</span><span class="ing-go" aria-hidden="true">→</span></a></li><li><a class="ing" href="/temi/"><span class="ing-n">2</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="8" width="34" height="32" rx="3"/><path d="M7 18h34M18 18v22M13 13h.01M30 26h6M23 26h3M23 33h13"/></svg><b>Temi</b><span class="ing-t">Chi ha detto cosa sui temi più sentiti, e i dossier: mobilità, stadio, turismo, edifici fermi, cultura e sport.</span><span class="ing-go" aria-hidden="true">→</span></a></li><li><a class="ing" href="/conti/"><span class="ing-n">3</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32M12 40V24M21 40V14M30 40V20M39 40V9"/></svg><b>Conti e mandato</b><span class="ing-t">Entrate, spesa, investimenti, indennità e bilancio 2026–2028; il mandato 2022–2027 messo in fila.</span><span class="ing-go" aria-hidden="true">→</span></a></li><li><a class="ing" href="/voto/"><span class="ing-n">4</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26h32v14H8zM15 26l-4-6h26l-4 6"/><path d="M18 18l5 5 9-11"/></svg><b>Il voto</b><span class="ing-t">Come si vota, il calendario, le decisioni che erediterà il prossimo sindaco e l&#x27;archivio delle novità.</span><span class="ing-go" aria-hidden="true">→</span></a></li><li><a class="ing" href="/progetto/"><span class="ing-n">5</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M21 43h6l-1-24h-4zM18 19h12M20 11h8v8h-8zM24 5l4 6h-8z"/><path d="M30 14l13-4M18 14L5 10" opacity=".55"/></svg><b>Il progetto</b><span class="ing-t">Come lavora il Faro: metodo, diritto di replica, registro delle correzioni, privacy, glossario e fonti.</span><span class="ing-go" aria-hidden="true">→</span></a></li></ul>
 </div>
 </section>
-
-<section class="band alt" id="centrodestra">
-<div class="in">
-<p class="sec-lab">In attesa</p>
-<h2>Centrodestra: la coalizione non ha ancora un candidato</h2>
-<p><span data-sondaggio>Nel sondaggio Piepoli la coalizione è al 35% contro il 32% del centrosinistra e FdI è il primo partito con il 27%. </span>Al 7 dicembre non c'è accordo sul nome. FdI spinge Molinari; Forza Italia dice "nessuno strappo" e apre a figure civiche. Butti e Sorte indicano fine anno o gennaio come scadenza. [[sondaggio-piepoli|3-nomi-al-tavolo]]</p>
-<div class="cdx-g">
-<div><b>Stefano Molinari</b><span>FdI, presidente provinciale, ex assessore comunale a viabilità e trasporti. Il candidato del partito, ma FI è tiepida. [[3-nomi-al-tavolo|progetto-como]]</span></div>
-<div><b>Enrico Gelpi</b><span>Presidente di ACI Como, passato nell'ala moderata del Pdl, oggi senza tessera. Gradito a parte di FI. [[progetto-como]]</span></div>
-<div><b>Patrizio Tambini</b><span>Proposto dall'area di Comunione e Liberazione dentro Forza Italia; a inizio dicembre la candidatura si raffredda. [[candidatura-di-tambini|almeno-otto-candidati]]</span></div>
-<div><b>Gioacchino Favara</b><span>Presidente dello Yacht Club, ex consigliere ed ex sindacalista UIL, guida "Progetto Como". Gradito a Noi Moderati. [[3-nomi-al-tavolo|progetto-como]]</span></div>
-<div><b>Nomi della Lega</b><span>Locatelli, Fermi e Negretti i più votati alle primarie interne di luglio; a ottobre la stampa ipotizzava la ministra Locatelli o l'assessore regionale Fermi. [[primarie-lega|elezioni-comunali-2027-ku8xu4ai]]</span></div>
-<div><b>Teresa Minniti</b><span>Civica, vicepresidente di Nova Como (presidente Vincenzo Falanga). Più probabile in lista che come candidata sindaca. [[nova-como-falanga]]</span></div>
+<div class="wrap"><section class="fonti-pag" id="fonti-pagina" data-toc="Fonti di questa pagina"><h2>Fonti di questa pagina</h2><p class="note">I numeri accanto ai dati rimandano a queste fonti. L'elenco completo, per tema, è nella pagina <a href="/progetto/#fonti">Il progetto</a>.</p><ol class="src"><li><a href="https://www.espansionetv.it/2026/12/07/elezioni-amministrative-como-2027-almeno-otto-candidati-per-una-poltrona-a-palazzo-cernezzi/" rel="noopener">EspansioneTv, almeno otto candidati</a></li><li><a href="https://www.espansionetv.it/2026/12/04/elezioni-como-2027-e-ufficiale-giuseppe-cosenza-e-il-candidato-sindaco-della-coalizione-di-centrosinistra/" rel="noopener">EspansioneTv, Cosenza ufficiale</a></li><li><a href="https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/4_Relazione-sulla-gestione-Rendiconto-2025.pdf" rel="noopener">Comune, relazione sulla gestione rendiconto 2025</a></li><li><a href="https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/Relazione-al-rendiconto-2025-Parere-Revisori.pdf" rel="noopener">Comune, parere dei revisori sul rendiconto 2025</a></li><li><a href="https://www.espansionetv.it/2026/11/27/stadio-sinigaglia-ecco-il-nuovo-progetto-meno-spazi-commerciali-via-lhotel-e-investimento-ridotto-del-40/" rel="noopener">EspansioneTv, nuovo progetto</a></li><li><a href="https://www.laprovinciadicomo.it/stories/premium/como-citta/recupero-ticosa-il-nuovo-piano-vola-a-36-milioni-o_3919038_11/" rel="noopener">La Provincia, Ticosa a 36 milioni</a></li><li><a href="https://comozero.it/attualita/como-piscina-palazzetto-muggio-nuovo-bando-25-milioni/" rel="noopener">ComoZero, Muggiò nuovo bando</a></li><li><a href="https://comozero.it/attualita/la-scuola-da-abbattere-per-lautosilo-rapinese-ribadisce-il-parcheggio-serve-quartiere-e-stadio-dal-como-toni-soft/" rel="noopener">ComoZero, scuola Corridoni</a></li><li><a href="https://www.quicomo.it/attualita/como-parcheggio-stazione-ex-scalo-merci-perche-non-apre.html" rel="noopener">QuiComo, parcheggio ex scalo San Giovanni</a></li><li><a href="https://www.tuttitalia.it/capoluoghi/popolazione/" rel="noopener">Tuttitalia, popolazione dei capoluoghi</a></li><li><a href="https://www.tuttitalia.it/lombardia/18-como/statistiche/popolazione-andamento-demografico/" rel="noopener">Tuttitalia, andamento demografico di Como</a></li><li><a href="https://comozero.it/punti-di-vista/como-2046-citta-per-residenti-o-per-turisti-i-cinque-pezzi-non-facili-di-lorenzo-spallino/" rel="noopener">ComoZero, Spallino: città per residenti o turisti</a></li><li><a href="https://www.tuttitalia.it/elezioni-italiane/elezioni-comunali-2027/" rel="noopener">Tuttitalia, comunali 2027</a></li><li><a href="https://tg24.sky.it/politica/approfondimenti/legge-elettorale-comuni" rel="noopener">Sky TG24, legge elettorale dei comuni</a></li><li><a href="https://comozero.it/attualita/como-la-giunta-mette-a-pagamento-decine-di-parcheggi-in-altre-vie-e-aumenta-i-permessi-residenti/" rel="noopener">ComoZero, nuove vie a pagamento</a></li><li><a href="https://www.calcioefinanza.it/2026/11/30/nuovo-sinigaglia-quanto-costa-como/" rel="noopener">Calcio e Finanza, quanto costa</a></li><li><a href="https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/" rel="noopener">EspansioneTv, sondaggio Piepoli</a></li><li><a href="https://comozero.it/politica/como-il-sondaggio-etv-stronca-totalmente-il-sindaco-rapinese-il-78-dice-no-o-quasi-no-e-il-centrodestra-supera-di-poco-il-centrosinistra-tutti-i-dati/" rel="noopener">ComoZero, tutti i dati del sondaggio</a></li><li><a href="https://www.espansionetv.it/2026/11/16/indice-di-gradimento-dei-sindaci-italiani-la-classifica-rapinese-apprezzato-dal-515-dei-comaschi/" rel="noopener">EspansioneTv, gradimento dei sindaci (LAB21)</a></li></ol></section></div></main>
+<footer class="ftr">
+<div class="wrap">
+<div class="ftr-g">
+<div class="ftr-a">
+<p class="ftr-logo"><svg class="logo-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 22h4l-.6-12h-2.8z" fill="#f2c46d"/><rect x="9" y="8.6" width="6" height="1.4" fill="#f2c46d"/><rect x="10.4" y="4.6" width="3.2" height="4" fill="#fff"/><path d="M10.2 4.6 12 2.6l1.8 2z" fill="#f2c46d"/></svg>Il Faro di Como</p>
+<p><b>Il Faro di Como</b> è un osservatorio indipendente, senza nomi né sponsor e non affiliato a nessun candidato o partito. Raccoglie in un solo posto informazioni pubbliche oggi sparse tra giornali, delibere e bilanci. Le valutazioni di fattibilità sono stime ragionate sui dati disponibili.</p>
 </div>
-<div class="nv" data-c="centrodestra"></div>
+<nav aria-label="Pagine del sito"><p class="ftr-h">Le pagine</p><ul><li><a href="/">Home</a></li><li><a href="/candidati/">Candidati</a></li><li><a href="/temi/">Temi</a></li><li><a href="/conti/">Conti e mandato</a></li><li><a href="/voto/">Il voto</a></li><li><a href="/progetto/">Il progetto</a></li></ul></nav>
+<div><p class="ftr-h">Il progetto</p><ul><li><a href="/progetto/#metodo">Metodo</a></li><li><a href="/progetto/#replica">Diritto di replica</a></li><li><a href="/progetto/#correzioni">Registro delle correzioni</a></li><li><a href="/progetto/#privacy">Privacy</a></li><li><a href="/progetto/#glossario">Glossario</a></li><li><a href="/voto/#scrivi">Scrivi al Faro</a></li></ul></div>
+<div class="ftr-pass"><p class="ftr-h">Passalo a chi vota a Como</p><p>Un link da girare a chi deve votare.</p><div class="share"><button type="button" class="cpy" data-url="https://farodicomo.it/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Copia link</span></button><a class="wa" href="https://wa.me/?text=Il%20Faro%20di%20Como%3A%20candidati%2C%20temi%20e%20conti%20di%20Como%202027%20%C2%B7%20Il%20Faro%20di%20Como%20https%3A%2F%2Ffarodicomo.it%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-1.9-.9-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-.9-1.9z" class="fill"/></svg><span>WhatsApp</span><span class="vh"> (si apre in una nuova finestra)</span></a></div></div>
 </div>
-</section>
-
-<div class="chapter" id="cap3"><div class="in"><span>3</span><div><b>I temi</b><em>chi dice cosa e i dossier della città</em></div></div></div>
-<section class="band alt" id="temi">
-<div class="in">
-<p class="sec-lab">Chi dice cosa</p>
-<h2>Sui temi più sentiti: chi ha detto cosa, e chi non si è ancora espresso</h2>
-<div class="tw"><table class="stack mx" id="mx"></table></div>
-<div class="key"><span><i style="background:var(--ok)"></i>posizione chiara</span><span><i style="background:var(--mid)"></i>generica o indiretta</span><span><i style="background:var(--rule)"></i>non si è espresso</span></div>
+<p class="ftr-b">Aggiornato al 8 dicembre 2026 · nessun cookie, nessuna pubblicità · <a href="/progetto/#correzioni">correzioni</a></p>
 </div>
-</section>
-
-<section class="band" id="dossier" style="padding-top:0">
-<div class="in">
-
-<article class="dos" id="mobilita">
-<p class="sec-lab">Dossier · il primo problema</p>
-<h2>Mobilità e sicurezza: sosta più cara, nessun piano per il traffico, vigili che mancano</h2>
-<div class="kfs">
-<div class="kf" data-sondaggio><b>60%</b><span>indica il traffico come problema [[sondaggio-piepoli]]</span></div>
-<div class="kf"><b>3 €/ora</b><span>tariffa "Vulcano" 24 ore su 24 in 11 vie dal 2026 [[tariffa-vulcano]]</span></div>
-<div class="kf"><b>376</b><span>posti gratuiti passati a pagamento tra 2026 e 2027 [[parcheggi-pagamento-pd]]</span></div>
-<div class="kf"><b>0</b><span>idonei al concorso 2026 per 3 vigili [[aspiranti-vigili]]</span></div>
-</div>
-<div class="cols">
-<div><p class="take"><b>Il punto.</b> È il tema che i comaschi sentono di più. La giunta è intervenuta sulle tariffe; il piano della mobilità (PUMS) non c'è, i parcheggi promessi non sono aperti e i vigili sono meno. Ogni candidato dovrà dire cosa farebbe.</p>
-<details class="more"><summary>I fatti nel dettaglio</summary>
-<h4>Traffico e parcheggi</h4>
-<ul class="f">
-<li>I colli di bottiglia sono noti: Borgovico, l'asse Camerlata–San Rocco, il lungolago (per la chiusura di settembre 2026 nove sindaci della sponda orientale hanno stimato attese fino a 150 minuti) e le dogane, con code di camion oltre i 5 km a ottobre e lavori svizzeri a Brogeda fino al 2027. [[lira-di-9-sindaci|code-chilometriche]]</li>
-<li>L'ultimo piano del traffico (PGTU) è stato approvato nel 2022 dalla giunta precedente. Como non ha mai adottato un piano della mobilità sostenibile (PUMS). [[PGTU]]</li>
-<li>Dal 2026 la tariffa "Vulcano" costa 3 € l'ora giorno e notte in 11 vie; 256 posti gratuiti sono diventati blu e altri 120 lo diventano dal 1° gennaio 2027. [[tariffa-vulcano|parcheggi-pagamento-pd]]</li>
-<li>Il parcheggio da 396 posti all'ex scalo di San Giovanni è pronto ma chiuso per i ricorsi della proprietà vicina. I 1.000 posti promessi nel 2022 non ci sono. [[ex-scalo-merci|parlava-di-1000]]</li>
-<li>Da agosto 2026 bici e monopattini vanno condotti a mano in circa 30 vie della Città murata, dopo che il sindaco era stato urtato da una e-bike. Centinaia di ciclisti hanno protestato. [[divieto-bici]]</li>
-<li>Treni: dal 13 dicembre 2026 la Como–Lecco (via Molteno) è sostituita da bus fino al 2029. ASF ha messo in servizio 8 nuovi bus elettrici. [[stop-alla-como-lecco|yutong]]</li>
-</ul>
-<h4>Sicurezza</h4>
-<ul class="f">
-<li>Nell'indice di criminalità del Sole 24 Ore la provincia era 60ª su 106 nell'edizione 2025 (dati 2024); nell'edizione 2026 per furti in casa è scesa dal 2° al 15° posto (−21,9%). [[cinquanta-reati|riecco-i-ladri]]</li>
-<li>La polizia locale ha fatto 26.764 interventi in un anno, con 332 ordini di allontanamento e 1.234 controlli nelle zone rosse. Gli incidenti mortali sono stati 3. [[157-anni]]</li>
-<li>L'organico è sceso negli anni (86 agenti nel 2019); il concorso 2026 per 3 posti si è chiuso senza nessun idoneo. [[157-anni|aspiranti-vigili]]</li>
-<li>I giardini a lago sono recintati da febbraio 2024; dopo la riapertura parziale sono tornati bivacchi e rifiuti. [[giardini-riaperti]]</li>
-</ul>
-</details>
-</div>
-<div class="pos">
-<h4>Le posizioni</h4>
-<dl>
-<dt>Bottone</dt><dd>Parcheggi meno cari, più sicurezza, attenzione alle periferie. [[luigi-bottone]]</dd>
-<dt>Cecconi</dt><dd>Non si è espresso.</dd>
-<dt>Clark</dt><dd>Primo PUMS di Como, BiciPlan, navette per stadio e centro, sconti sulla sosta per i residenti, videosorveglianza sui bus. [[adamsindacocomo]]</dd>
-<dt>Cosenza</dt><dd>Nel 2025: città libera dalle auto, più autosili, viale Lecco e viale Varese senza traffico, ripensare il nodo di Sant'Agostino. [[via-i-posti-blu]]</dd>
-<dt>Rapinese</dt><dd>Sosta più cara per scoraggiare l'auto, invito a usare i mezzi pubblici, autosili (Ticosa, Corridoni). Ha detto che il residente che voleva un posto "se lo comprava". [[tariffa-vulcano]]</dd>
-<dt>Centrodestra</dt><dd>Nessun candidato; FdI attacca i rincari: "i comaschi non sono un bancomat". Il PD promette di cancellare le scelte su sosta e tariffe. [[parcheggi-pagamento-pd|non-sono-un-bancomat]]</dd>
-</dl>
-</div>
-</div>
-<div class="nv" data-t="mobilita"></div>
-</article>
-
-<article class="dos" id="stadio">
-<p class="sec-lab">Dossier</p>
-<h2>Stadio e Como 1907: il club avanza, ma le decisioni vere toccano alla prossima giunta</h2>
-<div class="kfs">
-<div class="kf"><b>96 mln €</b><span>investimento nel progetto di novembre 2026, erano 165 [[ecco-il-nuovo-progetto|nuovo-sinigaglia-quanto-costa]]</span></div>
-<div class="kf"><b>80 anni</b><span>durata della concessione richiesta [[nuovo-sinigaglia-quanto-costa]]</span></div>
-<div class="kf"><b>~250 mila €</b><span>canone annuo, fino a 1 mln dal 2050 [[nuovo-sinigaglia-quanto-costa]]</span></div>
-<div class="kf" data-sondaggio><b>7%</b><span>dei comaschi lo indica tra i problemi [[sondaggio-piepoli]]</span></div>
-</div>
-<div class="cols">
-<div><p class="take"><b>Il punto.</b> La giunta uscente ha sostenuto il progetto in ogni passaggio, ma pubblico interesse, durata della concessione e parcheggi restano da decidere. Chi vince nel 2027 firmerà, o rinegozierà, un accordo da 80 anni.</p>
-<details class="more"><summary>I fatti nel dettaglio</summary>
-<h4>I fatti</h4>
-<ul class="f">
-<li>A febbraio 2025 il club ha proposto un partenariato pubblico-privato per rifare il Sinigaglia (progetto Populous), con un parcheggio multipiano al Pulesin, in via Bellinzona. [[hartono-turismo]]</li>
-<li>Il 7 gennaio 2026 la conferenza dei servizi preliminare si è chiusa senza ostacoli insuperabili, ma senza dichiarare il pubblico interesse. La Soprintendenza ha imposto un edificio più basso: lo stadio è vincolato dal 1988 e fa parte della passeggiata razionalista con il Monumento ai Caduti e il Novocomum. [[CONFERENZA-SERVIZI]]</li>
-<li>Il nuovo progetto, protocollato in Comune il 10 novembre 2026, toglie hotel, centro benessere e palestra e riduce gli spazi commerciali da 18.700 a 6.100 m². Il consiglio comunale lo ha saputo il 23 novembre da un accesso agli atti dell'opposizione. [[ecco-il-nuovo-progetto|depositato-il-progetto]]</li>
-<li>Mancano ancora la dichiarazione di pubblico interesse, la conferenza decisoria e la concessione. La fine lavori prevista ad agosto 2028 è in dubbio. [[nuovo-sinigaglia-quanto-costa]]</li>
-<li>Oggi il club paga 205.910 € l'anno (canone più che raddoppiato nel 2024, da 95.800 €) per la concessione attuale, che scade nel 2032. [[fino-al-2032]]</li>
-<li>Per un autosilo vicino allo stadio la giunta vuole demolire la scuola Corridoni. A settembre 2026 il Consiglio di Stato ha sospeso la delibera di chiusura; il merito è ancora da decidere. [[scuola-da-abbattere|corridoni-e-salva]]</li>
-</ul>
-<h4>Influenza del club: cosa è documentato e cosa no</h4>
-<ul class="f">
-<li>La famiglia Hartono ha messo nel club circa 297 milioni dalla stagione 2019/20 a novembre 2025. In città il club ha anche un negozio in via Luini. [[quanto-hanno-speso]]</li>
-<li>Non risultano acquisti di hotel o immobili in città da parte della proprietà: gli hotel comprati di recente a Como sono di Villa d'Este. [[villa-deste-compra]]</li>
-<li>Contro il progetto: un appello di 111 architetti (tra cui Libeskind), un comitato di quartiere con circa 1.000 aderenti che ha fatto ricorso al TAR, Legambiente sul parcheggio al Pulesin. [[cento-architetti]]</li>
-</ul>
-</details>
-</div>
-<div class="pos">
-<h4>Le posizioni</h4>
-<dl>
-<dt>Bottone</dt><dd>Non si è espresso.</dd>
-<dt>Cecconi</dt><dd>Non si è espresso.</dd>
-<dt>Clark</dt><dd>Gestire gli effetti sui residenti; navetta stadio–Camerlata. [[adamsindacocomo]]</dd>
-<dt>Cosenza</dt><dd>Sì allo stadio dov'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale. No al Pulesin e alla demolizione della Corridoni: propone l'ex Stecav. Nel 2016, da dirigente, preparò la variante che tiene lo stadio dov'è. [[nuovo-stadio-a-como-si|zona-stadio-il-pd]]</dd>
-<dt>Rapinese</dt><dd>Favorevole al progetto del club.</dd>
-<dt>Centrodestra</dt><dd>Nessuna linea; Forza Italia ha contestato in consiglio la chiusura della Corridoni. [[ceriello-preliminare]]</dd>
-</dl>
-</div>
-</div>
-<div class="nv" data-t="stadio"></div>
-</article>
-
-<article class="dos" id="turismo">
-<p class="sec-lab">Dossier</p>
-<h2>Turismo: le presenze crescono, i residenti calano, e non si sa come viene speso il gettito</h2>
-<div class="kfs">
-<div class="kf"><b>912 mila</b><span>presenze in città nel 2024, +8% sul 2023 [[como-2046]]</span></div>
-<div class="kf"><b>86%</b><span>turisti stranieri, in media 2 notti [[como-2046]]</span></div>
-<div class="kf"><b>1.100–1.700</b><span>alloggi in affitto breve, erano 22 nel 2016 [[como-2046]]</span></div>
-<div class="kf"><b>~980 €</b><span>affitto medio al mese di un bilocale (2026) [[affitto-stanza-universitari]]</span></div>
-</div>
-<div class="cols">
-<div><p class="take"><b>Il punto.</b> Il gettito è più che raddoppiato dal 2022 e la riforma lo aumenterà ancora, ma il Comune non sarà più tenuto a dire come lo spende. È la domanda più semplice da fare a ogni candidato.</p>
-<h4>Imposta di soggiorno incassata dal Comune</h4>
-<div class="bars" id="bars"></div>
-<p class="note">Imposta di soggiorno incassata dal Comune, in milioni di euro: 1,86 nel 2022, 2,2 nel 2023, 4,26 nel 2024, 4,85 nel 2025, circa 4,8 previsti nel 2026. Dati accertati nei rendiconti [[Relazione-sulla-gestione-Rendiconto-2025]]; la previsione 2026 è riportata dalla stampa. Tariffe dal 2024: da 2 € (ostelli) a 5 € (hotel 4–5 stelle) a notte.</p>
-<details class="more"><summary>I fatti nel dettaglio</summary>
-<ul class="f">
-<li>Casa: Como è la città più cara della Lombardia dopo Milano, circa 3.300 €/m² in vendita; una stanza per studenti arriva a 750 € al mese. Non esistono studi che misurino quanto pesino gli affitti brevi; i Comuni non possono limitarli. [[le-case-sono-sempre]]</li>
-<li>Lavoro: 23–25 mila addetti al turismo in provincia. Secondo la CGIL solo 2 su 10 sono stabili, con stipendi medi sotto i 13 mila € lordi l'anno. [[lavoro-precario]]</li>
-<li>Regole già in vigore: da giugno 2025 gruppi guidati di massimo 25 persone in centro, niente microfoni e niente procacciatori di clienti. I pullman non entrano nella ZTL e pagano la sosta 10 €/ora, ma non c'è un ticket d'ingresso. [[vieta-i-buttadentro]]</li>
-<li>La riforma dell'imposta di soggiorno, approvata 19 voti a 11 e in vigore dal 1° marzo 2027, porta le notti tassate da 4 a 7, alza le multe e toglie l'obbligo di pubblicare le opere finanziate. [[multe-record-per-la-tassa]]</li>
-<li>Nell'estate 2025 residenti abbonati in coda fino a 45 minuti in biglietteria alla funicolare per Brunate, insieme ai turisti. <span data-sondaggio>Secondo EspansioneTv il turismo di massa è un problema per circa un comasco su tre.</span> [[funicolare-como-brunate|sondaggio-piepoli]]</li>
-</ul>
-</details>
-</div>
-<div class="pos">
-<h4>Le posizioni</h4>
-<dl>
-<dt>Bottone</dt><dd>Non si è espresso.</dd>
-<dt>Cecconi</dt><dd>Il turismo dà lavoro povero: tutele contrattuali per le concessioni comunali, tavolo con i sindacati, edilizia pubblica. [[debutta-la-lista-civica]]</dd>
-<dt>Clark</dt><dd>Il più dettagliato: ticket per i pullman, più notti tassate, sconti per i residenti, una tessera che apre ville e musei gratis ai comaschi. [[adamsindacocomo]]</dd>
-<dt>Cosenza</dt><dd>Nessuna proposta specifica finora.</dd>
-<dt>Rapinese</dt><dd>La linea dei limiti: tetto ai gruppi, stop ai procacciatori, più notti tassate, sosta cara per i pullman. [[vieta-i-buttadentro|multe-record-per-la-tassa]]</dd>
-<dt>Centrodestra</dt><dd>Nessun candidato. FdI accusa la giunta di saper solo vietare. [[tufano-contro-buttadentro]]</dd>
-</dl>
-</div>
-</div>
-<div class="nv" data-t="turismo"></div>
-</article>
-
-<article class="dos" id="edifici">
-<p class="sec-lab">Dossier</p>
-<h2>Edifici fermi: nessuno dei grandi contenitori ha un cantiere aperto</h2>
-<p class="take"><b>Il punto.</b> La giunta ha scelto di affidare quasi tutto ai privati, con partenariati e vendite. Due aste del Politeama sono andate deserte, il costo della Ticosa è salito a circa 36 milioni e la proposta su Muggiò è stata bocciata dallo stesso Comune: il prossimo sindaco eredita iter avviati, non opere.</p>
-<p>Il censimento comunale del 2021 conta 48 aree dismesse per 217.000 m²: 32 immobili abbandonati, quasi tutti privati, e 16 edifici storici. La Ticosa non era inclusa, perché considerata area strategica. [[mappa-aree-dismesse]]</p>
-<details class="more"><summary>I 10 edifici, uno per uno</summary>
-<div class="tw"><table class="stack" id="ed"></table></div>
-</details>
-<div class="nv" data-t="edifici"></div>
-</article>
-
-<article class="dos" id="cultura">
-<p class="sec-lab">Dossier</p>
-<h2>Cultura e sport: musei chiusi dal 2023, palazzetto fermo dal 2013, associazioni in rotta con la giunta</h2>
-<p class="take"><b>Il punto.</b> Lo sport professionistico avanza con soldi privati, quello di base resta senza impianti. Sulla cultura la giunta ha puntato su pochi grandi eventi e ha tagliato i contributi alle associazioni.</p>
-<div class="cols">
-<div>
-<details class="more"><summary>Cultura: i fatti</summary>
-<ul class="f">
-<li>Museo archeologico e Museo storico sono chiusi per lavori dal 2023; il costo è salito da 5 a quasi 7 milioni e la riapertura è stata rinviata più volte. [[musei-cittadini-chiusi]]</li>
-<li>Il Tesoro di Como, circa mille monete d'oro romane, è esposto dal 4 dicembre 2026. La mostra su Turner (estate 2026) è costata al Comune 685 mila €, contro i 450 mila previsti. [[artribune]]</li>
-<li>Villa Olmo: restauro PNRR da circa 9 milioni, facciata finita a marzo 2026, riapertura ufficiale non annunciata. [[fiorisce-letteralmente-villa-olmo]]</li>
-<li>La convenzione con il Teatro Sociale (100 mila € l'anno) scade a fine 2026. [[teatro-sociale-rinnovata]]</li>
-<li>A gennaio 2026 46 associazioni hanno scritto al sindaco dopo l'aumento da 10 a 30 volte delle tariffe dei centri civici; i contributi alle associazioni sono in forte calo. [[46-associazioni]]</li>
-</ul>
-</details>
-</div>
-<div>
-<details class="more"><summary>Sport: i fatti</summary>
-<ul class="f">
-<li>Muggiò: palazzetto chiuso dal 2013, piscina dal 2019. Progetto da 10 milioni revocato nel 2023, proposta privata da 55 milioni bocciata a settembre 2026, nuovo avviso fino a 25 milioni. [[muggio-nuovo-bando|bocciata-proposta-privati]]</li>
-<li>Piscine e palaghiaccio passati a gestori privati dal 2025, con nuove tariffe; la piscina Sinigaglia è rimasta chiusa un anno invece di quattro mesi. [[impianti-sportivi-a-privati]]</li>
-<li>Le società di basket hanno contestato il bando per la palestra Ronchetti: la procedura è stata sospesa e poi revocata a marzo 2026. Le squadre di calcio femminile giocano fuori città. [[palestra-ronchetti|como-women]]</li>
-</ul>
-</details>
-<div class="pos" style="margin-top:14px">
-<h4>Le posizioni</h4>
-<dl>
-<dt>Bottone, Cosenza, centrodestra</dt><dd>Nessuna proposta; il PD ha criticato la gestione della palestra Ronchetti, Forza Italia i ritardi su Muggiò. [[palestra-di-via-giulini|piscina-di-muggio]]</dd>
-<dt>Cecconi</dt><dd>Riaprire musei, piscine e impianti chiusi o poco usati. [[debutta-la-lista-civica]]</dd>
-<dt>Clark</dt><dd>Nuovi musei, recupero del Baradello, Muggiò "al più presto", sport per anziani. [[adamsindacocomo]]</dd>
-<dt>Rapinese</dt><dd>Rivendica i musei, il Turner e il Tesoro; su Muggiò difende la scelta di scaricare il rischio sui privati. [[artribune|muggio-nuovo-bando]]</dd>
-</dl>
-</div>
-</div>
-</div>
-<div class="nv" data-t="cultura"></div>
-</article>
-
-<article class="dos" id="altri">
-<p class="sec-lab">Dossier</p>
-<h2>Gli altri temi in discussione</h2>
-<ul class="f">
-<li><b>Sanità.</b> Al pronto soccorso del Sant'Anna la permanenza media è di circa 10 ore (dati 2025), con quasi 100 persone in attesa nei giorni di caldo di luglio 2026. È competenza regionale, ma pesa sul giudizio dei cittadini<span data-sondaggio> (19% la indica tra i problemi)</span>. [[si-attende-fino-a-10-ore|raffica-di-malori|sondaggio-piepoli]]</li>
-<li><b>Lungolago.</b> Il cantiere delle paratie si è chiuso nel 2025 dopo 17 anni, ma i parapetti provvisori sono danneggiati; la Regione ha accantonato 1,7 milioni per quelli definitivi e il passaggio delle paratie al Comune non è formalizzato. [[parapetti-semplici]]</li>
-<li><b>Verde.</b> La variante per i giardini a lago prevede più spazio per eventi e un parcheggio per lo stadio; la Soprintendenza ha bloccato la sostituzione dei ciliegi di via XX Settembre. [[giardini-a-lago]]</li>
-<li><b>Scuole.</b> Oltre alla Corridoni, il ricorso delle famiglie contro la chiusura della scuola di Ponte Chiasso, respinto dal TAR. [[scuola-di-ponte-chiasso]]</li>
-<li><b>Giovani e università.</b> Le nuove iscrizioni all'Insubria (sedi di Como e Varese) sono calate negli ultimi anni; una stanza per studenti è arrivata a 750 € al mese. [[stanzette-per-gli-universitari]]</li>
-</ul>
-</article>
-
-</div>
-</section>
-
-<div class="chapter" id="cap4"><div class="in"><span>4</span><div><b>Conti e mandato</b><em>dove vanno i soldi e cosa ha fatto la giunta</em></div></div></div>
-<section class="band alt" id="conti">
-<div class="in">
-<p class="sec-lab">I conti del Comune</p>
-<h2>Entrano più soldi che mai, se ne spendono pochi per le opere</h2>
-<p>Tutti i dati vengono dai rendiconti ufficiali 2019–2025 e dal bilancio 2026–2028. Servono a mettere tutti d'accordo sui numeri prima di giudicare promesse e accuse. In sintesi: il Comune incassa il 20% in più rispetto al 2019, ha quasi azzerato il debito e accumula liquidità, ma ogni anno realizza solo una piccola parte degli investimenti che mette in bilancio. [[bilancio-preventivo-e-consuntivo|Nota-integrativa]]</p>
-<div class="kfs">
-<div class="kf"><b>143 mln €</b><span>entrate 2025, erano 119 nel 2019 (+20%) [[Relazione-sulla-gestione-Rendiconto-2025]]</span></div>
-<div class="kf"><b>110 mln €</b><span>spesa corrente 2025, era 90 nel 2019 (+22%) [[Relazione-sulla-gestione-Rendiconto-2025]]</span></div>
-<div class="kf"><b>18%</b><span>degli investimenti previsti impegnati nel 2025 [[Relazione-sulla-gestione-Rendiconto-2025]]</span></div>
-<div class="kf"><b>39,1 mln €</b><span>avanzo libero a fine 2025 [[Parere-Revisori]]</span></div>
-<div class="kf"><b>163 mln €</b><span>in cassa a fine 2025, erano 134 nel 2023 [[Parere-Revisori]]</span></div>
-<div class="kf"><b>1,7 mln €</b><span>debito residuo, nessun mutuo dal 2012 [[Relazione-sulla-gestione-Rendiconto-2025|DUP-2026]]</span></div>
-</div>
-
-<h3 class="ct">1. Le opere: quanto si mette in bilancio e quanto si fa davvero</h3>
-<p class="note">Spesa in conto capitale, milioni di euro. La barra chiara è lo stanziato, quella piena l'impegnato (lavori affidati); a destra quanto è stato pagato nell'anno.</p>
-<div class="inv" id="inv"></div>
-<p class="note">Una parte degli impegni slitta agli anni successivi (fondo pluriennale vincolato, 42 mln a fine 2025), quindi la percentuale sottostima un po' i lavori avviati. Nel 2025 sono stati destinati agli investimenti 31,5 mln di avanzo, ma impegnati solo 17,5.</p>
-<p class="take"><b>Il punto.</b> Con Rapinese la capacità di spesa è migliorata rispetto agli anni peggiori della giunta precedente (15% nel 2021, 27% nel 2023–2024) ma è tornata al 18% nel 2025. Lo stanziato è raddoppiato, il fatto no.</p>
-
-<div class="cols" style="margin-top:28px">
-<div>
-<h3 class="ct">2. Come si ripartisce la spesa</h3>
-<p class="note">Spesa corrente impegnata nel 2025 per area, milioni di euro, e variazione rispetto al 2019.</p>
-<div class="hb mis" id="mis"></div>
-<p class="note">Il 59% della spesa corrente è acquisto di beni e servizi (65 mln): appalti per rifiuti, manutenzioni, servizi sociali. Il personale costa circa 25 mln l'anno, stabile dal 2019.</p>
-</div>
-<div>
-<h3 class="ct">3. Da dove arrivano</h3>
-<p class="note">Entrate accertate, milioni di euro.</p>
-<div class="tw"><table class="stack" id="ent"></table></div>
-<p class="note">* Dal 2024 l'Irpef si contabilizza per cassa: il dato non è del tutto confrontabile con gli anni prima. n.c.: dato 2019 non confrontabile.</p>
-<ul class="f" style="margin-top:12px;font-size:15px">
-<li>L'addizionale Irpef è scesa dallo 0,80% (2022) allo 0,70% (2025), con esenzione fino a 15.000 €. Nello stesso periodo IMU e Tari sono salite di circa 7 mln. [[addizionale-comunale-irpef-2026|giochetto-di-rapinese]]</li>
-<li>Sosta: la gestisce Como Servizi Urbani, che nel 2025 ha versato al Comune 5,65 mln (2 una tantum); i ricavi della sosta sono passati da 6,7 mln (2023) a circa 7,8 (stima 2025). [[rincari-dei-parcheggi]]</li>
-<li>Delle multe ne viene incassato solo il 55–57%. [[Parere-Revisori]]</li>
-</ul>
-</div>
-</div>
-
-<h3 class="ct" style="margin-top:28px">4. Quanto costano sindaco e giunta</h3>
-<div class="cols">
-<div>
-<div class="tw"><table class="stack" id="ind"></table></div>
-<p class="note">Indennità lorde mensili. L'aumento deriva dalla legge di bilancio 2022, che vale per tutti i sindaci d'Italia; la giunta Landriscina lo ha applicato a febbraio 2022 nella forma più graduale. Dal 2024 l'importo è a regime.</p>
-</div>
-<div>
-<ul class="f" style="font-size:15px">
-<li>Il sindaco è passato da circa <b>46 mila €</b> lordi l'anno (fino al 2021) a <b>115.920 €</b> (2024 e 2025). Rapinese percepisce l'indennità piena: non risultano rinunce o riduzioni. [[DGC-n.-20|/compensi/|aumento-compensi]]</li>
-<li>Costo totale di giunta, presidente e consiglieri: <b>683 mila €</b> (2023), <b>820 mila €</b> (2024), <b>742 mila €</b> (2025). Con le indennità di prima sarebbe stato circa 330 mila (stima). [[/compensi/]]</li>
-<li>Dopo le uscite di agosto 2024 la giunta è passata da 9 a 7 assessori; il sindaco ha preso la delega al Personale. [[nuovo-assetto-di-giunta]]</li>
-<li>I consiglieri prendono un gettone di 69,72 € a seduta, nessuno oltre 2.600 € l'anno. [[/compensi/]]</li>
-<li>Nello stesso periodo i dipendenti sono scesi da 703 (giugno 2022) a 644 (maggio 2025), e a febbraio 2026 c'è stato uno sciopero dopo il taglio di circa 179 mila € al fondo per la produttività. [[personale-degli-enti-locali|DUP-2026]]</li>
-</ul>
-</div>
-</div>
-
-<h3 class="ct" style="margin-top:28px">5. Cosa prevede il bilancio 2026–2028</h3>
-<div class="tw"><table class="stack" id="prev"></table></div>
-<p class="note">Milioni di euro, previsione iniziale. Gli investimenti a preventivo sono bassi perché l'avanzo si applica in corso d'anno. Nessun nuovo mutuo; Irpef confermata allo 0,70% per il 2026. PD e Lega hanno definito il bilancio "povero" e "senza visione".</p>
-
-<details class="more"><summary>Grandi opere e PNRR: i costi</summary>
-<ul class="f">
-<li><b>PNRR:</b> 26,9 mln assegnati al Comune, 17,1 erogati (febbraio 2026). Le voci maggiori: bus elettrici e a basse emissioni (11,3 mln, quasi tutti erogati), Villa Olmo (8,8 mln, 4 erogati), polo infanzia di via Longhena (1,9), campo CONI (1,7), nido Peter Pan (1,2). [[Parere-Revisori]]</li>
-<li><b>Ticosa:</b> da 26–27 mln (2024) a circa 36 mln (luglio e novembre 2026; quote indicate: circa 17 pubblici e 18 Acinque); bonifica stimata in circa 11 mln, in verifica. [[vola-a-36|spunta-il-progetto-della-bonifica|ticosa-aumento-tariffe]]</li>
-<li><b>Muggiò:</b> costo stimato del palazzetto da 6,9 mln (2017) a 11 (2021); proposta privata da 55 mln respinta a settembre 2026; nuovo avviso con contributo pubblico massimo di 25 mln. [[bocciata-proposta-privati]]</li>
-<li><b>Villa Olmo:</b> oltre 11 mln di interventi; le serre (oltre 2 mln) sono alla quarta proroga, fino a febbraio 2027. [[fiorisce-letteralmente-villa-olmo|serre-di-villa-olmo]]</li>
-<li><b>Paratie:</b> opera regionale da 32,5 a 38 mln secondo le fonti, cantiere concluso a marzo 2025. [[paratie-lungolago-d59fe542|il-nuovo-lungolago]]</li>
-</ul>
-</details>
-
-<div class="rules" style="margin-top:18px"><b>Le domande sui conti da fare a ogni candidato</b><ul>
-<li>Come spenderà i 39 milioni di avanzo libero, e in quanto tempo?</li>
-<li>Come porterà gli investimenti realizzati oltre il 18–27% di oggi, con meno personale?</li>
-<li>Tasse e tariffe: Irpef, Tari, sosta e imposta di soggiorno salgono, scendono o restano?</li>
-<li>Quanto costano le sue proposte, e con quali coperture?</li>
-<li>Indennità della giunta: le conferma, le riduce, quanti assessori nominerà?</li>
-</ul></div>
-<p class="note" style="margin-top:12px">Fonti: relazioni sulla gestione dei rendiconti 2019–2025, parere dei revisori sul rendiconto 2025, nota integrativa al bilancio 2026–2028, DUP 2026–2028, delibera di Giunta 20/2022 e tabelle dei compensi degli amministratori 2022–2025, stampa locale.</p>
-</div>
-</section>
-
-<section class="band op" id="bilancio">
-<div class="in">
-<p class="sec-lab">Bilancio di mandato 2022–2027</p>
-<h2>Il mandato 2022–2027 messo in fila: cosa è stato fatto, cosa no, cosa è contestato</h2>
-<p class="opint">Le promesse del programma 2022 e le principali scelte della giunta Rapinese, con lo stato degli atti. Ogni punto ha la sua fonte; il giudizio spetta a chi legge.</p>
-<div class="opg">
-<div class="opc ok"><h3>Realizzato</h3><ul>
-<li>Personale ridotto da 703 a 644 dipendenti (−8%); fornitori pagati prima della scadenza; debito quasi azzerato. [[personale-degli-enti-locali|DUP-2026]]</li>
-<li>Addizionale Irpef scesa dallo 0,80% allo 0,70%. [[addizionale-comunale-irpef-2026]]</li>
-<li>Regole sul turismo: gruppi di massimo 25 persone, stop ai procacciatori, imposta di soggiorno su 7 notti. Gettito passato da 1,9 a 4,85 milioni. [[vieta-i-buttadentro|multe-record-per-la-tassa]]</li>
-<li>Nidi, piscine e palaghiaccio aperti alla gestione di privati e terzo settore. [[nidi-comunali-apertura|impianti-sportivi-a-privati]]</li>
-<li>Canone dello stadio raddoppiato nel 2024; mostra su Turner e sede del Tesoro di Como. [[nuovo-sinigaglia-quanto-costa|artribune]]</li>
-<li>Manutenzione ordinaria di strade e marciapiedi: 4–6 milioni l'anno. [[stanziati-4-milioni|maxi-piano-asfalti]]</li>
-</ul></div>
-<div class="opc no"><h3>Promesso nel 2022, non realizzato</h3><ul>
-<li>I 1.000 posti auto per residenti: nessun posto nuovo, progetto all'ex Stecav sospeso, parcheggio di San Giovanni chiuso per ricorsi. [[parlava-di-1000|ex-scalo-merci]]</li>
-<li>Ticosa: nessun cantiere; il costo è passato da 27 a circa 36 milioni. [[vola-a-36]]</li>
-<li>Muggiò: due progetti tramontati in quattro anni, palazzetto chiuso dal 2013. [[muggio-nuovo-bando]]</li>
-<li>Il vigile di quartiere: organico in calo, concorso 2026 chiuso senza idonei. [[programma-elettorale-rapinese|aspiranti-vigili]]</li>
-<li>La ZTL in Borgovico e in centro, legata ai parcheggi mai fatti. [[programma-elettorale-rapinese]]</li>
-<li>Musei civici chiusi dal 2023, riapertura rinviata più volte; Politeama con due aste deserte. [[musei-cittadini-chiusi|seconda-asta-deserta]]</li>
-<li>Investimenti: impegnato il 27% di quelli previsti nel 2024 e il 18% nel 2025, con 39 milioni di avanzo libero e 163 di cassa. [[Relazione-sulla-gestione-Rendiconto-2025|decine-di-milioni]]</li>
-</ul></div>
-<div class="opc ct"><h3>Scelte contestate</h3><ul>
-<li><b>Deleghe.</b> Il sindaco tiene urbanistica, mobilità, patrimonio, sport, sicurezza, personale, turismo e commercio; gli assessori revocati non sono stati sostituiti. [[nuovo-assetto-di-giunta|deleghe-giunta-como]]</li>
-<li><b>Contenziosi e proteste.</b> Con 46 associazioni per i rincari dei centri civici (il sindaco ha definito le proteste "stucchevoli e insopportabili"); con i giostrai, ricorso vinto da loro al TAR; con società di basket, ciclisti, genitori della Corridoni e comitato dello stadio. Sui disagi nei giorni di partita, a novembre 2024: "C'è un disagio? Me ne frego. La città deve vivere." [[46-associazioni|me-ne-frego|rincari-centri-civici]]</li>
-<li><b>Trasparenza.</b> Il nuovo progetto dello stadio è arrivato in consiglio dopo un accesso agli atti dell'opposizione. La riforma dell'imposta di soggiorno elimina l'obbligo di pubblicare le opere finanziate con il gettito e il tavolo con gli albergatori. [[multe-record-per-la-tassa]]</li>
-</ul></div>
-<div class="opc ef"><h3>Effetti su cittadini e associazioni</h3><ul>
-<li>Sosta: 3 € l'ora giorno e notte in 11 vie, 376 posti gratuiti diventati a pagamento. [[tariffa-vulcano]]</li>
-<li>Associazioni: tariffe dei centri civici aumentate da 10 a 30 volte, contributi in calo. [[46-associazioni]]</li>
-<li>Famiglie: Tari in aumento e tolta l'esenzione per Isee sotto 8.000 €; chiuso il nido Magnolia. [[tari-2025|asilo-magnolia]]</li>
-<li>Sport di base: impianti fermi o affidati a privati con nuove tariffe; squadre femminili costrette a giocare fuori città. [[impianti-sportivi-a-privati|como-women]]</li>
-</ul></div>
-</div>
-<p class="opend">Sugli atti: realizzate soprattutto le misure che dipendevano da una delibera (tariffe, tasse, regolamenti, affidamenti a terzi); non avviate le opere che richiedevano progetti, gare e cantieri.<span data-sondaggio> Nel sondaggio Piepoli di maggio 2026 il 78% dava un giudizio negativo sul sindaco e il 51% riteneva peggiorata la qualità della vita; per LAB21, a novembre, il gradimento era al 51,5%.</span></p>
-<p class="oprep">Il sindaco sostiene che sui 1.000 posti auto "l'iter è avviato, la promessa mantenuta". Sindaco e giunta, come ogni candidato, possono inviare una replica dal modulo in fondo alla pagina: la pubblichiamo per intero.</p>
-</div>
-</section>
-
-<div class="chapter" id="cap5"><div class="in"><span>5</span><div><b>Da qui al voto</b><em>scadenze, notizie e fonti</em></div></div></div>
-<section class="band" id="agenda">
-<div class="in">
-<p class="sec-lab">Da qui al voto</p>
-<h2>Le scadenze della campagna e le decisioni che erediterà il prossimo sindaco</h2>
-<div class="cols">
-<div>
-<h4 style="margin-top:0">Calendario</h4>
-<ul class="cal" id="cal"></ul>
-<div class="rules"><b>Come si vota a Como</b><ul>
-<li>Vince al primo turno chi supera il 50% dei voti validi; altrimenti ballottaggio tra i primi due due settimane dopo. [[tuttitalia]]</li>
-<li>Si eleggono 32 consiglieri; chi vince ha un premio fino al 60% dei seggi. [[legge-elettorale-comuni|tuttitalia]]</li>
-<li>Voto disgiunto ammesso; gli apparentamenti per il ballottaggio vanno dichiarati entro 7 giorni (art. 72 del Testo unico enti locali). [[legge-elettorale-comuni]]</li>
-</ul></div>
-</div>
-<div>
-<h4 style="margin-top:0">Decisioni in sospeso</h4>
-<ul class="todo" id="todo"></ul>
-</div>
-</div>
-</div>
-</section>
-
-<section class="band alt" id="novita">
-<div class="in">
-<p class="sec-lab">Novità</p>
-<h2>Le notizie della campagna, settimana per settimana</h2>
-<p class="note">Dalle testate locali, aggiornate ogni lunedì. Ogni notizia compare anche nel dossier o nella scheda a cui si riferisce.</p>
-<div class="chips" id="chips" role="group" aria-label="Filtra per tema"></div>
-<div class="feed" id="feed"><p class="note">Caricamento delle novità…</p></div>
-</div>
-</section>
-
-<section class="band" id="scrivi">
-<div class="in">
-<p class="sec-lab">Scrivi al Faro</p>
-<h2>Una domanda, un errore, un'informazione da aggiungere?</h2>
-<p class="note" style="max-width:62ch">Il messaggio arriva direttamente alla redazione del Faro. Le segnalazioni con una fonte vengono verificate e, se confermate, entrano nella pagina. L'email è facoltativa: serve solo se vuoi una risposta.</p>
-<form class="wf" id="wf" novalidate>
-<fieldset><legend>1. Di cosa si tratta?</legend><div class="chips">
-<label><input type="radio" name="tipo" value="Domanda" required><span>Ho una domanda</span></label>
-<label><input type="radio" name="tipo" value="Errore da correggere"><span>Segnalo un errore</span></label>
-<label><input type="radio" name="tipo" value="Informazione da aggiungere"><span>Ho un'informazione</span></label>
-<label><input type="radio" name="tipo" value="Consiglio sul sito"><span>Un consiglio sul sito</span></label>
-</div></fieldset>
-<div class="step2" id="wf2" hidden>
-<label class="fld"><b>2. Su quale tema?</b><select name="tema" id="wftema"><option>Candidati e coalizioni</option><option>Mobilità e sicurezza</option><option>Stadio e Como 1907</option><option>Turismo</option><option>Edifici fermi</option><option>Cultura e sport</option><option>Conti del Comune</option><option>Voto e regole</option><option>Altro</option></select></label>
-<label class="fld"><b id="wflab">3. Il tuo messaggio</b><textarea name="messaggio" id="wfmsg" maxlength="3000" required></textarea></label>
-<label class="fld" id="wffonte" hidden><b>Link alla fonte <small>(facoltativo, ma ci aiuta a verificare)</small></b><input type="url" name="fonte" placeholder="https://…" inputmode="url"></label>
-<label class="fld"><b>La tua email <small>(facoltativa, solo per ricevere risposta)</small></b><input type="email" name="email" autocomplete="email" placeholder="nome@esempio.it"></label>
-<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="note" style="margin:0 0 14px">Usiamo i dati solo per rispondere e verificare la segnalazione, poi li cancelliamo. Dettagli in <a href="metodo.html#privacy">Metodo e privacy</a>.</p>
-<button class="send" type="submit" id="wfsend">Invia il messaggio</button>
-<p class="msg" id="wfout" role="status" aria-live="polite"></p>
-</div>
-</form>
-</div>
-</section>
-
-<section class="band" id="fonti">
-<div class="in">
-<h2>Fonti</h2>
-<p class="note">Quasi tutte testate locali; diversi articoli de La Provincia di Como sono a pagamento e sono stati letti solo in estratto. Dove le fonti non concordano è indicato nel testo. Le fonti delle novità sono nelle singole notizie.</p>
-<div id="src"></div>
-<footer><p style="margin-top:20px"><b>Il Faro di Como</b> è un osservatorio indipendente, senza nomi né sponsor e non affiliato a nessun candidato o partito. Raccoglie in un solo posto informazioni pubbliche oggi sparse tra giornali, delibere e bilanci. Le valutazioni di fattibilità sono stime ragionate sui dati disponibili. <a href="metodo.html">Metodo, fonti e privacy</a> · <a href="#scrivi">Scrivi al Faro</a>.</p><p id="contatto" hidden></p></footer>
-</div>
-</section>
-
-<button type="button" class="askbtn" id="askbtn" aria-expanded="false" aria-controls="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 22h4l-.6-12h-2.8z" fill="#f2c46d"/><rect x="9" y="8.6" width="6" height="1.4" fill="#f2c46d"/><rect x="10.4" y="4.6" width="3.2" height="4" fill="#fff"/><path d="M10.2 4.6 12 2.6l1.8 2z" fill="#f2c46d"/><path d="M14 6.6 24 3.6v2z" fill="#fff" opacity=".7"/><path d="M14 6.6 24 7v2z" fill="#ff5a6e" opacity=".8"/><path d="M10 6.6 0 4v2z" fill="#7fd19a" opacity=".8"/></svg>Chiedi al Faro</button>
-<div class="ask" id="ask" role="dialog" aria-label="Chiedi al Faro" hidden>
-<div class="askh"><div><b>Chiedi al Faro</b><span>Cerca tra le informazioni della pagina e ti mostra la fonte</span></div><button type="button" class="askx" aria-label="Chiudi">×</button></div>
+</footer>
+<button type="button" class="askbtn ask-open" aria-haspopup="dialog" aria-controls="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 22h4l-.6-12h-2.8z" fill="#f2c46d"/><rect x="9" y="8.6" width="6" height="1.4" fill="#f2c46d"/><rect x="10.4" y="4.6" width="3.2" height="4" fill="#fff"/><path d="M10.2 4.6 12 2.6l1.8 2z" fill="#f2c46d"/><path d="M14 6.6 24 3.6v2z" fill="#fff" opacity=".7"/><path d="M14 6.6 24 7v2z" fill="#ff5a6e" opacity=".8"/><path d="M10 6.6 0 4v2z" fill="#7fd19a" opacity=".8"/></svg>Chiedi al Faro</button>
+<dialog class="ask" id="ask" aria-modal="true" aria-labelledby="ask-t" aria-describedby="ask-d">
+<div class="askh"><div><b id="ask-t">Chiedi al Faro</b><span id="ask-d">Cerca in tutto il sito e ti mostra la fonte</span></div><button type="button" class="askx" aria-label="Chiudi">×</button></div>
 <div class="asklog" id="asklog" aria-live="polite"></div>
-<div class="asksug" id="asksug" aria-label="Domande suggerite"></div>
-<form class="askf" id="askf"><input id="askq" autocomplete="off" placeholder="Es. quanto prende il sindaco?" aria-label="La tua domanda"><button>Chiedi</button></form>
-<p class="askn">Cerca tra i contenuti di questa pagina e porta al punto giusto, con le fonti. Non trovi la risposta? <a href="#scrivi" id="ask2form">Scrivi al Faro</a>.</p>
-</div>
-
-<script>
-{
-{let sd=7;const rn=()=>(sd=sd*16807%2147483647)/2147483647;let tw='',rf='';for(let x=0;x<1200;){const w=24+Math.floor(rn()*30);if(x+w>548&&x<700){x=700;continue}const h=14+Math.floor(rn()*30);const y=262-h;tw+=`<rect x="${x}" y="${y}" width="${w-2}" height="${h}" fill="${rn()<.5?'#0d2b3e':'#11334a'}"/>`;for(let wy=y+5;wy<258;wy+=9)for(let wx=x+4;wx<x+w-7;wx+=8)if(rn()<.32){tw+=`<rect x="${wx}" y="${wy}" width="3" height="4" fill="#f2c46d" opacity=".8"/>`;if(rn()<.5)rf+=`<rect x="${wx-2}" y="${266+(262-wy)*.45}" width="7" height="1.5" fill="#f2c46d" opacity=".3"/>`}x+=w}document.getElementById('town').innerHTML=tw;document.getElementById('refl').innerHTML=rf}
-const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const MN=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
-const MF=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
-const pd=s=>{const [y,m,d]=String(s).split('-').map(Number);return new Date(y,(m||1)-1,d||1)};
-const fd=s=>{const d=pd(s);return isNaN(d)?'':`${d.getDate()} ${MN[d.getMonth()]} ${d.getFullYear()}`};
-const okUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(String(u||''));
-const td=new Date();const today=new Date(td.getFullYear(),td.getMonth(),td.getDate());
-
-/* dashboard */
-let VOTO=new Date(2027,3,15);const setCd=()=>{const days=Math.round((VOTO-today)/864e5);document.getElementById('cd').textContent=days>0?days:'0'};setCd();
-/* divieto sondaggi (L. 28/2000, art. 8): dai 15 giorni prima del voto spariscono tutti gli elementi data-sondaggio. Senza data ufficiale vale il primo giorno utile (15 aprile), quindi si spegne dal 31 marzo. */
-const pollGate=()=>{if(today>=new Date(VOTO.getTime()-15*864e5)){document.querySelectorAll('[data-sondaggio]').forEach(e=>e.remove());const n=document.getElementById('pollnote');if(n)n.hidden=false}};
-const HB=(id,rows,max)=>{document.getElementById(id).innerHTML=rows.map(r=>`<div><span>${r[0]}</span><b class="${r[2]||''}" style="width:${r[1]/max*100}%"></b><em>${String(r[1]).replace('.',',')}%</em></div>`).join('')};
-HB('hb1',[['Giudizio negativo sul sindaco',78],['Vuole cambiare amministrazione',68],['Qualità della vita peggiorata',51],['Giudizio positivo sul sindaco',22]],100);
-HB('hb2',[['Centrodestra',35],['Centrosinistra',32],['Liste civiche',19,'g']],100);
-HB('hb3',[['Traffico',60],['Viabilità',43],['Tariffe dei parcheggi',41],['Inquinamento',25],['Spazi pubblici agli esercenti',24],['Sanità',19],['Trasporti',18],['Extracomunitari',15],['Fasce deboli e sicurezza percepita',9],['Microcriminalità',8],['Scuola',7],['Nuovo stadio',7],['Attività culturali',5],['Rifiuti',3]],100);
-
-/* candidati in breve: alfabetico */
-const OV=[
-{id:'bottone',n:'Luigi Bottone',st:'an',ar:'Lista di centro',who:'Ex consigliere comunale, uscito da Forza Italia.',pg:'Programma presentato a marzo 2026: parcheggi meno cari, sicurezza, periferie.',f:'Conosce il consiglio comunale.',d:'Pochi sostegni; potrebbe confluire nel centrodestra.'},
-{id:'cecconi',n:'Alessandro Cecconi',st:'uf',ar:'Civica Inséma',who:'32 anni, ricercatore in filosofia all\'USI di Lugano.',pg:'Tre pilastri (casa, lavoro, servizi); programma con costi promesso entro dicembre.',f:'Mette al centro casa e lavoro povero.',d:'Diverse proposte esistono già o non sono di competenza del Comune.'},
-{id:'clark',n:'Adam C. Clark',st:'uf',ar:'Civica Como, E\' tutti noi',who:'57 anni, ex manager Pfizer e Novartis, a Como dal 2013.',pg:'Programma completo online, oltre 100 proposte.',f:'Proposte puntuali, molte sul turismo.',d:'Quasi nessun costo indicato; squadra non ancora nota.'},
-{id:'cosenza',n:'Giuseppe Cosenza',st:'uf',ar:'Centrosinistra, 8 sigle',who:'70 anni, architetto, ex dirigente dell\'Urbanistica di Comune e Provincia.',pg:'Programma in costruzione; posizioni precise su stadio e mobilità.',f:'Competenza tecnica sui grandi dossier urbanistici.',d:'Otto sigle da tenere insieme; programma non ancora scritto.'},
-{id:'rapinese',n:'Alessandro Rapinese',st:'uf',ar:'Sindaco uscente, civica',who:'50 anni, agente immobiliare, sindaco dal 2022.',pg:'Nessun programma 2027: promette di completare gli iter avviati.',f:'Conti in ordine: debito quasi azzerato, fornitori pagati in anticipo.',d:'Grandi opere senza cantiere<span data-sondaggio>; 78% di giudizi negativi (Piepoli)</span>.'},
-{id:'centrodestra',n:'Centrodestra',st:'at',ar:'FdI, Lega, FI, Noi Moderati',who:'Candidato atteso tra fine dicembre e gennaio.',pg:'Nomi in campo: Molinari, Gelpi, Tambini, Favara.',f:'Ha governato Como dal 2017 al 2022 (giunta Landriscina)<span data-sondaggio>; prima coalizione nei sondaggi (35%)</span>.',d:'Divisi sul nome a pochi mesi dal voto.'}
-];
-document.getElementById('ov').innerHTML=OV.map(o=>`<div class="oc${o.st==='at'?' cdx':''}"><span class="ar">${o.ar}</span><h3>${o.n}</h3><p>${o.who}</p><p class="note" style="margin:0">${o.pg}</p><p class="pf"><b>+</b> ${o.f}</p><p class="pf"><b class="m">−</b> ${o.d}</p><a class="more" href="#${o.id==='centrodestra'?'centrodestra':'c-'+o.id}">Scheda completa</a></div>`).join('');
-document.getElementById('chipl').innerHTML=OV.map(o=>`<a href="#${o.id==='centrodestra'?'centrodestra':'c-'+o.id}"><i class="${o.st==='an'?'an':o.st==='at'?'at':''}"></i>${o.n}</a>`).join('');
-
-/* matrice */
-const T=['Mobilità e parcheggi','Stadio e Como 1907','Turismo','Edifici fermi','Cultura e sport','Casa'];
-const MX=[
-['Bottone',['g','Parcheggi meno cari, sicurezza'],['a','Non si è espresso'],['a','Non si è espresso'],['a','Non si è espresso'],['a','Non si è espresso'],['a','Non si è espresso']],
-['Cecconi',['a','Non si è espresso'],['a','Non si è espresso'],['c','Tutele per chi lavora nel turismo'],['g','Censimento e patti, ma su aree quasi tutte private'],['g','Riaprire impianti e musei sottoutilizzati'],['c','Edilizia pubblica e aiuti all\'acquisto, senza cifre']],
-['Clark',['c','PUMS, navette, sconti sosta residenti'],['g','Gestire gli effetti, navetta per lo stadio'],['c','Ticket pullman, sconti ai residenti'],['c','Ticosa parcheggio, Politeama museo'],['c','Nuovi musei, Baradello, Muggiò'],['g','"Casa Como" senza dettagli']],
-['Cosenza',['c','Città libera dalle auto, autosili, viali senza traffico'],['c','Sì allo stadio, no a Pulesin, Corridoni e 99 anni'],['a','Nessuna proposta specifica'],['c','Ticosa hub giovani, Sant\'Anna per le imprese (2021)'],['a','Nulla di specifico'],['g','Housing sociale in Ticosa (2021)']],
-['Rapinese',['c','Sosta più cara, bici a mano in centro, autosili'],['c','A favore senza riserve'],['c','Limiti ai gruppi, più notti tassate'],['c','Iter avviati, nessun cantiere'],['c','Rivendica musei e grandi mostre'],['a','Nessuna misura di rilievo']],
-['Centrodestra',['g','"I comaschi non sono un bancomat" (FdI)'],['g','FI contro la chiusura della Corridoni'],['g','FdI critica i divieti'],['a','Nessuna linea'],['g','FI critica gli eventi della giunta'],['a','Nessuna linea']]
-];
-document.getElementById('mx').innerHTML=`<thead><tr><th>Candidato</th>${T.map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>${MX.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(c=>`<td><span class="${c[0]}">${c[1]}</span></td>`).join('')}</tr>`).join('')}</tbody>`;
-
-/* agenda */
-const CAL=[
-['2026-12-31','Entro dicembre','Inséma promette il programma completo con costi e coperture.'],
-['2026-12-31','31 dicembre','Scade la convenzione del Comune con il Teatro Sociale.'],
-['2027-01-01','1 gennaio','Altri 120 posti auto gratuiti diventano a pagamento (stima della stampa). [[pagamento-decine-di-parcheggi]]'],
-['2027-01-31','Gennaio','Atteso il candidato del centrodestra.'],
-['2027-03-01','1 marzo','Entra in vigore la nuova imposta di soggiorno su 7 notti.'],
-['2027-03-20','Marzo–aprile','Presentazione delle liste, 30 giorni prima del voto.'],
-['2027-04-15','15 apr – 15 giu','Primo turno, data da fissare (probabile maggio). Ballottaggio due settimane dopo.',1]
-];
-document.getElementById('cal').innerHTML=CAL.map(c=>`<li class="${c[3]?'v':''}"><time>${c[1]}</time><span>${c[2]}</span></li>`).join('');
-document.getElementById('nextd').innerHTML=CAL.filter(c=>pd(c[0])>=today).slice(0,4).map(c=>`<li><time>${c[1]}</time> · ${c[2]}</li>`).join('');
-const TODO=[
-['Stadio','Dichiarare o no il pubblico interesse, decidere durata della concessione (80 anni) e parcheggi.'],
-['Scuola Corridoni','Demolire per l\'autosilo o tenerla: la chiusura è sospesa dal Consiglio di Stato.'],
-['Ticosa','Firmare o rivedere il partenariato con Acinque, salito a circa 36 milioni, e chiudere la bonifica.'],
-['Muggiò','Trovare un privato con il nuovo avviso fino a 25 milioni, dopo due progetti falliti.'],
-['Parcheggio San Giovanni','Aprire i 396 posti già pronti, bloccati dai ricorsi.'],
-['Politeama','Terza asta attesa entro fine 2026, senza più vincoli d\'uso, dopo due aste deserte.'],
-['Lungolago','Parapetti definitivi (1,7 milioni dalla Regione) e passaggio delle paratie al Comune.'],
-['Traffico','Adottare il primo piano della mobilità sostenibile (PUMS), mai fatto.'],
-['Musei civici','Riaprire Museo archeologico e Museo storico, chiusi dal 2023.'],
-['Case popolari','Recuperare i 254 alloggi comunali sfitti affidati ad ALER.'],
-['Teatro Sociale','Rinnovare la convenzione in scadenza a fine 2026.']
-];
-document.getElementById('todo').innerHTML=TODO.map(t=>`<li><b>${t[0]}</b>${t[1]}</li>`).join('');
-
-/* imposta di soggiorno */
-const G=[['2022',1.86],['2023',2.2],['2024',4.26],['2025',4.85],['2026',4.8,1]];
-document.getElementById('bars').innerHTML=G.map(g=>`<div class="bar"><span>${g[0]}</span><div class="${g[2]?'p':''}" style="width:${g[1]/4.85*100}%"></div><em>${g[1].toFixed(1).replace('.',',')} mln${g[2]?' (prev.)':''}</em></div>`).join('');
-
-/* edifici */
-const E=[
-['Ex Ticosa','Comune','Oltre 40 anni','Parcheggio con fotovoltaico in partenariato con Acinque: presentato a 27 mln, ora circa 36 (quote indicate: circa 17 pubblici e 18 Acinque). Concessione di 32 anni e mezzo, circa 1.000 posti a 2,50 €/ora. Bonifica stimata in circa 11 mln, in verifica. Pubblico interesse non ancora dichiarato. [[vola-a-36|ticosa-aumento-tariffe|piovono-critiche]]','Nessun cantiere'],
-['Teatro Politeama','Comune, dal 2023','—','Il Comune vende invece di restaurare (recupero stimato 20 mln). Aste deserte a marzo e giugno 2026, base 3,82 e 3,25 mln. A novembre tolti i vincoli d\'uso; nuova perizia: 4,39 mln. [[seconda-asta-deserta|terza-asta-il-valore-risale|approda-in-consiglio]]','Terza asta attesa entro fine 2026'],
-['Ex ospedale Sant\'Anna','ASST Lariana e Regione','Accordo del 2003','Asta del 2016 da 22,5 mln senza esito. Edifici con cedimenti; recuperati solo monoblocco e Casa di Comunità.','La Regione prende tempo'],
-['Ex San Martino','ASST Lariana','—','Servono oltre 12 mln. La proposta PD di farne un parco è stata bocciata ad agosto 2026. [[ex-san-martino]]','Fermo'],
-['Palazzetto e piscina di Muggiò','Comune','2013 e 2019','Progetto da 10 mln revocato nel 2023, proposta privata da 55 mln bocciata a settembre 2026. Nuovo avviso fino a 25 mln. [[muggio-nuovo-bando]]','Nessun aggiudicatario'],
-['Parcheggio ex scalo San Giovanni','Comune','Pronto, mai aperto','396 posti auto e 29 per bus a 1 €/ora, massimo 5 € al giorno. [[ex-scalo-merci]]','Bloccato dai ricorsi'],
-['Caserma De Cristoforis','Demanio','Al Demanio dal 2022','Cittadella degli uffici pubblici; il costo è salito da 37 a 65 mln.','Cantiere atteso nel 2027'],
-['Ex Danzas','Privati','Da anni','Hotel da 152 camere approvato circa 12 anni fa e mai fatto.','Fermo'],
-['Scuola Corridoni','Comune','—','La giunta vuole demolirla per un autosilo per quartiere e stadio. [[scuola-da-abbattere]]','Chiusura sospesa dal Consiglio di Stato'],
-['Villa Olmo','Comune','—','Restauro PNRR da circa 9 mln, facciata conclusa a marzo 2026.','Riapertura non annunciata']
-];
-document.getElementById('ed').innerHTML=`<thead><tr><th>Edificio</th><th>Proprietà</th><th>Fermo da</th><th>Situazione</th><th>Stato a dicembre 2026</th></tr></thead><tbody>${E.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('')}</tbody>`;
-
-/* schede complete, alfabetico */
-const C=[
-{id:'bottone',s:'Lista di centro, programma su parcheggi e sicurezza senza dettagli.',n:'Luigi Bottone',tag:'Lista di centro',
-d:[['Chi è','Ex consigliere comunale, uscito da Forza Italia. Candidato da febbraio 2026, aperto a un candidato unico del centrodestra. [[luigi-bottone]]'],['Squadra','Nota solo un\'insegnante della scuola Corridoni.']],
-pt:'Le proposte',
-p:[['Parcheggi meno cari per i residenti','md','media','Si può fare rivedendo le tariffe, ma riduce le entrate della sosta, che vanno compensate.'],['Più sicurezza e attenzione alle periferie','na','n.v.','Programma presentato a marzo 2026 senza dettagli disponibili.']],
-v:'Per ora senza alleanze dichiarate; si è detto aperto a un candidato unico del centrodestra, quindi potrebbe non arrivare alla scheda.'},
-{id:'cecconi',s:'Programma centrato su casa e lavoro; diverse proposte esistono già o non sono di competenza del Comune.',n:'Alessandro Cecconi',tag:'Civica Inséma',
-d:[['Chi è','32 anni, nato a Cantù. Dottorato in Filosofia a Ginevra, ricercatore all\'USI di Lugano. Nessuna esperienza politica o amministrativa. [[debutta-la-lista-civica]]'],['Squadra','Cofondatrice Ilaria Grignoli, 30 anni, economia dei beni culturali a Ca\' Foscari. Lista nata in meno di un mese; gli altri componenti non sono ancora candidati.'],['Finanziamento','Non dichiarato. Nessun sito ufficiale trovato.']],
-pt:'Le proposte, una per una',
-p:[['Più edilizia residenziale pubblica','lo','bassa','Il Comune ha già 254 case popolari sfitte su 686 affidate ad ALER: prima di costruire va recuperato il patrimonio vuoto. Nessuna cifra indicata.'],['Aiuti all\'acquisto per redditi medio-bassi','lo','bassa','È spesa corrente nuova senza copertura indicata; con prezzi a 3.300 €/m² un contributo comunale sposta poco.'],['Tutele contrattuali obbligatorie per ottenere concessioni comunali','lo','bassa','Negli appalti il contratto collettivo è già obbligatorio per legge (codice del 2023). Imporlo a bar e hotel per un dehors esce dalle competenze del Comune e rischia l\'annullamento al TAR.'],['Tavolo permanente con sindacati e associazioni','hi','alta','Costa poco, ma da solo non cambia salari e contratti.'],['Censimento degli immobili sfitti e dismessi','hi','alta','Esiste già dal 2021 (48 aree): va aggiornato, non rifatto.'],['Restituire le 32 aree dismesse con patti di collaborazione','lo','bassa','Quasi tutte le 32 aree sono private, mentre i patti funzionano sui beni pubblici. Il regolamento comunale del 2023 vale solo per gli enti del terzo settore.'],['Riaprire i nidi in gestione comunale','lo','bassa','Contratti in corso da rispettare e, secondo il Comune, un costo per bambino quasi doppio (16.786 € contro 8.341 €).'],['Riaprire piscine e impianti chiusi','md','media','Muggiò è fermo dal 2013 sotto due giunte: servono decine di milioni e uffici capaci di gestire il cantiere.'],['"Como seconda in Lombardia per affitti, ultima per stipendio mediano"','na','n.v.','Dato senza fonte. I frontalieri pagano le tasse in Svizzera e abbassano le statistiche sui redditi.']],
-v:'Mette al centro casa, salari bassi nel turismo e una città che fatica a trattenere chi ci vive. Delle proposte presentate alcune esistono già, altre non sono di competenza del Comune e nessuna ha ancora una cifra: il programma con i costi è promesso entro dicembre. Sul traffico, il primo problema indicato dai comaschi, non si è ancora espresso.'},
-{id:'clark',s:'Il programma con più proposte finora (oltre 100), quasi mai con costi e tempi.',n:'Adam Christopher Clark',tag:'Civica Como, E\' tutti noi',
-d:[['Chi è','57 anni, nato in California, cittadino italiano, a Como dal 2013. Studi alla Johns Hopkins e alla Waseda di Tokyo, vent\'anni da manager in Pfizer e Novartis. Oggi traduttore giurato e accompagnatore turistico. [[californiano-adam]]'],['Squadra','Nessun nome pubblicato; cerca 32 candidati consiglieri. Campagna autofinanziata.']],
-pt:'Le proposte principali del programma',
-p:[['Ticket d\'ingresso per i pullman turistici','hi','alta','Competenza del Comune; oggi si paga solo la sosta.'],['Più notti tassate e lotta all\'evasione dell\'imposta di soggiorno','hi','alta','In parte già fatto: la giunta ha portato le notti da 4 a 7; la lotta all\'evasione resta da organizzare.'],['Far rispettare il limite di 25 persone per gruppo','md','media','La regola esiste dal 2025; servono vigili, e il concorso 2026 non ha trovato idonei.'],['Primo PUMS di Como, BiciPlan, navette per stadio e centro','hi','alta','Piani dovuti e finanziabili; le navette costano in spesa corrente.'],['Sconti per i residenti su sosta, bus, battelli e treni','md','media','Sosta e impianti sì; battelli e treni dipendono da Navigazione Laghi, Trenord e Regione.'],['Centralino per gli anziani aperto tutta la settimana, URP nei quartieri','hi','alta','Costi contenuti, ma con meno personale di prima.'],['Ticosa parcheggio in ghiaia, Politeama museo della seta','md','media','Soluzioni tampone o legate a fondi UE incerti; il Politeama è all\'asta.'],['Malpensa Express diretto da Como','lo','bassa','Decidono Regione, Trenord e RFI.'],['Nuovi musei, Palio del Baradello','lo','bassa','Fondi europei senza importi né tempi, con i musei esistenti ancora chiusi.']],
-v:'Finora è il programma con più proposte (oltre 100), ma quasi mai con costi e tempi. Una parte delle proposte sul turismo la giunta l\'ha già attuata; molte altre richiedono personale che il Comune oggi non ha.'},
-{id:'cosenza',s:'Idee urbanistiche precise su stadio e mobilità, programma ancora da scrivere.',n:'Giuseppe "Beppe" Cosenza',tag:'Centrosinistra · 8 sigle',
-d:[['Chi è','Architetto, 70 anni. Per molti anni dirigente in Provincia, poi dirigente dell\'Urbanistica del Comune con la giunta Lucini (2012–2017), in tandem con l\'assessore Lorenzo Spallino. Nel 2016 preparò la variante al PGT che tiene lo stadio dov\'è. Mai candidato prima.'],['Come è stato scelto','Indicato dal PD il 28 novembre, ufficiale il 4 dicembre 2026 con otto sigle, dopo il ritiro di Elisabetta Patelli (AVS) e Patrizia Di Giuseppe (M5S). [[e-ufficiale-giuseppe-cosenza]]'],['Squadra','PD, AVS, M5S, Azione, Italia Viva, PSI, Civitas, Svolta Civica. Nessun nome di squadra ancora.'],['Da sapere','Nel 2016 figurava tra gli indagati, come dirigente, nell\'inchiesta sulle paratie. Non risulta tra gli imputati del processo, chiuso in Cassazione nel 2024 con l\'assoluzione di tutti perché il fatto non sussiste. [[fatto-non-sussiste]]']],
-pt:'Le posizioni espresse dal 2021 a oggi',
-p:[['Stadio dov\'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale','md','media','Il club ha già ridotto il commerciale e chiede 80 anni: resta un margine di trattativa, non un ribaltamento.'],['Autosilo all\'ex Stecav invece che al Pulesin e alla Corridoni','md','media','Area più vicina allo stadio; il progetto di parcheggio lì è stato sospeso nel 2024, va capito perché.'],['Città libera dalle auto, viale Lecco e viale Varese senza traffico, più autosili (2025)','md','media','Pedonalizzare è competenza del Comune; senza parcheggi di attestamento e un PUMS rischia di spostare le code.'],['Ticosa come polo per giovani e creativi, circa 10.000 m² di housing sociale (2021)','lo','bassa','Oggi c\'è un partenariato con Acinque in corso: cambiare strada significa ripartire da capo, con una bonifica stimata in circa 11 mln.'],['Ex Sant\'Anna per piccole imprese ad affitto calmierato (2021)','lo','bassa','L\'area è di ASST e Regione: il Comune può solo negoziare.'],['Zona stadio: ZTL, promenade in viale Puecher, niente grande distribuzione (2024)','hi','alta','Scelte urbanistiche e di traffico di competenza del Comune.']],
-v:'Ha posizioni urbanistiche precise, espresse tra il 2021 e il 2026 da dirigente e da cittadino; il programma della coalizione non è ancora scritto. Dal 2012 al 2017 ha diretto l\'Urbanistica del Comune con la giunta Lucini.'},
-{id:'rapinese',s:'Promesse del 2022: realizzate quelle che dipendevano da un atto, ferme quelle che richiedono un cantiere.',n:'Alessandro Rapinese',tag:'Sindaco uscente · civica',
-d:[['Chi è','Nato a Como nel 1976, perito industriale, agente immobiliare. In politica dal 1994, consigliere comunale dal 2007, 14 anni all\'opposizione. Candidato sindaco nel 2012 e 2017 senza ballottaggio.'],['Come ha vinto','2022, solo con la sua lista: 27,3% al primo turno, 55% al ballottaggio contro Barbara Minghetti, con un\'affluenza del 44%. [[wikipedia]]'],['Squadra','7 assessori più il sindaco. Vicesindaca Nicoletta Roperto (sociale, casa, scuola, nidi). Cultura a Enrico Colombo, eventi a Chiara Bodero Maccabeo. Il sindaco tiene Urbanistica, Mobilità, Patrimonio, Sport, Sicurezza, Personale, Turismo e Commercio.'],['Consenso','Nel 2022 il 27,3% al primo turno e il 55% al ballottaggio.<span data-sondaggio> Piepoli, maggio 2026: 22% di giudizi positivi; il 18% ritiene probabile la sua rielezione. Lui ricorda che nel 2022 lo stesso istituto gli dava il 22% e prese il 27%. [[sondaggio-piepoli]]</span>']],
-pt:'Le promesse del 2022, oggi',
-p:[['Almeno 1.000 posti auto per residenti (Ticosa, ex Stecav, Tavernola, Muggiò)','lo','ferma','Nessun posto nuovo; progetto all\'ex Stecav sospeso, San Giovanni chiuso per ricorsi. Il sindaco: "iter avviato, promessa mantenuta".'],['Ticosa: parcheggio con fotovoltaico','md','avviata','Partenariato con Acinque; costo circa 36 mln, nessun cantiere.'],['Muggiò: quartiere dello sport','lo','ferma','Due progetti tramontati in quattro anni; nuovo avviso fino a 25 mln.'],['Stadio: concessione più tutelante per il Comune','md','avviata','Canone raddoppiato nel 2024; il nuovo stadio resta da decidere.'],['Vigile di quartiere','lo','non fatta','Organico in calo; il concorso 2026 per 3 posti si è chiuso senza idonei.'],['Macchina comunale più snella','hi','fatta','Da 703 a 644 dipendenti; fornitori pagati in anticipo. Ma solo il 27% degli investimenti 2024 e il 18% di quelli 2025 è stato impegnato.'],['Meno tasse','md','in parte','Irpef dallo 0,80% allo 0,70%; Tari in aumento nel 2025, sosta più cara.'],['Nidi con il "modello Bologna"','hi','fatta','Aperti a terzo settore e privati, chiuso il Magnolia.'],['ZTL in Borgovico e centro','lo','non fatta','Dipendeva dai parcheggi, che non ci sono.'],['Strade e marciapiedi','md','avviata','4 mln nel 2023, 5,8 mln nel 2024: ordinaria amministrazione.']],
-v:'Il bilancio completo del mandato è nella sezione dedicata più in alto. Per il secondo mandato non c\'è ancora un programma: promette di completare gli iter avviati.'}
-];
-document.getElementById('cards').innerHTML=C.map(c=>`<details class="card" id="c-${c.id}"><summary><h3>${c.n} <span class="tag">${c.tag}</span></h3><span class="sv">${c.s}</span><span class="op2">Scheda</span></summary><div class="cardin"><div class="who"><dl>${c.d.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl></div><div><h4>${c.pt}</h4><div class="tw"><table class="stack"><thead><tr><th>${c.id==='rapinese'?'Promessa':'Proposta'}</th><th>${c.id==='rapinese'?'Stato':'Fattibilità'}</th><th>Perché</th></tr></thead><tbody>${c.p.map(x=>`<tr><td>${x[0]}</td><td><span class="fz ${x[1]}">${x[2]}</span></td><td>${x[3]}</td></tr>`).join('')}</tbody></table></div><p class="verdict">${c.v}</p><div class="nv" data-c="${c.id}"></div></div></div></details>`).join('');
-
-/* conti */
-const nf=(v,d=1)=>v.toFixed(d).replace('.',',');
-const INV=[[2019,50.03,11.36,8.77],[2020,54.75,9.56,8.59],[2021,85.63,12.66,10.77],[2022,81.78,14.78,11.11],[2023,93.79,25.58,13.75],[2024,98.04,26.27,24.55],[2025,101.52,18.60,22.09]];
-document.getElementById('inv').innerHTML=INV.map(r=>`<div><span>${r[0]}${r[0]===2022?' <i>cambio giunta</i>':''}</span><div class="tr" style="width:${r[1]/101.52*100}%"><b style="width:${r[2]/r[1]*100}%"></b></div><em><strong>${Math.round(r[2]/r[1]*100)}%</strong> · ${nf(r[2])} su ${nf(r[1])}</em><em class="pg">pagati ${nf(r[3])}</em></div>`).join('');
-const MIS=[['Amministrazione generale',28.12,20.36],['Sociale e famiglia',25.76,23.28],['Ambiente e rifiuti',19.67,16.76],['Istruzione',8.99,7.96],['Trasporti e viabilità',8.12,5.86],['Polizia locale',6.04,5.22],['Cultura',4.06,3.12],['Sport e giovani',2.78,2.68],['Sviluppo economico',2.31,0.82],['Energia',1.81,1.97],['Turismo',1.00,0.62]];
-document.getElementById('mis').innerHTML=MIS.map(m=>{const d=Math.round((m[1]/m[2]-1)*100);return `<div><span>${m[0]}</span><b style="width:${m[1]/28.12*100}%"></b><em>${nf(m[1])}</em><em class="dv">${d>0?'+':''}${d}%</em></div>`}).join('');
-const EN=[['IMU',29.87,31.65,36.85],['Tari',13.37,14.13,16.24],['Addizionale Irpef',10.08,9.71,11.59,'*'],['Fondo di solidarietà dello Stato',6.89,7.17,6.98],['Multe e controlli',null,4.29,6.81],['Imposta di soggiorno',1.36,1.86,4.85]];
-document.getElementById('ent').innerHTML=`<thead><tr><th>Voce</th><th>2019</th><th>2022</th><th>2025</th></tr></thead><tbody>${EN.map(e=>`<tr><td><b>${e[0]}</b></td><td>${e[1]==null?'n.c.':nf(e[1])}</td><td>${nf(e[2])}</td><td>${nf(e[3])}${e[4]||''}</td></tr>`).join('')}</tbody>`;
-document.getElementById('ind').innerHTML=`<thead><tr><th>Carica</th><th>Fino al 2021</th><th>Dal 2024</th><th>Aumento</th></tr></thead><tbody>${[['Sindaco',3846.67,9660],['Vicesindaco',2885.01,7245],['Assessore e presidente del consiglio',2308.01,5796]].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1].toLocaleString('it-IT',{maximumFractionDigits:0})} €</td><td>${r[2].toLocaleString('it-IT')} €</td><td>+${Math.round((r[2]/r[1]-1)*100)}%</td></tr>`).join('')}</tbody>`;
-document.getElementById('prev').innerHTML=`<thead><tr><th>Voce</th><th>2026</th><th>2027</th><th>2028</th></tr></thead><tbody>${[['Entrate tributarie',73.81,73.79,73.44],['Trasferimenti correnti',11.66,11.44,11.44],['Entrate extratributarie',36.40,34.66,34.73],['Entrate in conto capitale',20.30,14.05,11.80],['Spesa corrente',122.60,120.96,120.68],['Spesa per investimenti',18.93,12.62,10.37]].map(r=>`<tr><td><b>${r[0]}</b></td>${r.slice(1).map(v=>`<td>${nf(v,2)}</td>`).join('')}</tr>`).join('')}</tbody>`;
-
-/* fonti */
-const S=[
-['Candidati, coalizioni e sondaggio',[
-['EspansioneTv, almeno otto candidati','https://www.espansionetv.it/2026/12/07/elezioni-amministrative-como-2027-almeno-otto-candidati-per-una-poltrona-a-palazzo-cernezzi/'],
-['EspansioneTv, Futuro Nazionale e Roscio','https://www.espansionetv.it/2026/12/07/comunali-a-como-futuro-nazionale-ha-il-suo-candidato-piercarlo-roscio-pronto-a-correre-senza-alleanze/'],
-['ComoZero, Galimberti smentisce Roscio','https://comozero.it/politica/como-caos-e-ribaltone-in-futuro-nazionale-galimberti-smentisce-roscio-non-e-il-candidato-sindaco/'],
-['Il Giorno, ipotesi Lega','https://www.ilgiorno.it/politica/elezioni-comunali-2027-ku8xu4ai'],
-['EspansioneTv, gradimento dei sindaci (LAB21)','https://www.espansionetv.it/2026/11/16/indice-di-gradimento-dei-sindaci-italiani-la-classifica-rapinese-apprezzato-dal-515-dei-comaschi/'],
-['Tuttitalia, popolazione dei capoluoghi','https://www.tuttitalia.it/capoluoghi/popolazione/'],
-['Tuttitalia, andamento demografico di Como','https://www.tuttitalia.it/lombardia/18-como/statistiche/popolazione-andamento-demografico/'],
-['EspansioneTv, Progetto Como e Gelpi','https://www.espansionetv.it/2026/09/23/risiko-elezioni-2027-nel-centrodestra-arriva-progetto-como/'],
-['EspansioneTv, Forza Italia e Tambini','https://www.espansionetv.it/2026/11/28/elezioni-como-2027-strappo-in-forza-italia-larea-ciellina-lancia-la-candidatura-di-tambini/'],
-['EspansioneTv, primarie della Lega','https://www.espansionetv.it/2026/07/20/como-2027-primarie-lega-locatelli-fermi-e-negretti-i-piu-votati/'],
-['QuiComo, Nova Como','https://www.quicomo.it/politica/nova-como-falanga-minniti-massara.html'],
-['Sky TG24, legge elettorale dei comuni','https://tg24.sky.it/politica/approfondimenti/legge-elettorale-comuni'],
-['EspansioneTv, sondaggio Piepoli','https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/'],
-['ComoZero, tutti i dati del sondaggio','https://comozero.it/politica/como-il-sondaggio-etv-stronca-totalmente-il-sindaco-rapinese-il-78-dice-no-o-quasi-no-e-il-centrodestra-supera-di-poco-il-centrosinistra-tutti-i-dati/'],
-['EspansioneTv, Cosenza ufficiale','https://www.espansionetv.it/2026/12/04/elezioni-como-2027-e-ufficiale-giuseppe-cosenza-e-il-candidato-sindaco-della-coalizione-di-centrosinistra/'],
-['ComoZero, intervista a Cosenza sullo stadio','https://comozero.it/attualita/nuovo-stadio-a-como-si-ma-non-cosi-vi-spiego-perche-maxi-intervista-allo-storico-super-dirigente-di-comune-e-provincia/'],
-['ComoZero, Cosenza sulla zona stadio','https://comozero.it/attualita/zona-stadio-il-pd-ztl-promenade-no-supermercati-navette-poi-sfogo-di-cosenza-como-narcotizzata/'],
-['CiaoComo, paratie: sentenza della Cassazione','https://www.ciaocomo.it/2024/02/22/ultimo-atto-per-le-presunte-irregolarita-delle-paratie-di-como-la-cassazioneil-fatto-non-sussiste/271968/'],
-['ComoZero, Inséma','https://comozero.it/attualita/como-e-le-elezioni-del-2027-debutta-la-lista-civica-insema-vivere-in-citta-deve-tornare-una-possibilita-non-un-lusso/'],
-['ComoZero, Clark','https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam/'],
-['Programma di Adam Clark','https://adamsindacocomo.it/programma/'],
-['EspansioneTv, programma di Bottone','https://www.espansionetv.it/2026/03/20/lautoproclamato-candidato-sindaco-luigi-bottone-presenta-il-suo-programma-elettorale/'],
-['Wikipedia, Alessandro Rapinese','https://it.wikipedia.org/wiki/Alessandro_Rapinese'],
-['QuiComo, programma Rapinese 2022','https://www.quicomo.it/politica/elezioni-comunali-2022/programma-elettorale-rapinese-sindaco.html'],
-['ComoZero, tavolo del centrodestra','https://comozero.it/politica/candidato-sindaco-di-como-3-nomi-al-tavolo-regionale-del-centrodestra-piu-uno-e-qualche-variabile/'],
-['Tuttitalia, comunali 2027','https://www.tuttitalia.it/elezioni-italiane/elezioni-comunali-2027/']]],
-['Mobilità e sicurezza',[
-['ComoZero, lungolago chiuso e i 9 sindaci','https://comozero.it/attualita/lungolago-chiuso-a-como-e-delirio-traffico-lira-di-9-sindaci-calpestata-la-dignita-della-sponda-orientale-dal-lago/'],
-['EspansioneTv, code di camion alla dogana','https://www.espansionetv.it/2026/10/13/code-chilometriche-di-camion-verso-la-svizzera-problemi-al-traffico-in-zona-dogana/'],
-['CiaoComo, orario Trenord e stop Como–Lecco','https://www.ciaocomo.it/2026/12/03/trenord-nuovo-orario-invernale-potenziati-i-collegamenti-serali-milano-como-chiasso-stop-alla-como-lecco-fino-al-2029/349468/'],
-['ComoZero, 8 nuovi bus elettrici','https://comozero.it/attualita/a-come-la-carica-degli-yutong-8-nuovi-bus-elettrici-e-6-colonnine-di-ricarica-430-tonnellate-di-co2-in-meno/'],
-['EspansioneTv, reati denunciati sul Lario','https://www.espansionetv.it/2025/11/03/cinquanta-reati-denunciati-ogni-giorno-sul-lario-picco-di-furti-nelle-abitazioni/'],
-['La Provincia, allarme furti','https://www.laprovinciadicomo.it/stories/premium/como-citta/ora-solare-riecco-i-ladri-due-mesi-di-allarme-furti-o_3982494_11/'],
-['ComoZero, giardini a lago riaperti','https://comozero.it/attualita/como-giardini-riaperti-in-parte-ed-e-subito-degrado-gente-accampata-rifiuti-e-incivilta/'],
-['La Provincia, Cosenza sui posti blu e autosili','https://www.laprovinciadicomo.it/stories/premium/como-citta/via-i-posti-blu-in-strada-a-como-servono-autosili-o_3151013_11/'],
-['ComoZero, FdI: i comaschi non sono un bancomat','https://comozero.it/attualita/como-e-i-nuovi-parcheggi-a-pagamento-rapinese-si-abitui-allidea-i-comaschi-non-sono-un-bancomat/'],
-['ComoZero, nuove vie a pagamento','https://comozero.it/attualita/como-la-giunta-mette-a-pagamento-decine-di-parcheggi-in-altre-vie-e-aumenta-i-permessi-residenti/'],
-['EspansioneTv, città blindata nei giorni di partita','https://www.espansionetv.it/2024/11/30/citta-blindata-durante-le-partite-del-como-il-sindaco-ce-un-disagio-me-ne-frego-la-citta-deve-vivere/'],
-['ComoZero, tariffa Vulcano','https://comozero.it/attualita/a-como-la-tariffa-vulcano-da-3-euro-h24-chi-controlla-di-notte-al-sindaco-interessa-una-citta-sicura-o-impegnare-la-polizia-locale-sulle-multe/'],
-['QuiComo, parcheggi a pagamento','https://www.quicomo.it/politica/como-parcheggi-pagamento-pd-nova-como-contro-rapinese.html'],
-['EspansioneTv, i 1.000 posti auto','https://www.espansionetv.it/2026/01/16/parcheggi-a-como-il-sindaco-parlava-di-1000-posti-in-piu-rapinese-liter-e-stato-avviato-promessa-mantenuta/'],
-['QuiComo, parcheggio ex scalo San Giovanni','https://www.quicomo.it/attualita/como-parcheggio-stazione-ex-scalo-merci-perche-non-apre.html'],
-['Il Post, bici vietate in centro','https://www.ilpost.it/2026/08/10/como-divieto-bici-centro-storico-rapinese-sindaco-investito/'],
-['Comune, piano del traffico (PGTU)','https://comune.como.it/amministrazione/documenti-e-dati/Piano-Generale-del-Traffico-Urbano-PGTU-della-citta-di-Como/'],
-['EspansioneTv, polizia locale','https://www.espansionetv.it/2026/06/19/157-anni-di-polizia-locale-a-como-le-nuove-sfide-tra-overtourism-e-microcriminalita/'],
-['EspansioneTv, concorso vigili senza idonei','https://www.espansionetv.it/2026/11/06/aspiranti-vigili-a-como-51-candidati-tutti-bocciati-il-comune-cercava-tre-nuovi-agenti/']]],
-['Conti del Comune e norme',[
-['EspansioneTv, nuovo assetto della giunta','https://www.espansionetv.it/2024/08/21/como-nuovo-assetto-di-giunta-dopo-dimissioni-e-siluramenti-il-sindaco-tiene-la-delega-al-personale/'],
-['QuiComo, deleghe della giunta','https://www.quicomo.it/politica/deleghe-giunta-como-rapinese-commercio-turismo-partecipate.html'],
-['EspansioneTv, 4 milioni per strade e marciapiedi','https://www.espansionetv.it/2023/07/28/strade-e-marciapiedi-di-como-stanziati-4-milioni-di-euro-per-interventi-di-riqualificazione/'],
-['La Provincia, piano asfalti','https://www.laprovinciadicomo.it/stories/premium/como-citta/maxi-piano-asfalti-a-como-58-milioni-o_2180296_11/'],
-['QuiComo, Tari 2025','https://www.quicomo.it/attualita/como-tari-2025-nuove-tariffe-costi-e-scadenze.html'],
-['Il Giorno, asilo Magnolia','https://www.ilgiorno.it/como/cronaca/asilo-magnolia-e-primaria-il-b6967670'],
-['La Provincia, Como perde abitanti','https://www.laprovinciadicomo.it/stories/premium/como-citta/caro-casa-e-turismo-la-citta-di-como-perde-abitanti-o_3044609_11/'],
-['ComoZero, rincari dei centri civici','https://comozero.it/attualita/como-polemica-rincari-centri-civici-associazioni-sindaco-rapinese/'],
-['Comune, bilanci e rendiconti 2019–2025','https://comune.como.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/'],
-['Comune, relazione sulla gestione rendiconto 2025','https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/4_Relazione-sulla-gestione-Rendiconto-2025.pdf'],
-['Comune, parere dei revisori sul rendiconto 2025','https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/Relazione-al-rendiconto-2025-Parere-Revisori.pdf'],
-['Comune, DUP 2026–2028','https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/dup-piani/DUP-2026-2028.pdf'],
-['Comune, compensi degli amministratori','https://comune.como.it/amministrazione-trasparente/organizzazione/organi-di-indirizzo-politico-amministrativo/titolari-di-incarichi-politici-di-amministrazione-di-direzione-o-di-governo/compensi/'],
-['Comune, delibera di Giunta 20/2022 sulle indennità','https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/compensi/DGC-n.-20-2022.pdf'],
-['ComoZero, aumento delle indennità','https://comozero.it/attualita/aumento-compensi-sindaco-vice-assessori-e-presidente-como-applica-il-minimo-con-aumento-pieno-solo-dal-2024/'],
-['ComoZero, incassi dei parcheggi','https://comozero.it/attualita/como-i-rincari-dei-parcheggi-fanno-volare-gli-incassi-un-milione-in-piu-e-csu-versa-2-milioni-bonus-al-comune/'],
-['ComoZero, bilancio 2026–2028 approvato','https://comozero.it/attualita/como-il-consiglio-comunale-approva-il-bilancio-2026-2028-manovra-da-197-milioni-tra-investimenti-e-polemiche/'],
-['QuiComo, Irpef 2026 confermata allo 0,70%','https://www.quicomo.it/economia/como-addizionale-comunale-irpef-2026-aliquota-confermata-allo-0-70-ed-esenzione-a-15mila-euro.html'],
-['ComoZero, Irpef giù e Tari su','https://comozero.it/attualita/il-giochetto-di-rapinese-tari-alle-stelle-irpef-abbassata-di-facciata-tutto-sulla-pelle-dei-comaschi/'],
-['EspansioneTv, personale dei Comuni lombardi','https://www.espansionetv.it/2025/09/06/personale-degli-enti-locali-lombardi-357-per-il-comune-di-como-tra-il-2001-e-il-2023/'],
-['ComoZero, Ticosa e progetto di bonifica','https://comozero.it/attualita/maxi-parcheggio-ticosa-dopo-2-anni-e-mezzo-spunta-il-progetto-della-bonifica-ora-scatta-la-verifica/'],
-['QuiComo, Muggiò: bocciata la proposta privata','https://www.quicomo.it/attualita/piscina-palazzetto-muggio-como-bocciata-proposta-privati-25-milioni.html'],
-['ComoZero, cantiere di Villa Olmo','https://comozero.it/attualita/sul-lago-di-como-fiorisce-letteralmente-villa-olmo-tornano-gli-alberi-spariti-il-punto-sul-cantiere-da-9-milioni/'],
-['EspansioneTv, serre di Villa Olmo','https://www.espansionetv.it/2026/11/17/serre-di-villa-olmo-i-lavori-non-finiscono-mai-quarta-proroga-fino-a-febbraio-2027/'],
-['Il Giorno, costo delle paratie','https://www.ilgiorno.it/como/cronaca/paratie-lungolago-d59fe542'],
-['Comune, nota integrativa al bilancio 2026–2028','https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/bilancio-previsionale-anno-corrente/Bilancio-2026-2028-Nota-integrativa.pdf'],
-['ComoZero, investimenti non spesi','https://comozero.it/attualita/como-laccusa-decine-di-milioni-a-disposizione-rapinese-annuncia-investimenti-ma-non-e-in-grado-di-farli-poi-criticavano-lucini/'],
-['EspansioneTv, 686 alloggi ad ALER','https://www.espansionetv.it/2025/02/03/como-il-comune-trasferisce-686-appartamenti-ad-aler-254-risultano-sfitti/'],
-['EspansioneTv, nidi a terzo settore e privati','https://www.espansionetv.it/2025/02/21/nidi-comunali-apertura-a-terzo-settore-e-privati-la-delibera-approvata-in-giunta-dovra-passare-in-consiglio/'],
-['Comune, regolamento sull\'amministrazione condivisa','https://www.comune.como.it/amministrazione/documenti-e-dati/Regolamento-per-lAmministrazione-condivisa-di-beni-materiali-e-immateriali-del-Comune-di-Como/']]],
-['Stadio e Como 1907',[
-['EspansioneTv, il Consiglio di Stato sospende la delibera sulla Corridoni','https://www.espansionetv.it/2026/09/16/como-la-scuola-corridoni-e-salva-il-consiglio-di-stato-sospende-la-delibera-del-comune/'],
-['ComoZero, progetto del nuovo stadio depositato','https://comozero.it/attualita/il-como-ha-depositato-il-progetto-del-nuovo-stadio-sinigaglia-rapinese-non-faccia-finta-di-non-sapere/'],
-['EspansioneTv, accordo sul Sinigaglia fino al 2032','https://www.espansionetv.it/2024/12/24/stadio-nuovo-accordo-con-palazzo-cernezzi-sinigaglia-al-como-fino-al-2032-e-non-solo-per-il-calcio'],
-['Calcio e Finanza, quanto hanno speso i proprietari','https://www.calcioefinanza.it/2025/12/10/quanto-hanno-speso-i-proprietari-del-como-2025/'],
-['ComoZero, Villa d\'Este compra Terminus e Vista','https://comozero.it/attualita/passaggio-storico-sul-lago-di-como-per-gli-hotel-di-lusso-villa-deste-compra-terminus-e-vista/'],
-['Comune, determina conferenza dei servizi 7/1/2026','https://comune.como.it/export/sites/comune-di-como/.galleries/Settore-09/DETERMINAZIONE-CONFERENZA-SERVIZI-PRELIMINARE-RG-4-DEL-07.01.2026.PDF'],
-['EspansioneTv, nuovo progetto','https://www.espansionetv.it/2026/11/27/stadio-sinigaglia-ecco-il-nuovo-progetto-meno-spazi-commerciali-via-lhotel-e-investimento-ridotto-del-40/'],
-['Calcio e Finanza, quanto costa','https://www.calcioefinanza.it/2026/11/30/nuovo-sinigaglia-quanto-costa-como/'],
-['Il Post, stadio e turismo','https://www.ilpost.it/2025/06/05/stadio-calcio-como-hartono-turismo-massa-sinigaglia-suwarso/'],
-['EspansioneTv, appello degli architetti','https://www.espansionetv.it/2025/03/28/lappello-a-como-di-cento-architetti-di-tutto-il-mondo-fermate-il-progetto-del-nuovo-stadio'],
-['ComoZero, scuola Corridoni','https://comozero.it/attualita/la-scuola-da-abbattere-per-lautosilo-rapinese-ribadisce-il-parcheggio-serve-quartiere-e-stadio-dal-como-toni-soft/'],
-['ItaliaOggi, il business del club','https://www.italiaoggi.it/marketing-e-media/marketing/como-un-business-nel-pallone-sdlledz2']]],
-['Turismo',[
-['Il Giorno, affitti in Lombardia','https://www.ilgiorno.it/cronaca/affitto-stanza-universitari-costi-lombardia-yuoo6p73'],
-['ComoZero, code alla funicolare','https://comozero.it/attualita/funicolare-como-brunate-residenti-beffati-in-coda-con-i-turisti-per-attivare-e-ricaricare-labbonamento/'],
-['ComoZero, FdI contro la giunta sul turismo','https://comozero.it/politica/tufano-contro-buttadentro-guide-turistiche-gruppi-la-giunta-di-como-sa-solo-reprimere-limitare-vietare/'],
-['ComoZero, Spallino: città per residenti o turisti','https://comozero.it/punti-di-vista/como-2046-citta-per-residenti-o-per-turisti-i-cinque-pezzi-non-facili-di-lorenzo-spallino/'],
-['Comune, tariffe imposta di soggiorno','https://www.comune.como.it/export/sites/comune-di-como/.galleries/Settore-14/TARIFFE-IMPOSTA-DI-SOGGIORNO.pdf'],
-['ComoZero, riforma dell\'imposta','https://comozero.it/politica/como-multe-record-per-la-tassa-di-soggiorno-che-si-allunga-e-non-risparmia-nessuno-legittimita-dubbia/'],
-['ComoZero, limite ai gruppi e buttadentro','https://comozero.it/attualita/como-vieta-i-buttadentro-turisti-massimo-in-25-e-divieti-di-fermata-in-centro-guide-turistiche-stop-ai-microfoni/'],
-['La Provincia, prezzi delle case','https://www.laprovinciadicomo.it/stories/premium/economia/le-case-sono-sempre-piu-care-in-lombardia-solo-milano-supera-como-o_3789956_11/'],
-['Il Giorno, lavoro precario sul Lario','https://www.ilgiorno.it/lecco/cronaca/turismo-lario-lavoro-precario-h8hry04e']]],
-['Edifici fermi',[
-['EspansioneTv, Politeama: via i vincoli, terza asta','https://www.espansionetv.it/2026/11/13/politeama-via-i-vincoli-sullutilizzo-del-teatro-terza-asta-il-valore-risale/'],
-['EspansioneTv, Politeama in consiglio comunale','https://www.espansionetv.it/2026/11/23/politeama-di-como-via-i-vincoli-sullutilizzo-la-variazione-approda-in-consiglio-comunale/'],
-['La Provincia, Ticosa e tariffe','https://www.laprovinciadicomo.it/stories/premium/como-citta/ticosa-aumento-tariffe-como-parcheggi-o_3993082_11/'],
-['La Provincia, parcheggio Ticosa: le critiche','https://www.laprovinciadicomo.it/stories/premium/como-citta/parcheggio-ticosa-piovono-critiche-tanti-annunci-e-lennesima-beffa-o_3993756_11/'],
-['CiaoComo, il nuovo lungolago','https://www.ciaocomo.it/2025/03/20/tutto-vero-via-reti-e-recinzioni-ecco-il-nuovo-lungolago-di-como-a-17-anni-dallinizio-del-cantiere-delle-paratie/301048/'],
-['QuiComo, Ceriello e la Corridoni','https://www.quicomo.it/attualita/ceriello-preliminare-rapinese-corridoni-chiude.html'],
-['EspansioneTv, Ticosa','https://www.espansionetv.it/2026/08/22/ticosa-attesa-la-valutazione-finale-del-progetto-passo-avanti-ma-i-tempi-restano-incerti/'],
-['La Provincia, Ticosa a 36 milioni','https://www.laprovinciadicomo.it/stories/premium/como-citta/recupero-ticosa-il-nuovo-piano-vola-a-36-milioni-o_3919038_11/'],
-['EspansioneTv, Politeama seconda asta deserta','https://www.espansionetv.it/2026/06/25/politeama-di-como-seconda-asta-deserta-per-la-vendita-dellex-cineteatro/'],
-['La Provincia, ex Sant\'Anna','https://www.laprovinciadicomo.it/stories/premium/como-citta/ex-sant-anna-edifici-precarie-o_3971495_11/'],
-['EspansioneTv, ex San Martino','https://www.espansionetv.it/2026/08/12/ex-san-martino-il-pd-volevamo-dare-nuova-vita-e-renderla-uno-spazio-vivo-proposta-bocciata/'],
-['ComoZero, Muggiò nuovo bando','https://comozero.it/attualita/como-piscina-palazzetto-muggio-nuovo-bando-25-milioni/'],
-['ComoZero, mappa delle aree dismesse','https://comozero.it/politica/mappa-aree-dismesse-como/']]],
-['Cultura, sport e altri temi',[
-['ComoZero, convenzione Teatro Sociale','https://comozero.it/cultura-e-spettacolo/dieci-anni-di-intesa-per-il-teatro-sociale-rinnovata-fino-al-2026-la-convenzione-aslico-comune-di-como-per-il-teatro-sociale/'],
-['ComoZero, bando della palestra Ronchetti','https://comozero.it/attualita/como-clamoroso-dopo-le-proteste-del-basket-il-comune-sospende-il-bando-per-la-palestra-ronchetti/'],
-['EspansioneTv, PD sulla palestra di via Giulini','https://www.espansionetv.it/2026/04/08/palestra-di-via-giulini-il-pd-rapinese-scenda-dal-piedistallo-la-replica-non-accetto-lezioni-da-chi-ha-miseramente-fallito/'],
-['EspansioneTv, Forza Italia sulla piscina di Muggiò','https://www.espansionetv.it/2025/09/21/piscina-di-muggio-forza-italia-al-sindaco-tempistica-comoda-solo-fumo-negli-occhi/'],
-['La Provincia, attese al pronto soccorso','https://www.laprovinciadicomo.it/stories/premium/como-citta/al-pronto-soccorso-del-santanna-si-attende-fino-a-10-ore-o_3759392_11/'],
-['CiaoComo, pronto soccorso del Sant\'Anna','https://www.ciaocomo.it/2026/07/05/raffica-di-malori-per-il-caldo-di-queste-ore-il-pronto-soccorso-del-santanna-scoppia-per-il-grande-afflusso/338669'],
-['ComoZero, scuola di Ponte Chiasso al TAR','https://comozero.it/attualita/scuola-di-ponte-chiasso-il-tar-boccia-il-ricorso-delle-famiglie-ha-ragione-il-comune-di-como-e-puo-essere-chiusa-pochi-alunni-e-edifici-sottoutilizzati/'],
-['ComoZero, stanze per universitari','https://comozero.it/attualita/como-il-business-delle-stanzette-per-gli-universitari-camera-da-letto-a-750-euro-al-mese/'],
-['EspansioneTv, musei chiusi','https://www.espansionetv.it/2025/06/10/musei-cittadini-chiusi-per-lavori-si-prevede-almeno-un-altro-anno-di-stop/'],
-['Artribune, mostra Turner','https://www.artribune.com/?p=1245415'],
-['ComoZero, lettera delle 46 associazioni','https://comozero.it/punti-di-vista/como-lettera-a-sorpresa-di-46-associazioni-al-sindaco-rapinese-voltiamo-pagina/'],
-['ComoZero, impianti sportivi ai privati','https://comozero.it/attualita/como-impianti-sportivi-a-privati-le-nuove-tariffe-approvate-per-piscine-stadio-del-ghiaccio-e-campi/'],
-['Il Post, calcio femminile','https://ilpost.it/2026/10/02/como-1907-como-women-calcio-femminile'],
-['EspansioneTv, parapetti del lungolago','https://www.espansionetv.it/2026/07/10/lungolago-la-regione-parapetti-semplici-e-gestione-delle-paratie-condivisa-nei-primi-anni/'],
-['EspansioneTv, variante dei giardini a lago','https://www.espansionetv.it/2026/07/16/giardini-a-lago-tutti-i-dettagli-della-variante-no-ai-peri-e-piu-spazi-per-gli-eventi/']]]
-];
-let SN=0;const SRC=[];
-document.getElementById('src').innerHTML=S.map(g=>{const st=SN+1;const items=g[1].map(l=>{SN++;SRC.push({n:SN,t:l[0],u:l[1]});return `<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`}).join('');return `<details><summary>${g[0]} (${g[1].length})</summary><ol class="src" start="${st}">${items}</ol></details>`}).join('');
-const findSrc=k=>SRC.find(s=>s.u.includes(k));
-{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.includes('[[')&&!n.parentElement.closest('script,style')?1:3});const ns=[];while(w.nextNode())ns.push(w.currentNode);const miss=[];
-ns.forEach(n=>{const parts=n.nodeValue.split(/\s?\[\[([^\]]+)\]\]/);if(parts.length<2)return;const f=document.createDocumentFragment();parts.forEach((p,i)=>{if(i%2===0){if(p)f.append(p);return}const sup=document.createElement('sup');sup.className='fn';p.split('|').forEach(k=>{const s=findSrc(k);if(!s){miss.push(k);return}const a=document.createElement('a');a.href=s.u;a.target='_blank';a.rel='noopener';a.textContent=s.n;a.title=s.t;sup.append(a)});if(sup.childNodes.length)f.append(sup)});n.replaceWith(f)});
-if(miss.length)console.warn('Fonti non trovate:',miss)}
-
-/* apertura schede e capitolo attivo */
-const openHash=id=>{const d=document.getElementById(id);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(()=>d.scrollIntoView(),0)}};
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#c-"]');if(a)openHash(a.getAttribute('href').slice(1))});
-if(location.hash.startsWith('#c-'))openHash(location.hash.slice(1));
-addEventListener('hashchange',()=>{if(location.hash.startsWith('#c-'))openHash(location.hash.slice(1))});
-const tabs=[...document.querySelectorAll('#tabs a')];const caps=tabs.map(a=>document.querySelector(a.getAttribute('href')));
-const setOn=()=>{let k=0;caps.forEach((c,i)=>{if(c&&c.getBoundingClientRect().top<120)k=i});tabs.forEach((a,i)=>a.classList.toggle('on',i===k))};
-addEventListener('scroll',setOn,{passive:true});setOn();
-
-/* novità */
-const TEMI={candidati:'Candidati',centrodestra:'Centrodestra',mobilita:'Mobilità e sicurezza',stadio:'Stadio',turismo:'Turismo',edifici:'Edifici',cultura:'Cultura e sport',conti:'Conti'};
-const item=n=>{const u=okUrl(n.fonte)?`<a href="${esc(n.fonte)}">${esc(n.fonte_nome||'Fonte')}</a>`:'';return `<div class="it"><time>${esc(fd(n.data))}</time><span class="tg">${esc(TEMI[n.tema]||n.tema)}</span><h4>${esc(n.titolo)}</h4><p>${esc(n.testo)}</p>${u}</div>`};
-const li=n=>`<li><time>${esc(fd(n.data))}</time> · ${esc(n.titolo)}${okUrl(n.fonte)?` (<a href="${esc(n.fonte)}">${esc(n.fonte_nome||'fonte')}</a>)`:''}</li>`;
-let NV=[],flt='tutte';
-const renderFeed=()=>{const f=document.getElementById('feed');const list=NV.filter(n=>flt==='tutte'||n.tema===flt);f.innerHTML=list.length?list.slice(0,24).map(item).join(''):'<p class="note">Nessuna novità per questo tema.</p>'};
-const renderChips=()=>{const used=['tutte',...Object.keys(TEMI).filter(k=>NV.some(n=>n.tema===k))];document.getElementById('chips').innerHTML=used.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===flt}">${k==='tutte'?'Tutte':TEMI[k]}</button>`).join('')};
-document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;flt=b.dataset.k;renderChips();renderFeed()});
-const fillBoxes=()=>{document.querySelectorAll('.nv').forEach(b=>{const t=b.dataset.t,c=b.dataset.c;const list=NV.filter(n=>(t&&n.tema===t)||(c&&n.candidato===c)).slice(0,3);b.innerHTML=list.length?`<h4>Ultime notizie</h4><ul>${list.map(li).join('')}</ul>`:''})};
-
-/* Chiedi al Faro: ricerca locale */
-{
-const NORM=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-const STOP=new Set('il lo la i gli le un uno una di a da in con su per tra fra e o ed ma che chi cosa cos come dove preso presa dato dati informazione informazioni notizia fonte fonti prende prendono dice dicono propone quando dove quanto quanta quanti quante perche del dello della dei degli delle al allo alla ai agli alle dal dallo dalla dai dagli dalle nel nello nella nei negli nelle sul sullo sulla sui sugli sulle ha hanno ho sono si ci non piu mi ti vi lui lei loro questo questa quello quella c sta stanno fa fanno essere avere anche ancora gia oggi dice detto mai cui sua suo suoi sue loro qual quale quali vuole vogliono fatto fare stato stata adesso ora'.split(' '));
-const stem=w=>{if(/^\d/.test(w))return w;w=w.length>6?w.slice(0,6):w;return w.length>3?w.replace(/[aeio]$/,''):w};
-const SYN={sindac:['rapinese'],stipend:['indennita','compensi'],salar:['indennita'],guadagn:['indennita'],prende:['indennita'],paga:['indennita','canone'],giunta:['assessori','indennita'],soldi:['bilancio','milioni','spesa'],spend:['spesa','investimenti'],spes:['spesa'],parchegg:['sosta','posti'],posteg:['sosta','posti'],vigil:['polizia','agenti'],tass:['irpef','tari','imu','imposta'],stadio:['sinigaglia'],calcio:['stadio','club'],vot:['voto','turno','ballottaggio'],elezion:['voto','turno'],turist:['turismo','presenze'],affitt:['affitto','casa'],case:['casa','alloggi'],traffic:['traffico','mobilita'],bici:['bici','ciclisti'],piscin:['muggio'],palazzet:['muggio'],destra:['centrodestra'],sinistra:['centrosinistra','cosenza'],pd:['centrosinistra','cosenza'],insema:['cecconi'],museo:['musei'],debit:['mutuo'],dipendent:['personale'],sondagg:['piepoli','giudizi'],candidat:['candidato','sindaco'],soggiorn:['imposta'],incass:['gettito','milioni','accertate'],programm:['proposte','programma'],fattib:['fattibilita'],quando:['data','voto'],data:['voto','calendario']};
-const toks=s=>NORM(s).split(' ').filter(w=>w&&!STOP.has(w));
-let IDX=null,DF={},NB=1,BUILT_NV=-1;
-const plain=el=>{let t='';const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);while(w.nextNode()){const n=w.currentNode;if(n.parentElement.closest('sup.fn,.nv,svg,.more>summary,a.more'))continue;t+=n.nodeValue+' '}return t.replace(/\s+/g,' ').trim()};
-const ctxOf=el=>{const card=el.closest('details.card');if(card){const h=card.querySelector('summary h3');const tg=card.querySelector('summary .tag');return 'Scheda di '+(h?h.childNodes[0].textContent.trim():'')+(tg?' ('+tg.textContent.trim()+')':'')}if(el.closest('#novita'))return 'Novità';const sec=el.closest('article.dos')||el.closest('section');const h=sec&&sec.querySelector('h2');return h?h.textContent.trim():''};
-const SEL='.five li,.tile[data-sondaggio],.kn div,.dos .note,.oc,#mx tbody tr,.cal li,.todo li,.kf,.dos li,.dos dd,.dos .take,.dos>p,#ed tbody tr,#conti li,#conti .take,#conti>.in>p,#conti tbody tr,.opc li,.opend,details.card tbody tr,details.card dd,.verdict,.cdx-g div,#centrodestra p,.rules li,.it';
-const build=()=>{IDX=[];DF={};
-document.querySelectorAll(SEL).forEach(el=>{if(el.closest('[hidden]'))return;let text;
-if(el.tagName==='TR'){const th=[...el.closest('table').querySelectorAll('thead th')].map(x=>x.textContent);text=[...el.cells].map((c,i)=>(i&&th[i]?th[i]+': ':'')+plain(c)).join(' · ')}
-else if(el.tagName==='DD'){const dt=el.previousElementSibling;text=(dt?dt.textContent+': ':'')+plain(el)}
-else text=plain(el);
-if(!text||text.length<12)return;const ctx=ctxOf(el);
-const terms=new Set(toks(text).map(stem));const cterms=new Set(toks(ctx).map(stem));
-const src=[...new Set([...el.querySelectorAll('sup.fn a')].map(a=>+a.textContent))];
-const ext=el.classList.contains('it')?[...el.querySelectorAll('a')].map(a=>({t:a.textContent,u:a.href})):[];
-IDX.push({el,text,ctx,terms,cterms,src,ext});new Set([...terms,...cterms]).forEach(t=>DF[t]=(DF[t]||0)+1)});
-NB=IDX.length;BUILT_NV=NV.length};
-const expand=q=>{const out=[];NORM(q).split(' ').forEach(w=>{if(!w)return;for(const k in SYN)if(w.startsWith(k))out.push(...SYN[k]);if(!STOP.has(w))out.push(w)});return [...new Set(out.map(stem))]};
-const NAMES={rapinese:['rapinese'],cosenza:['cosenza','beppe'],cecconi:['cecconi','insema'],clark:['clark','adam'],bottone:['bottone'],centrodestra:['centrodestra','molinari','gelpi','favara','tambini']};
-const who=q=>{const w=NORM(q).split(' ');for(const k in NAMES)if(NAMES[k].some(a=>w.includes(a)))return k;return null};
-const intent=q=>{const n=NORM(q);
-if(/\bquando\b.*\b(vot|elezion|urne)|data del voto|\bsi vota\b/.test(n))return [...document.querySelectorAll('#agenda .cal li.v,#agenda .rules li')].slice(0,2);
-const p=who(q);if(p&&/\bchi (e|sono)\b/.test(n)){if(p==='centrodestra')return [document.querySelector('#centrodestra .in>p:not(.sec-lab)')];const c=document.getElementById('c-'+p);const dd=c&&[...c.querySelectorAll('dt')].find(d=>/chi è/i.test(d.textContent));return dd?[dd.nextElementSibling]:[]}
-return []};
-const search=q=>{if(!IDX||BUILT_NV!==NV.length)build();const base=new Set(toks(q).filter(w=>!STOP.has(w)).map(stem));const qs=expand(q);const p=who(q);const forced=intent(q).filter(Boolean);
-const scored=IDX.map(b=>{let s=0,hit=0;const lead=new Set(toks(b.text.slice(0,48)).map(stem));qs.forEach(t=>{const idf=Math.log(1+NB/(DF[t]||NB));const w=base.has(t)?1:.55;if(b.terms.has(t)){s+=idf*w*(lead.has(t)?1.5:1);hit+=base.has(t)?1:.5}else if(b.cterms.has(t)){s+=idf*w*.7;hit+=.4}});
-const cov=hit/Math.max(1,base.size);s*=(.5+Math.min(cov,1.2));if(b.text.length>260)s/=1+Math.log(b.text.length/260);
-if(p){const all=NORM(b.text+' '+b.ctx);s*=NAMES[p].some(a=>all.includes(a))?1.8:.45}
-{const fi=forced.indexOf(b.el);if(fi>=0)s+=1000*(forced.length-fi)}return {b,s,hit}}).filter(r=>r.hit>=.9||r.s>=1000).sort((a,b)=>b.s-a.s);
-const out=[],seen=new Set();for(const r of scored){if(seen.has(r.b.el))continue;seen.add(r.b.el);out.push(r);if(out.length===3)break}return out};
-const hl=(text,qs)=>{let t=text;if(t.length>320){const w=NORM(t);let pos=-1;for(const q of qs){const i=w.indexOf(q);if(i>=0&&(pos<0||i<pos))pos=i}const st=Math.max(0,pos-80);t=(st?'… ':'')+t.slice(st,st+300)+(st+300<text.length?' …':'')}
-return t.split(/(\s+)/).map(p=>{const n=NORM(p);return n&&qs.includes(stem(n.split(' ')[0]))?`<mark>${esc(p)}</mark>`:esc(p)}).join('')};
-const box=document.getElementById('ask'),log=document.getElementById('asklog'),inp=document.getElementById('askq'),btn=document.getElementById('askbtn');
-const add=(cls,html)=>{const d=document.createElement('div');d.className='msg '+cls;d.innerHTML=html;log.append(d);log.scrollTop=log.scrollHeight;return d};
-let RES=[];
-const answer=q=>{add('me',esc(q));const r=search(q);const qs=expand(q);const srcQ=/\b(dove|da dove)\b.*\b(pres|trova|vien)|\bfont[ei]\b/.test(NORM(q));
-if(!r.length){add('bot','Non ho trovato un passaggio che risponda. Prova con parole diverse, per esempio il nome di un candidato o un tema (stadio, parcheggi, bilancio, turismo), oppure guarda <a href="#fonti">l\'elenco delle fonti</a>.');return}
-const base=RES.length;RES.push(...r.map(x=>x.b));
-add('bot',`<p class="lead2">${srcQ?'Ogni dato ha accanto un numerino: cliccandolo apri la fonte originale. Qui sotto trovi i punti e le loro fonti:':(r.length===1?'Ecco cosa dice la pagina:':'Ecco i punti della pagina più vicini alla tua domanda:')}</p>`+r.map((x,i)=>{const b=x.b;const fonti=b.src.map(n=>SRC[n-1]).filter(Boolean).map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">[${s.n}] ${esc(s.t)}</a>`).concat(b.ext.map(e=>`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>`));
-return `<div class="hit"><span class="where">${esc(b.ctx||'Pagina')}</span><p>${hl(b.text,qs)}</p><div class="fo">${fonti.length?'<b>Fonte:</b> '+fonti.join(' '):'<b>Fonte:</b> vedi le fonti della sezione in fondo alla pagina'}</div><button type="button" class="go" data-i="${base+i}">Vai al punto →</button></div>`}).join(''))};
-const go=el=>{let d=el.closest('details');while(d){d.open=true;d=d.parentElement.closest('details')}if(matchMedia('(max-width:600px)').matches)toggle(false);el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),2400)};
-log.addEventListener('click',e=>{const b=e.target.closest('.go');if(b)go(RES[+b.dataset.i].el)});
-const SUG=['Quanto prende il sindaco?','Cosa propone Cosenza sullo stadio?','Quando si vota?','Perché la Ticosa è ferma?','Chi è Adam Clark?','Quanto incassa l\'imposta di soggiorno?','Quanti soldi ha il Comune?','Cosa ha promesso Rapinese sui parcheggi?'];
-document.getElementById('asksug').innerHTML=SUG.map(s=>`<button type="button">${esc(s)}</button>`).join('');
-document.getElementById('asksug').addEventListener('click',e=>{const b=e.target.closest('button');if(b)answer(b.textContent)});
-document.getElementById('askf').addEventListener('submit',e=>{e.preventDefault();const q=inp.value.trim();if(!q)return;inp.value='';answer(q)});
-let greeted=false;
-const toggle=open=>{box.hidden=!open;btn.setAttribute('aria-expanded',open);if(open){if(!greeted){add('bot','Ciao! Fammi una domanda su candidati, temi o conti del Comune: ti mostro i punti della pagina che rispondono, con la loro fonte.');greeted=true}setTimeout(()=>inp.focus(),50)}};
-btn.addEventListener('click',()=>toggle(box.hidden));
-box.querySelector('.askx').addEventListener('click',()=>{toggle(false);btn.focus()});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden){toggle(false);btn.focus()}});
-}
-
-/* corsa */
-const R0=[{n:'Rapinese',from:'2023-03-21',lbl:'annuncio mar 2023',col:'--red',arrow:true},{n:'Bottone',from:'2026-02-26',lbl:'feb 2026',col:'--lake'},{n:'Clark',from:'2026-11-29',lbl:'29 nov',col:'--lake'},{n:'Cecconi',from:'2026-12-01',lbl:'1 dic',col:'--lake'},{n:'Cosenza',from:'2026-12-04',lbl:'4 dic',col:'--lake'},{n:'Centrodestra',from:'2027-01-15',lbl:'atteso gen',col:'--mut',dash:true}];
-let R=R0,now=today.getTime();
-const t=s=>pd(s).getTime();
-const T0=t('2026-01-01'),T1=t('2027-06-30'),v0=t('2027-04-15'),v1=t('2027-06-15');
-const s=document.getElementById('s');
-const draw=()=>{
-const W=s.clientWidth,H=s.clientHeight,narrow=W<520;
-const lw=narrow?0:110,pl=lw+8,pr=16,top=34,bot=30;
-const x=v=>pl+(Math.min(Math.max(v,T0),T1)-T0)/(T1-T0)*(W-pl-pr);
-const lh=(H-top-bot)/R.length,bh=Math.min(16,lh*.35);
-let g=`<rect x="${x(v0)}" y="${top-10}" width="${x(v1)-x(v0)}" height="${H-top-bot+10}" fill="var(--lake)" opacity=".16"/>`;
-g+=`<text x="${(x(v0)+x(v1))/2}" y="${top-16}" text-anchor="middle" style="font-weight:600;fill:var(--lake)">voto</text>`;
-for(let y=2026;y<=2027;y++)for(let m=0;m<12;m++){const v=new Date(y,m,1).getTime();if(v<T0||v>T1)continue;const X=x(v);const big=m===0;g+=`<line x1="${X}" x2="${X}" y1="${top-6}" y2="${H-bot}" stroke="var(--rule)" stroke-width="${big?1.5:1}"/>`;const show=narrow?(m%6===0):(m%2===0);if(show)g+=`<text x="${X+3}" y="${H-bot+18}" style="font-size:13px;fill:var(--mut)">${MN[m]}${big?' '+y:''}</text>`}
-g+=`<line x1="${x(now)}" x2="${x(now)}" y1="${top-10}" y2="${H-bot}" stroke="var(--red)" stroke-width="2"/><text x="${x(now)-4}" y="${top-16}" text-anchor="end" style="font-weight:600;fill:var(--red)">oggi</text>`;
-R.forEach((r,i)=>{const cy=top+lh*i+lh/2;const a=x(t(r.from)),b=x(v1);const col=/^--[a-z]+$/.test(r.col)?r.col:'--lake';
-if(narrow){g+=`<text x="${pl}" y="${cy-bh/2-6}" style="font-weight:600">${esc(r.n)} <tspan style="font-weight:400;fill:var(--mut);font-size:13px">${esc(r.lbl)}</tspan></text>`}
-else{g+=`<text x="${lw}" y="${cy+5}" text-anchor="end" style="font-weight:600">${esc(r.n)}</text>`}
-g+=`<rect x="${a}" y="${cy-bh/2}" width="${Math.max(b-a,4)}" height="${bh}" rx="2" fill="${r.dash?'none':'var('+col+')'}" stroke="var(${col})" stroke-width="${r.dash?1.5:0}" stroke-dasharray="${r.dash?'5 4':''}" opacity="${r.dash?1:.9}"/>`;
-if(r.arrow)g+=`<path d="M${pl-2} ${cy} l8 -${bh/2+3} v${bh+6}z" fill="var(--red)"/>`;
-if(!narrow){g+=`<text x="${r.arrow?a+10:a}" y="${cy-bh/2-6}" style="font-size:13px;fill:var(--mut)">${esc(r.lbl)}</text>`}});
-s.innerHTML=g};
-const ro=new ResizeObserver(draw);ro.observe(s);
-
-pollGate();
-fetch('dati.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{
-if(d&&Array.isArray(d.novita)){NV=d.novita.filter(n=>n&&n.titolo&&n.data).sort((a,b)=>String(b.data).localeCompare(String(a.data)))}
-if(d&&Array.isArray(d.corsa)&&d.corsa.length){R=d.corsa.filter(r=>r&&r.n&&r.from)}
-if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.data_voto||'')){VOTO=pd(d.data_voto);setCd();const t=document.querySelector('.tile.cd p');if(t)t.textContent=`giorni al voto del ${fd(d.data_voto)}.`;}
-pollGate();
-if(d&&okUrl(d.telegram)){const e=document.getElementById('tg');e.innerHTML=`Aggiornamenti ogni settimana sul <a href="${esc(d.telegram)}">canale Telegram</a>`;e.hidden=false}
-if(d&&/^[^@\s<>"']+@[^@\s<>"']+$/.test(d.contatto||'')){const e=document.getElementById('contatto');e.innerHTML=`Segnalazioni e correzioni: <a href="mailto:${esc(d.contatto)}">${esc(d.contatto)}</a>`;e.hidden=false}
-if(d&&d.aggiornato){const u=pd(d.aggiornato);if(!isNaN(u))document.getElementById('upd').textContent=`${u.getDate()} ${MF[u.getMonth()]} ${u.getFullYear()}`}
-const ln=document.getElementById('lastn');
-if(!d){document.getElementById('feed').innerHTML='<p class="note">Le novità non si sono caricate. Riprova più tardi.</p>';ln.innerHTML='<li class="note">Non disponibili.</li>'}
-else{renderChips();renderFeed();fillBoxes();ln.innerHTML=NV.slice(0,4).map(n=>`<li><time>${esc(fd(n.data))}</time> · ${esc(n.titolo)}</li>`).join('')||'<li class="note">Nessuna novità.</li>'}
-draw()});
-}
-</script>
-<script>
-{const KEY='05f486d6-97f5-4bed-b51e-d442f23d2468';
-const f=document.getElementById('wf'),s2=document.getElementById('wf2'),out=document.getElementById('wfout'),btn=document.getElementById('wfsend'),msg=document.getElementById('wfmsg'),lab=document.getElementById('wflab'),fo=document.getElementById('wffonte');
-const PH={'Domanda':'Scrivi la tua domanda: cerchiamo la risposta e, se serve, la aggiungiamo alla pagina.','Errore da correggere':'Quale dato è sbagliato o superato? Indica dove si trova nella pagina e qual è quello corretto.','Informazione da aggiungere':'Cosa manca? Un fatto, un documento, una notizia sul tema.','Consiglio sul sito':'Cosa miglioreresti? Leggibilità, contenuti, grafica, uso da telefono…'};
-f.addEventListener('change',e=>{if(e.target.name!=='tipo')return;const v=e.target.value;s2.hidden=false;msg.placeholder=PH[v]||'';lab.textContent='3. '+({'Domanda':'La tua domanda','Errore da correggere':'L\'errore da correggere','Informazione da aggiungere':'L\'informazione','Consiglio sul sito':'Il tuo consiglio'}[v]||'Il tuo messaggio');fo.hidden=!/Errore|Informazione/.test(v)});
-f.addEventListener('submit',async e=>{e.preventDefault();out.className='msg';const d=new FormData(f);const tipo=d.get('tipo'),testo=(d.get('messaggio')||'').trim(),em=(d.get('email')||'').trim();
-if(!tipo){out.textContent='Scegli prima di cosa si tratta.';out.className='msg ko';return}
-if(testo.length<10){out.textContent='Scrivi qualche parola in più (almeno 10 caratteri).';out.className='msg ko';msg.focus();return}
-if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){out.textContent='L\'email non sembra valida: correggila o lasciala vuota.';out.className='msg ko';return}
-if(d.get('botcheck'))return;
-if(!KEY){out.textContent='Il modulo sarà attivo a breve.';out.className='msg ko';return}
-const body={access_key:KEY,subject:'[Il Faro] '+tipo+' · '+d.get('tema'),from_name:'Il Faro di Como, modulo del sito',tipo,tema:d.get('tema'),messaggio:testo,fonte:d.get('fonte')||'—',email:em||'non indicata',pagina:location.href};if(em)body.replyto=em;
-btn.disabled=true;btn.textContent='Invio…';
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));
-if(r.ok&&j.success){f.reset();s2.hidden=true;out.textContent=em?'Grazie, messaggio ricevuto. Ti risponderemo all\'email indicata.':'Grazie, messaggio ricevuto.';out.className='msg ok';try{window.goatcounter&&goatcounter.count({path:'modulo-inviato',title:tipo,event:true})}catch(_){}}
-else throw 0}catch(_){out.textContent='Invio non riuscito. Riprova tra qualche minuto.';out.className='msg ko'}
-finally{btn.disabled=false;btn.textContent='Invia il messaggio'}});const a2=document.getElementById('ask2form');a2&&a2.addEventListener('click',()=>{const b=document.getElementById('askbtn');if(b&&b.getAttribute('aria-expanded')==='true')b.click()})}
-</script>
+<div class="asksug" id="asksug" role="group" aria-label="Domande suggerite"></div>
+<form class="askf" id="askf"><input id="askq" type="search" autocomplete="off" placeholder="Es. quanto prende il sindaco?" aria-label="La tua domanda"><button type="submit">Chiedi</button></form>
+<p class="askn">Cerca tra i contenuti di tutte le pagine e porta al punto giusto, con le fonti. Non trovi la risposta? <a href="/voto/#scrivi">Scrivi al Faro</a>.</p>
+</dialog>
+<div class="pop" id="fg-1" popover><p class="pop-h">Fonti di questo punto</p><ol><li value="1"><a href="https://www.espansionetv.it/2026/12/07/elezioni-amministrative-como-2027-almeno-otto-candidati-per-una-poltrona-a-palazzo-cernezzi/" rel="noopener" target="_blank">EspansioneTv, almeno otto candidati</a></li><li value="2"><a href="https://www.espansionetv.it/2026/12/04/elezioni-como-2027-e-ufficiale-giuseppe-cosenza-e-il-candidato-sindaco-della-coalizione-di-centrosinistra/" rel="noopener" target="_blank">EspansioneTv, Cosenza ufficiale</a></li></ol></div><div class="pop" id="fg-2" popover><p class="pop-h">Fonti di questo punto</p><ol><li value="3"><a href="https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/4_Relazione-sulla-gestione-Rendiconto-2025.pdf" rel="noopener" target="_blank">Comune, relazione sulla gestione rendiconto 2025</a></li><li value="4"><a href="https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/Relazione-al-rendiconto-2025-Parere-Revisori.pdf" rel="noopener" target="_blank">Comune, parere dei revisori sul rendiconto 2025</a></li></ol></div><div class="pop" id="fg-3" popover><p class="pop-h">Fonti di questo punto</p><ol><li value="5"><a href="https://www.espansionetv.it/2026/11/27/stadio-sinigaglia-ecco-il-nuovo-progetto-meno-spazi-commerciali-via-lhotel-e-investimento-ridotto-del-40/" rel="noopener" target="_blank">EspansioneTv, nuovo progetto</a></li><li value="6"><a href="https://www.laprovinciadicomo.it/stories/premium/como-citta/recupero-ticosa-il-nuovo-piano-vola-a-36-milioni-o_3919038_11/" rel="noopener" target="_blank">La Provincia, Ticosa a 36 milioni</a></li><li value="7"><a href="https://comozero.it/attualita/como-piscina-palazzetto-muggio-nuovo-bando-25-milioni/" rel="noopener" target="_blank">ComoZero, Muggiò nuovo bando</a></li><li value="8"><a href="https://comozero.it/attualita/la-scuola-da-abbattere-per-lautosilo-rapinese-ribadisce-il-parcheggio-serve-quartiere-e-stadio-dal-como-toni-soft/" rel="noopener" target="_blank">ComoZero, scuola Corridoni</a></li><li value="9"><a href="https://www.quicomo.it/attualita/como-parcheggio-stazione-ex-scalo-merci-perche-non-apre.html" rel="noopener" target="_blank">QuiComo, parcheggio ex scalo San Giovanni</a></li></ol></div><div class="pop" id="fg-4" popover><p class="pop-h">Fonti di questo punto</p><ol><li value="10"><a href="https://www.tuttitalia.it/capoluoghi/popolazione/" rel="noopener" target="_blank">Tuttitalia, popolazione dei capoluoghi</a></li><li value="11"><a href="https://www.tuttitalia.it/lombardia/18-como/statistiche/popolazione-andamento-demografico/" rel="noopener" target="_blank">Tuttitalia, andamento demografico di Como</a></li><li value="12"><a href="https://comozero.it/punti-di-vista/como-2046-citta-per-residenti-o-per-turisti-i-cinque-pezzi-non-facili-di-lorenzo-spallino/" rel="noopener" target="_blank">ComoZero, Spallino: città per residenti o turisti</a></li></ol></div><div class="pop" id="fg-5" popover><p class="pop-h">Fonti di questo punto</p><ol><li value="13"><a href="https://www.tuttitalia.it/elezioni-italiane/elezioni-comunali-2027/" rel="noopener" target="_blank">Tuttitalia, comunali 2027</a></li><li value="14"><a href="https://tg24.sky.it/politica/approfondimenti/legge-elettorale-comuni" rel="noopener" target="_blank">Sky TG24, legge elettorale dei comuni</a></li></ol></div><div class="pop gl-pop" id="gl-avanzo-libero" popover><p class="pop-h">Avanzo libero</p><p>La parte dei soldi rimasti a fine anno nel bilancio del Comune che non è vincolata né accantonata. Si può usare con più libertà, per esempio per investimenti o per ridurre il debito.</p><a href="/progetto/#glossario">Tutto il glossario</a></div><div class="pop gl-pop" id="gl-impegnato" popover><p class="pop-h">Impegnato (impegno di spesa)</p><p>Somma che il Comune ha vincolato a una spesa precisa, per esempio un lavoro affidato con un contratto. È il passaggio tra lo stanziamento in bilancio e il pagamento.</p><a href="/progetto/#glossario">Tutto il glossario</a></div><div class="pop gl-pop" id="gl-ballottaggio" popover><p class="pop-h">Ballottaggio</p><p>Secondo turno tra i due candidati sindaco più votati, quando nessuno supera il 50% dei voti validi al primo turno. Si tiene due settimane dopo.</p><a href="/progetto/#glossario">Tutto il glossario</a></div>
 </body>
 </html>

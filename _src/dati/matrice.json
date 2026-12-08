@@ -1,0 +1,191 @@
+{
+ "temi": [
+  "Mobilità e parcheggi",
+  "Stadio e Como 1907",
+  "Turismo",
+  "Edifici fermi",
+  "Cultura e sport",
+  "Casa"
+ ],
+ "legenda": {
+  "c": "posizione chiara",
+  "g": "generica o indiretta",
+  "a": "non si è espresso"
+ },
+ "righe": [
+  {
+   "candidato": "Bottone",
+   "celle": [
+    {
+     "tipo": "g",
+     "testo": "Parcheggi meno cari, sicurezza"
+    },
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    },
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    },
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    },
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    },
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    }
+   ]
+  },
+  {
+   "candidato": "Cecconi",
+   "celle": [
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    },
+    {
+     "tipo": "a",
+     "testo": "Non si è espresso"
+    },
+    {
+     "tipo": "c",
+     "testo": "Tutele per chi lavora nel turismo"
+    },
+    {
+     "tipo": "g",
+     "testo": "Censimento e patti, ma su aree quasi tutte private"
+    },
+    {
+     "tipo": "g",
+     "testo": "Riaprire impianti e musei sottoutilizzati"
+    },
+    {
+     "tipo": "c",
+     "testo": "Edilizia pubblica e aiuti all'acquisto, senza cifre"
+    }
+   ]
+  },
+  {
+   "candidato": "Clark",
+   "celle": [
+    {
+     "tipo": "c",
+     "testo": "PUMS, navette, sconti sosta residenti"
+    },
+    {
+     "tipo": "g",
+     "testo": "Gestire gli effetti, navetta per lo stadio"
+    },
+    {
+     "tipo": "c",
+     "testo": "Ticket pullman, sconti ai residenti"
+    },
+    {
+     "tipo": "c",
+     "testo": "Ticosa parcheggio, Politeama museo"
+    },
+    {
+     "tipo": "c",
+     "testo": "Nuovi musei, Baradello, Muggiò"
+    },
+    {
+     "tipo": "g",
+     "testo": "\"Casa Como\" senza dettagli"
+    }
+   ]
+  },
+  {
+   "candidato": "Cosenza",
+   "celle": [
+    {
+     "tipo": "c",
+     "testo": "Città libera dalle auto, autosili, viali senza traffico"
+    },
+    {
+     "tipo": "c",
+     "testo": "Sì allo stadio, no a Pulesin, Corridoni e 99 anni"
+    },
+    {
+     "tipo": "a",
+     "testo": "Nessuna proposta specifica"
+    },
+    {
+     "tipo": "c",
+     "testo": "Ticosa hub giovani, Sant'Anna per le imprese (2021)"
+    },
+    {
+     "tipo": "a",
+     "testo": "Nulla di specifico"
+    },
+    {
+     "tipo": "g",
+     "testo": "Housing sociale in Ticosa (2021)"
+    }
+   ]
+  },
+  {
+   "candidato": "Rapinese",
+   "celle": [
+    {
+     "tipo": "c",
+     "testo": "Sosta più cara, bici a mano in centro, autosili"
+    },
+    {
+     "tipo": "c",
+     "testo": "A favore senza riserve"
+    },
+    {
+     "tipo": "c",
+     "testo": "Limiti ai gruppi, più notti tassate"
+    },
+    {
+     "tipo": "c",
+     "testo": "Iter avviati, nessun cantiere"
+    },
+    {
+     "tipo": "c",
+     "testo": "Rivendica musei e grandi mostre"
+    },
+    {
+     "tipo": "a",
+     "testo": "Nessuna misura di rilievo"
+    }
+   ]
+  },
+  {
+   "candidato": "Centrodestra",
+   "celle": [
+    {
+     "tipo": "g",
+     "testo": "\"I comaschi non sono un bancomat\" (FdI)"
+    },
+    {
+     "tipo": "g",
+     "testo": "FI contro la chiusura della Corridoni"
+    },
+    {
+     "tipo": "g",
+     "testo": "FdI critica i divieti"
+    },
+    {
+     "tipo": "a",
+     "testo": "Nessuna linea"
+    },
+    {
+     "tipo": "g",
+     "testo": "FI critica gli eventi della giunta"
+    },
+    {
+     "tipo": "a",
+     "testo": "Nessuna linea"
+    }
+   ]
+  }
+ ]
+}

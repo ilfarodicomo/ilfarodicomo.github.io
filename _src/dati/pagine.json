@@ -1,0 +1,103 @@
+{
+ "sito": {
+  "nome": "Il Faro di Como",
+  "motto": "osservatorio indipendente",
+  "url": "https://farodicomo.it",
+  "goatcounter": "https://ilfarodicomo.goatcounter.com/count"
+ },
+ "pagine": [
+  {
+   "id": "home",
+   "percorso": "/",
+   "file": "index.html",
+   "testo": "home.html",
+   "menu": "Home",
+   "title": "Il Faro di Como · Como 2027: chi si candida e che città trova",
+   "description": "Guida indipendente alle comunali di Como 2027: candidati, programmi e fattibilità, conti del Comune, temi della città. Solo fatti con fonte, aggiornata ogni settimana.",
+   "og_title": "Il Faro di Como · Como 2027: chi si candida e che città trova",
+   "og_description": "Candidati, programmi, conti del Comune e temi della città in un unico posto. Solo fatti con fonte, aggiornato ogni settimana.",
+   "changefreq": "weekly",
+   "priority": "1.0"
+  },
+  {
+   "id": "candidati",
+   "percorso": "/candidati/",
+   "file": "candidati/index.html",
+   "testo": "candidati.html",
+   "menu": "Candidati",
+   "numero": 1,
+   "h1": "I candidati",
+   "sottotitolo": "Chi sono, cosa propongono, quanto è fattibile. Stesse voci per tutti, in ordine alfabetico.",
+   "ingresso": "Cinque candidati annunciati e il centrodestra ancora senza nome: chi sono, cosa propongono e quanto è fattibile.",
+   "icona": "persone",
+   "title": "I candidati · Como 2027 · Il Faro di Como",
+   "description": "I candidati sindaco di Como 2027 in ordine alfabetico: chi sono, cosa propongono e quanto è fattibile, con le fonti. Il centrodestra in attesa del nome.",
+   "changefreq": "weekly",
+   "priority": "0.9"
+  },
+  {
+   "id": "temi",
+   "percorso": "/temi/",
+   "file": "temi/index.html",
+   "testo": "temi.html",
+   "menu": "Temi",
+   "numero": 2,
+   "h1": "I temi della città",
+   "sottotitolo": "Chi dice cosa e i dossier su mobilità, stadio, turismo, edifici fermi, cultura e sport.",
+   "ingresso": "Chi ha detto cosa sui temi più sentiti, e i dossier: mobilità, stadio, turismo, edifici fermi, cultura e sport.",
+   "icona": "temi",
+   "title": "I temi della città · Como 2027 · Il Faro di Como",
+   "description": "Mobilità, stadio, turismo, edifici fermi, cultura e sport a Como: i fatti con le fonti e le posizioni dei candidati, tema per tema.",
+   "changefreq": "weekly",
+   "priority": "0.8"
+  },
+  {
+   "id": "conti",
+   "percorso": "/conti/",
+   "file": "conti/index.html",
+   "testo": "conti.html",
+   "menu": "Conti e mandato",
+   "numero": 3,
+   "h1": "Conti e mandato",
+   "sottotitolo": "Dove vanno i soldi del Comune e cosa ha fatto la giunta 2022–2027, sugli atti.",
+   "ingresso": "Entrate, spesa, investimenti, indennità e bilancio 2026–2028; il mandato 2022–2027 messo in fila.",
+   "icona": "conti",
+   "title": "Conti del Comune e bilancio di mandato · Como 2027 · Il Faro di Como",
+   "description": "I conti del Comune di Como dai rendiconti 2019–2025 e dal bilancio 2026–2028, e il bilancio del mandato 2022–2027 sugli atti, con le fonti.",
+   "changefreq": "monthly",
+   "priority": "0.8"
+  },
+  {
+   "id": "voto",
+   "percorso": "/voto/",
+   "file": "voto/index.html",
+   "testo": "voto.html",
+   "menu": "Il voto",
+   "numero": 4,
+   "h1": "Il voto",
+   "sottotitolo": "Regole, scadenze, decisioni in sospeso e le notizie della campagna, settimana per settimana.",
+   "ingresso": "Come si vota, il calendario, le decisioni che erediterà il prossimo sindaco e l'archivio delle novità.",
+   "icona": "voto",
+   "title": "Il voto: regole, calendario e novità · Como 2027 · Il Faro di Como",
+   "description": "Come si vota alle comunali di Como 2027, le scadenze della campagna, le decisioni in sospeso e le novità settimana per settimana.",
+   "changefreq": "weekly",
+   "priority": "0.8"
+  },
+  {
+   "id": "progetto",
+   "percorso": "/progetto/",
+   "file": "progetto/index.html",
+   "testo": "progetto.html",
+   "menu": "Il progetto",
+   "numero": 5,
+   "h1": "Il progetto",
+   "sottotitolo": "Obiettivo, metodo, diritto di replica, correzioni, privacy, glossario e tutte le fonti.",
+   "ingresso": "Come lavora il Faro: metodo, diritto di replica, registro delle correzioni, privacy, glossario e fonti.",
+   "icona": "progetto",
+   "title": "Il progetto: metodo, fonti e privacy · Il Faro di Como",
+   "description": "Come lavora Il Faro di Como: obiettivo, metodo, diritto di replica, registro delle correzioni, privacy, glossario e l'elenco completo delle fonti.",
+   "changefreq": "monthly",
+   "priority": "0.6"
+  }
+ ]
+}

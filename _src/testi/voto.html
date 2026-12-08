@@ -1,0 +1,56 @@
+<section class="sez" id="regole" data-toc="Come si vota">
+<p class="sec-lab">Da qui al voto</p>
+<h2>Come si vota a Como</h2>
+{{condividi id=regole titolo="Come si vota a Como"}}
+<div class="regole">
+<div class="reg"><b class="reg-n">oltre il 50%</b><p>Vince al primo turno chi supera il 50% dei voti validi; altrimenti ((ballottaggio)) tra i primi due due settimane dopo. [[elezioni-italiane/elezioni-comunali-2027]]</p></div>
+<div class="reg"><b class="reg-n">32</b><p>Si eleggono 32 consiglieri; chi vince ha un ((premio|premio di maggioranza)) fino al 60% dei seggi. [[legge-elettorale-comuni|elezioni-italiane/elezioni-comunali-2027]]</p></div>
+<div class="reg"><b class="reg-n">7 giorni</b><p>((Voto disgiunto|voto disgiunto)) ammesso; gli ((apparentamenti|apparentamento)) per il ballottaggio vanno dichiarati entro 7 giorni (art. 72 del Testo unico enti locali). [[legge-elettorale-comuni]]</p></div>
+</div>
+</section>
+
+<section class="sez" id="calendario" data-toc="Calendario">
+<h2>Le scadenze della campagna e le decisioni che erediterà il prossimo sindaco</h2>
+<div class="cols">
+<div>
+<h3>Calendario</h3>
+{{calendario}}
+</div>
+<div id="decisioni">
+<h3>Decisioni in sospeso</h3>
+{{decisioni}}
+</div>
+</div>
+</section>
+
+<section class="sez" id="novita" data-toc="Novità, settimana per settimana">
+<p class="sec-lab">Novità</p>
+<h2>Le notizie della campagna, settimana per settimana</h2>
+<p class="note">Dalle testate locali, aggiornate ogni lunedì. Ogni notizia compare anche nel dossier o nella scheda a cui si riferisce.</p>
+{{archivio_novita}}
+</section>
+
+<section class="sez" id="scrivi" data-toc="Scrivi al Faro">
+<p class="sec-lab">Scrivi al Faro</p>
+<h2>Una domanda, un errore, un'informazione da aggiungere?</h2>
+<p class="note">Il messaggio arriva direttamente alla redazione del Faro. Le segnalazioni con una fonte vengono verificate e, se confermate, entrano nella pagina. L'email è facoltativa: serve solo se vuoi una risposta.</p>
+<form class="wf" id="wf" novalidate>
+<fieldset><legend>1. Di cosa si tratta?</legend><div class="chips">
+<label><input type="radio" name="tipo" value="Domanda" required><span>Ho una domanda</span></label>
+<label><input type="radio" name="tipo" value="Errore da correggere"><span>Segnalo un errore</span></label>
+<label><input type="radio" name="tipo" value="Informazione da aggiungere"><span>Ho un'informazione</span></label>
+<label><input type="radio" name="tipo" value="Consiglio sul sito"><span>Un consiglio sul sito</span></label>
+</div></fieldset>
+<div class="step2" id="wf2">
+<label class="fld"><b>2. Su quale tema?</b><select name="tema" id="wftema"><option>Candidati e coalizioni</option><option>Mobilità e sicurezza</option><option>Stadio e Como 1907</option><option>Turismo</option><option>Edifici fermi</option><option>Cultura e sport</option><option>Conti del Comune</option><option>Voto e regole</option><option>Altro</option></select></label>
+<label class="fld"><b id="wflab">3. Il tuo messaggio</b><textarea name="messaggio" id="wfmsg" maxlength="3000" required></textarea></label>
+<label class="fld" id="wffonte"><b>Link alla fonte <small>(facoltativo, ma ci aiuta a verificare)</small></b><input type="url" name="fonte" placeholder="https://…" inputmode="url"></label>
+<label class="fld"><b>La tua email <small>(facoltativa, solo per ricevere risposta)</small></b><input type="email" name="email" autocomplete="email" placeholder="nome@esempio.it"></label>
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="note">Usiamo i dati solo per rispondere e verificare la segnalazione, poi li cancelliamo. Dettagli in <a href="/progetto/#privacy">Il progetto: privacy</a>.</p>
+<button class="send" type="submit" id="wfsend">Invia il messaggio</button>
+<p class="msg" id="wfout" role="status" aria-live="polite"></p>
+</div>
+<noscript><p class="note">Il modulo funziona con JavaScript attivo.</p></noscript>
+</form>
+</section>

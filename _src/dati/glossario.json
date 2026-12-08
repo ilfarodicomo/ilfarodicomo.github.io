@@ -1,0 +1,74 @@
+{
+ "termini": [
+  {
+   "chiave": "apparentamento",
+   "termine": "Apparentamento",
+   "definizione": "Accordo formale con cui un candidato ammesso al ballottaggio si collega ad altre liste del primo turno. Va dichiarato entro sette giorni dal primo voto; le liste apparentate partecipano alla ripartizione dei seggi."
+  },
+  {
+   "chiave": "avanzo libero",
+   "termine": "Avanzo libero",
+   "definizione": "La parte dei soldi rimasti a fine anno nel bilancio del Comune che non è vincolata né accantonata. Si può usare con più libertà, per esempio per investimenti o per ridurre il debito."
+  },
+  {
+   "chiave": "ballottaggio",
+   "termine": "Ballottaggio",
+   "definizione": "Secondo turno tra i due candidati sindaco più votati, quando nessuno supera il 50% dei voti validi al primo turno. Si tiene due settimane dopo."
+  },
+  {
+   "chiave": "conferenza dei servizi",
+   "termine": "Conferenza dei servizi",
+   "definizione": "Procedura in cui tutti gli enti che devono esprimersi su un progetto (Comune, Soprintendenza, Regione e altri) lo esaminano insieme. Quella preliminare dà indicazioni; quella decisoria chiude l'esame."
+  },
+  {
+   "chiave": "DUP",
+   "termine": "DUP",
+   "definizione": "Documento unico di programmazione: fissa obiettivi e programmi del Comune per i tre anni del bilancio e precede il bilancio di previsione."
+  },
+  {
+   "chiave": "impegnato",
+   "termine": "Impegnato (impegno di spesa)",
+   "definizione": "Somma che il Comune ha vincolato a una spesa precisa, per esempio un lavoro affidato con un contratto. È il passaggio tra lo stanziamento in bilancio e il pagamento."
+  },
+  {
+   "chiave": "ISEE",
+   "termine": "ISEE",
+   "definizione": "Indicatore della situazione economica equivalente: misura reddito e patrimonio di una famiglia tenendo conto di quante persone la compongono. Serve per agevolazioni ed esenzioni."
+  },
+  {
+   "chiave": "partenariato pubblico-privato",
+   "termine": "Partenariato pubblico-privato",
+   "definizione": "Contratto con cui un privato progetta, finanzia, realizza e gestisce un'opera di interesse pubblico, ripagandosi con la gestione (canoni, tariffe) per un periodo stabilito."
+  },
+  {
+   "chiave": "premio di maggioranza",
+   "termine": "Premio di maggioranza",
+   "definizione": "Seggi in più assegnati alle liste che sostengono il sindaco eletto, perché abbiano la maggioranza in consiglio. Nei comuni sopra i 15.000 abitanti arriva al 60% dei seggi, salvo le eccezioni previste dalla legge."
+  },
+  {
+   "chiave": "pubblico interesse",
+   "termine": "Pubblico interesse",
+   "definizione": "Dichiarazione con cui il Comune riconosce che una proposta privata, per esempio di partenariato, è utile alla collettività e fattibile. Senza questo passaggio la proposta non può andare a gara."
+  },
+  {
+   "chiave": "PUMS",
+   "termine": "PUMS",
+   "definizione": "Piano urbano della mobilità sostenibile: piano di lungo periodo, circa dieci anni, che coordina traffico, trasporto pubblico, bici, pedoni e sosta secondo le linee guida nazionali."
+  },
+  {
+   "chiave": "rendiconto",
+   "termine": "Rendiconto",
+   "definizione": "Il bilancio consuntivo di un anno: dice quanto il Comune ha davvero incassato, impegnato e pagato, e con quale risultato finale."
+  },
+  {
+   "chiave": "voto disgiunto",
+   "termine": "Voto disgiunto",
+   "definizione": "Nei comuni sopra i 15.000 abitanti si può votare un candidato sindaco e, insieme, una lista che non lo sostiene."
+  },
+  {
+   "chiave": "ZTL",
+   "termine": "ZTL",
+   "definizione": "Zona a traffico limitato: area in cui possono entrare con il veicolo solo le categorie autorizzate, o solo in certi orari."
+  }
+ ]
+}

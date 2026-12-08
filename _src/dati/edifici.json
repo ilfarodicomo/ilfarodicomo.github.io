@@ -1,0 +1,81 @@
+{
+ "colonne": [
+  "Edificio",
+  "Proprietà",
+  "Fermo da",
+  "Situazione",
+  "Stato a dicembre 2026"
+ ],
+ "edifici": [
+  {
+   "nome": "Ex Ticosa",
+   "proprieta": "Comune",
+   "fermo_da": "Oltre 40 anni",
+   "situazione": "Parcheggio con fotovoltaico in partenariato con Acinque: presentato a 27 mln, ora circa 36 (quote indicate: circa 17 pubblici e 18 Acinque). Concessione di 32 anni e mezzo, circa 1.000 posti a 2,50 €/ora. Bonifica stimata in circa 11 mln, in verifica. Pubblico interesse non ancora dichiarato. [[vola-a-36|ticosa-aumento-tariffe|piovono-critiche]]",
+   "stato": "Nessun cantiere"
+  },
+  {
+   "nome": "Teatro Politeama",
+   "proprieta": "Comune, dal 2023",
+   "fermo_da": "—",
+   "situazione": "Il Comune vende invece di restaurare (recupero stimato 20 mln). Aste deserte a marzo e giugno 2026, base 3,82 e 3,25 mln. A novembre tolti i vincoli d'uso; nuova perizia: 4,39 mln. [[seconda-asta-deserta|terza-asta-il-valore-risale|approda-in-consiglio]]",
+   "stato": "Terza asta attesa entro fine 2026"
+  },
+  {
+   "nome": "Ex ospedale Sant'Anna",
+   "proprieta": "ASST Lariana e Regione",
+   "fermo_da": "Accordo del 2003",
+   "situazione": "Asta del 2016 da 22,5 mln senza esito. Edifici con cedimenti; recuperati solo monoblocco e Casa di Comunità.",
+   "stato": "La Regione prende tempo"
+  },
+  {
+   "nome": "Ex San Martino",
+   "proprieta": "ASST Lariana",
+   "fermo_da": "—",
+   "situazione": "Servono oltre 12 mln. La proposta PD di farne un parco è stata bocciata ad agosto 2026. [[ex-san-martino]]",
+   "stato": "Fermo"
+  },
+  {
+   "nome": "Palazzetto e piscina di Muggiò",
+   "proprieta": "Comune",
+   "fermo_da": "2013 e 2019",
+   "situazione": "Progetto da 10 mln revocato nel 2023, proposta privata da 55 mln bocciata a settembre 2026. Nuovo avviso fino a 25 mln. [[muggio-nuovo-bando]]",
+   "stato": "Nessun aggiudicatario"
+  },
+  {
+   "nome": "Parcheggio ex scalo San Giovanni",
+   "proprieta": "Comune",
+   "fermo_da": "Pronto, mai aperto",
+   "situazione": "396 posti auto e 29 per bus a 1 €/ora, massimo 5 € al giorno. [[ex-scalo-merci]]",
+   "stato": "Bloccato dai ricorsi"
+  },
+  {
+   "nome": "Caserma De Cristoforis",
+   "proprieta": "Demanio",
+   "fermo_da": "Al Demanio dal 2022",
+   "situazione": "Cittadella degli uffici pubblici; il costo è salito da 37 a 65 mln.",
+   "stato": "Cantiere atteso nel 2027"
+  },
+  {
+   "nome": "Ex Danzas",
+   "proprieta": "Privati",
+   "fermo_da": "Da anni",
+   "situazione": "Hotel da 152 camere approvato circa 12 anni fa e mai fatto.",
+   "stato": "Fermo"
+  },
+  {
+   "nome": "Scuola Corridoni",
+   "proprieta": "Comune",
+   "fermo_da": "—",
+   "situazione": "La giunta vuole demolirla per un autosilo per quartiere e stadio. [[scuola-da-abbattere]]",
+   "stato": "Chiusura sospesa dal Consiglio di Stato"
+  },
+  {
+   "nome": "Villa Olmo",
+   "proprieta": "Comune",
+   "fermo_da": "—",
+   "situazione": "Restauro PNRR da circa 9 mln, facciata conclusa a marzo 2026.",
+   "stato": "Riapertura non annunciata"
+  }
+ ]
+}

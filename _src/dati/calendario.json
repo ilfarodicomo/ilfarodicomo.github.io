@@ -1,0 +1,86 @@
+{
+ "scadenze": [
+  {
+   "data": "2026-12-31",
+   "quando": "Entro dicembre",
+   "testo": "Inséma promette il programma completo con costi e coperture."
+  },
+  {
+   "data": "2026-12-31",
+   "quando": "31 dicembre",
+   "testo": "Scade la convenzione del Comune con il Teatro Sociale."
+  },
+  {
+   "data": "2027-01-01",
+   "quando": "1 gennaio",
+   "testo": "Altri 120 posti auto gratuiti diventano a pagamento (stima della stampa). [[pagamento-decine-di-parcheggi]]"
+  },
+  {
+   "data": "2027-01-31",
+   "quando": "Gennaio",
+   "testo": "Atteso il candidato del centrodestra."
+  },
+  {
+   "data": "2027-03-01",
+   "quando": "1 marzo",
+   "testo": "Entra in vigore la nuova imposta di soggiorno su 7 notti."
+  },
+  {
+   "data": "2027-03-20",
+   "quando": "Marzo–aprile",
+   "testo": "Presentazione delle liste, 30 giorni prima del voto."
+  },
+  {
+   "data": "2027-04-15",
+   "quando": "15 apr – 15 giu",
+   "testo": "Primo turno, data da fissare (probabile maggio). Ballottaggio due settimane dopo.",
+   "voto": true
+  }
+ ],
+ "decisioni": [
+  {
+   "titolo": "Stadio",
+   "testo": "Dichiarare o no il pubblico interesse, decidere durata della concessione (80 anni) e parcheggi."
+  },
+  {
+   "titolo": "Scuola Corridoni",
+   "testo": "Demolire per l'autosilo o tenerla: la chiusura è sospesa dal Consiglio di Stato."
+  },
+  {
+   "titolo": "Ticosa",
+   "testo": "Firmare o rivedere il partenariato con Acinque, salito a circa 36 milioni, e chiudere la bonifica."
+  },
+  {
+   "titolo": "Muggiò",
+   "testo": "Trovare un privato con il nuovo avviso fino a 25 milioni, dopo due progetti falliti."
+  },
+  {
+   "titolo": "Parcheggio San Giovanni",
+   "testo": "Aprire i 396 posti già pronti, bloccati dai ricorsi."
+  },
+  {
+   "titolo": "Politeama",
+   "testo": "Terza asta attesa entro fine 2026, senza più vincoli d'uso, dopo due aste deserte."
+  },
+  {
+   "titolo": "Lungolago",
+   "testo": "Parapetti definitivi (1,7 milioni dalla Regione) e passaggio delle paratie al Comune."
+  },
+  {
+   "titolo": "Traffico",
+   "testo": "Adottare il primo piano della mobilità sostenibile (PUMS), mai fatto."
+  },
+  {
+   "titolo": "Musei civici",
+   "testo": "Riaprire Museo archeologico e Museo storico, chiusi dal 2023."
+  },
+  {
+   "titolo": "Case popolari",
+   "testo": "Recuperare i 254 alloggi comunali sfitti affidati ad ALER."
+  },
+  {
+   "titolo": "Teatro Sociale",
+   "testo": "Rinnovare la convenzione in scadenza a fine 2026."
+  }
+ ]
+}

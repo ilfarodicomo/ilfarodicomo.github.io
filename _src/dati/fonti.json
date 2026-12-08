@@ -1,0 +1,538 @@
+{
+ "categorie": [
+  {
+   "nome": "Candidati, coalizioni e sondaggio",
+   "fonti": [
+    {
+     "titolo": "EspansioneTv, almeno otto candidati",
+     "url": "https://www.espansionetv.it/2026/12/07/elezioni-amministrative-como-2027-almeno-otto-candidati-per-una-poltrona-a-palazzo-cernezzi/"
+    },
+    {
+     "titolo": "EspansioneTv, Futuro Nazionale e Roscio",
+     "url": "https://www.espansionetv.it/2026/12/07/comunali-a-como-futuro-nazionale-ha-il-suo-candidato-piercarlo-roscio-pronto-a-correre-senza-alleanze/"
+    },
+    {
+     "titolo": "ComoZero, Galimberti smentisce Roscio",
+     "url": "https://comozero.it/politica/como-caos-e-ribaltone-in-futuro-nazionale-galimberti-smentisce-roscio-non-e-il-candidato-sindaco/"
+    },
+    {
+     "titolo": "Il Giorno, ipotesi Lega",
+     "url": "https://www.ilgiorno.it/politica/elezioni-comunali-2027-ku8xu4ai"
+    },
+    {
+     "titolo": "EspansioneTv, gradimento dei sindaci (LAB21)",
+     "url": "https://www.espansionetv.it/2026/11/16/indice-di-gradimento-dei-sindaci-italiani-la-classifica-rapinese-apprezzato-dal-515-dei-comaschi/",
+     "sondaggio": true
+    },
+    {
+     "titolo": "Tuttitalia, popolazione dei capoluoghi",
+     "url": "https://www.tuttitalia.it/capoluoghi/popolazione/"
+    },
+    {
+     "titolo": "Tuttitalia, andamento demografico di Como",
+     "url": "https://www.tuttitalia.it/lombardia/18-como/statistiche/popolazione-andamento-demografico/"
+    },
+    {
+     "titolo": "EspansioneTv, Progetto Como e Gelpi",
+     "url": "https://www.espansionetv.it/2026/09/23/risiko-elezioni-2027-nel-centrodestra-arriva-progetto-como/"
+    },
+    {
+     "titolo": "EspansioneTv, Forza Italia e Tambini",
+     "url": "https://www.espansionetv.it/2026/11/28/elezioni-como-2027-strappo-in-forza-italia-larea-ciellina-lancia-la-candidatura-di-tambini/"
+    },
+    {
+     "titolo": "EspansioneTv, primarie della Lega",
+     "url": "https://www.espansionetv.it/2026/07/20/como-2027-primarie-lega-locatelli-fermi-e-negretti-i-piu-votati/"
+    },
+    {
+     "titolo": "QuiComo, Nova Como",
+     "url": "https://www.quicomo.it/politica/nova-como-falanga-minniti-massara.html"
+    },
+    {
+     "titolo": "Sky TG24, legge elettorale dei comuni",
+     "url": "https://tg24.sky.it/politica/approfondimenti/legge-elettorale-comuni"
+    },
+    {
+     "titolo": "EspansioneTv, sondaggio Piepoli",
+     "url": "https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/",
+     "sondaggio": true
+    },
+    {
+     "titolo": "ComoZero, tutti i dati del sondaggio",
+     "url": "https://comozero.it/politica/como-il-sondaggio-etv-stronca-totalmente-il-sindaco-rapinese-il-78-dice-no-o-quasi-no-e-il-centrodestra-supera-di-poco-il-centrosinistra-tutti-i-dati/",
+     "sondaggio": true
+    },
+    {
+     "titolo": "EspansioneTv, Cosenza ufficiale",
+     "url": "https://www.espansionetv.it/2026/12/04/elezioni-como-2027-e-ufficiale-giuseppe-cosenza-e-il-candidato-sindaco-della-coalizione-di-centrosinistra/"
+    },
+    {
+     "titolo": "ComoZero, intervista a Cosenza sullo stadio",
+     "url": "https://comozero.it/attualita/nuovo-stadio-a-como-si-ma-non-cosi-vi-spiego-perche-maxi-intervista-allo-storico-super-dirigente-di-comune-e-provincia/"
+    },
+    {
+     "titolo": "ComoZero, Cosenza sulla zona stadio",
+     "url": "https://comozero.it/attualita/zona-stadio-il-pd-ztl-promenade-no-supermercati-navette-poi-sfogo-di-cosenza-como-narcotizzata/"
+    },
+    {
+     "titolo": "CiaoComo, paratie: sentenza della Cassazione",
+     "url": "https://www.ciaocomo.it/2024/02/22/ultimo-atto-per-le-presunte-irregolarita-delle-paratie-di-como-la-cassazioneil-fatto-non-sussiste/271968/"
+    },
+    {
+     "titolo": "ComoZero, Inséma",
+     "url": "https://comozero.it/attualita/como-e-le-elezioni-del-2027-debutta-la-lista-civica-insema-vivere-in-citta-deve-tornare-una-possibilita-non-un-lusso/"
+    },
+    {
+     "titolo": "ComoZero, Clark",
+     "url": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam/"
+    },
+    {
+     "titolo": "Programma di Adam Clark",
+     "url": "https://adamsindacocomo.it/programma/"
+    },
+    {
+     "titolo": "EspansioneTv, programma di Bottone",
+     "url": "https://www.espansionetv.it/2026/03/20/lautoproclamato-candidato-sindaco-luigi-bottone-presenta-il-suo-programma-elettorale/"
+    },
+    {
+     "titolo": "Wikipedia, Alessandro Rapinese",
+     "url": "https://it.wikipedia.org/wiki/Alessandro_Rapinese"
+    },
+    {
+     "titolo": "QuiComo, programma Rapinese 2022",
+     "url": "https://www.quicomo.it/politica/elezioni-comunali-2022/programma-elettorale-rapinese-sindaco.html"
+    },
+    {
+     "titolo": "ComoZero, tavolo del centrodestra",
+     "url": "https://comozero.it/politica/candidato-sindaco-di-como-3-nomi-al-tavolo-regionale-del-centrodestra-piu-uno-e-qualche-variabile/"
+    },
+    {
+     "titolo": "Tuttitalia, comunali 2027",
+     "url": "https://www.tuttitalia.it/elezioni-italiane/elezioni-comunali-2027/"
+    }
+   ]
+  },
+  {
+   "nome": "Mobilità e sicurezza",
+   "fonti": [
+    {
+     "titolo": "ComoZero, lungolago chiuso e i 9 sindaci",
+     "url": "https://comozero.it/attualita/lungolago-chiuso-a-como-e-delirio-traffico-lira-di-9-sindaci-calpestata-la-dignita-della-sponda-orientale-dal-lago/"
+    },
+    {
+     "titolo": "EspansioneTv, code di camion alla dogana",
+     "url": "https://www.espansionetv.it/2026/10/13/code-chilometriche-di-camion-verso-la-svizzera-problemi-al-traffico-in-zona-dogana/"
+    },
+    {
+     "titolo": "CiaoComo, orario Trenord e stop Como–Lecco",
+     "url": "https://www.ciaocomo.it/2026/12/03/trenord-nuovo-orario-invernale-potenziati-i-collegamenti-serali-milano-como-chiasso-stop-alla-como-lecco-fino-al-2029/349468/"
+    },
+    {
+     "titolo": "ComoZero, 8 nuovi bus elettrici",
+     "url": "https://comozero.it/attualita/a-come-la-carica-degli-yutong-8-nuovi-bus-elettrici-e-6-colonnine-di-ricarica-430-tonnellate-di-co2-in-meno/"
+    },
+    {
+     "titolo": "EspansioneTv, reati denunciati sul Lario",
+     "url": "https://www.espansionetv.it/2025/11/03/cinquanta-reati-denunciati-ogni-giorno-sul-lario-picco-di-furti-nelle-abitazioni/"
+    },
+    {
+     "titolo": "La Provincia, allarme furti",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/ora-solare-riecco-i-ladri-due-mesi-di-allarme-furti-o_3982494_11/"
+    },
+    {
+     "titolo": "ComoZero, giardini a lago riaperti",
+     "url": "https://comozero.it/attualita/como-giardini-riaperti-in-parte-ed-e-subito-degrado-gente-accampata-rifiuti-e-incivilta/"
+    },
+    {
+     "titolo": "La Provincia, Cosenza sui posti blu e autosili",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/via-i-posti-blu-in-strada-a-como-servono-autosili-o_3151013_11/"
+    },
+    {
+     "titolo": "ComoZero, FdI: i comaschi non sono un bancomat",
+     "url": "https://comozero.it/attualita/como-e-i-nuovi-parcheggi-a-pagamento-rapinese-si-abitui-allidea-i-comaschi-non-sono-un-bancomat/"
+    },
+    {
+     "titolo": "ComoZero, nuove vie a pagamento",
+     "url": "https://comozero.it/attualita/como-la-giunta-mette-a-pagamento-decine-di-parcheggi-in-altre-vie-e-aumenta-i-permessi-residenti/"
+    },
+    {
+     "titolo": "EspansioneTv, città blindata nei giorni di partita",
+     "url": "https://www.espansionetv.it/2024/11/30/citta-blindata-durante-le-partite-del-como-il-sindaco-ce-un-disagio-me-ne-frego-la-citta-deve-vivere/"
+    },
+    {
+     "titolo": "ComoZero, tariffa Vulcano",
+     "url": "https://comozero.it/attualita/a-como-la-tariffa-vulcano-da-3-euro-h24-chi-controlla-di-notte-al-sindaco-interessa-una-citta-sicura-o-impegnare-la-polizia-locale-sulle-multe/"
+    },
+    {
+     "titolo": "QuiComo, parcheggi a pagamento",
+     "url": "https://www.quicomo.it/politica/como-parcheggi-pagamento-pd-nova-como-contro-rapinese.html"
+    },
+    {
+     "titolo": "EspansioneTv, i 1.000 posti auto",
+     "url": "https://www.espansionetv.it/2026/01/16/parcheggi-a-como-il-sindaco-parlava-di-1000-posti-in-piu-rapinese-liter-e-stato-avviato-promessa-mantenuta/"
+    },
+    {
+     "titolo": "QuiComo, parcheggio ex scalo San Giovanni",
+     "url": "https://www.quicomo.it/attualita/como-parcheggio-stazione-ex-scalo-merci-perche-non-apre.html"
+    },
+    {
+     "titolo": "Il Post, bici vietate in centro",
+     "url": "https://www.ilpost.it/2026/08/10/como-divieto-bici-centro-storico-rapinese-sindaco-investito/"
+    },
+    {
+     "titolo": "Comune, piano del traffico (PGTU)",
+     "url": "https://comune.como.it/amministrazione/documenti-e-dati/Piano-Generale-del-Traffico-Urbano-PGTU-della-citta-di-Como/"
+    },
+    {
+     "titolo": "EspansioneTv, polizia locale",
+     "url": "https://www.espansionetv.it/2026/06/19/157-anni-di-polizia-locale-a-como-le-nuove-sfide-tra-overtourism-e-microcriminalita/"
+    },
+    {
+     "titolo": "EspansioneTv, concorso vigili senza idonei",
+     "url": "https://www.espansionetv.it/2026/11/06/aspiranti-vigili-a-como-51-candidati-tutti-bocciati-il-comune-cercava-tre-nuovi-agenti/"
+    }
+   ]
+  },
+  {
+   "nome": "Conti del Comune e norme",
+   "fonti": [
+    {
+     "titolo": "EspansioneTv, nuovo assetto della giunta",
+     "url": "https://www.espansionetv.it/2024/08/21/como-nuovo-assetto-di-giunta-dopo-dimissioni-e-siluramenti-il-sindaco-tiene-la-delega-al-personale/"
+    },
+    {
+     "titolo": "QuiComo, deleghe della giunta",
+     "url": "https://www.quicomo.it/politica/deleghe-giunta-como-rapinese-commercio-turismo-partecipate.html"
+    },
+    {
+     "titolo": "EspansioneTv, 4 milioni per strade e marciapiedi",
+     "url": "https://www.espansionetv.it/2023/07/28/strade-e-marciapiedi-di-como-stanziati-4-milioni-di-euro-per-interventi-di-riqualificazione/"
+    },
+    {
+     "titolo": "La Provincia, piano asfalti",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/maxi-piano-asfalti-a-como-58-milioni-o_2180296_11/"
+    },
+    {
+     "titolo": "QuiComo, Tari 2025",
+     "url": "https://www.quicomo.it/attualita/como-tari-2025-nuove-tariffe-costi-e-scadenze.html"
+    },
+    {
+     "titolo": "Il Giorno, asilo Magnolia",
+     "url": "https://www.ilgiorno.it/como/cronaca/asilo-magnolia-e-primaria-il-b6967670"
+    },
+    {
+     "titolo": "La Provincia, Como perde abitanti",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/caro-casa-e-turismo-la-citta-di-como-perde-abitanti-o_3044609_11/"
+    },
+    {
+     "titolo": "ComoZero, rincari dei centri civici",
+     "url": "https://comozero.it/attualita/como-polemica-rincari-centri-civici-associazioni-sindaco-rapinese/"
+    },
+    {
+     "titolo": "Comune, bilanci e rendiconti 2019–2025",
+     "url": "https://comune.como.it/amministrazione-trasparente/bilanci/bilancio-preventivo-e-consuntivo/"
+    },
+    {
+     "titolo": "Comune, relazione sulla gestione rendiconto 2025",
+     "url": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/4_Relazione-sulla-gestione-Rendiconto-2025.pdf"
+    },
+    {
+     "titolo": "Comune, parere dei revisori sul rendiconto 2025",
+     "url": "https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/rendiconto-gestione-2025/Relazione-al-rendiconto-2025-Parere-Revisori.pdf"
+    },
+    {
+     "titolo": "Comune, DUP 2026–2028",
+     "url": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/dup-piani/DUP-2026-2028.pdf"
+    },
+    {
+     "titolo": "Comune, compensi degli amministratori",
+     "url": "https://comune.como.it/amministrazione-trasparente/organizzazione/organi-di-indirizzo-politico-amministrativo/titolari-di-incarichi-politici-di-amministrazione-di-direzione-o-di-governo/compensi/"
+    },
+    {
+     "titolo": "Comune, delibera di Giunta 20/2022 sulle indennità",
+     "url": "https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/compensi/DGC-n.-20-2022.pdf"
+    },
+    {
+     "titolo": "ComoZero, aumento delle indennità",
+     "url": "https://comozero.it/attualita/aumento-compensi-sindaco-vice-assessori-e-presidente-como-applica-il-minimo-con-aumento-pieno-solo-dal-2024/"
+    },
+    {
+     "titolo": "ComoZero, incassi dei parcheggi",
+     "url": "https://comozero.it/attualita/como-i-rincari-dei-parcheggi-fanno-volare-gli-incassi-un-milione-in-piu-e-csu-versa-2-milioni-bonus-al-comune/"
+    },
+    {
+     "titolo": "ComoZero, bilancio 2026–2028 approvato",
+     "url": "https://comozero.it/attualita/como-il-consiglio-comunale-approva-il-bilancio-2026-2028-manovra-da-197-milioni-tra-investimenti-e-polemiche/"
+    },
+    {
+     "titolo": "QuiComo, Irpef 2026 confermata allo 0,70%",
+     "url": "https://www.quicomo.it/economia/como-addizionale-comunale-irpef-2026-aliquota-confermata-allo-0-70-ed-esenzione-a-15mila-euro.html"
+    },
+    {
+     "titolo": "ComoZero, Irpef giù e Tari su",
+     "url": "https://comozero.it/attualita/il-giochetto-di-rapinese-tari-alle-stelle-irpef-abbassata-di-facciata-tutto-sulla-pelle-dei-comaschi/"
+    },
+    {
+     "titolo": "EspansioneTv, personale dei Comuni lombardi",
+     "url": "https://www.espansionetv.it/2025/09/06/personale-degli-enti-locali-lombardi-357-per-il-comune-di-como-tra-il-2001-e-il-2023/"
+    },
+    {
+     "titolo": "ComoZero, Ticosa e progetto di bonifica",
+     "url": "https://comozero.it/attualita/maxi-parcheggio-ticosa-dopo-2-anni-e-mezzo-spunta-il-progetto-della-bonifica-ora-scatta-la-verifica/"
+    },
+    {
+     "titolo": "QuiComo, Muggiò: bocciata la proposta privata",
+     "url": "https://www.quicomo.it/attualita/piscina-palazzetto-muggio-como-bocciata-proposta-privati-25-milioni.html"
+    },
+    {
+     "titolo": "ComoZero, cantiere di Villa Olmo",
+     "url": "https://comozero.it/attualita/sul-lago-di-como-fiorisce-letteralmente-villa-olmo-tornano-gli-alberi-spariti-il-punto-sul-cantiere-da-9-milioni/"
+    },
+    {
+     "titolo": "EspansioneTv, serre di Villa Olmo",
+     "url": "https://www.espansionetv.it/2026/11/17/serre-di-villa-olmo-i-lavori-non-finiscono-mai-quarta-proroga-fino-a-febbraio-2027/"
+    },
+    {
+     "titolo": "Il Giorno, costo delle paratie",
+     "url": "https://www.ilgiorno.it/como/cronaca/paratie-lungolago-d59fe542"
+    },
+    {
+     "titolo": "Comune, nota integrativa al bilancio 2026–2028",
+     "url": "https://comune.como.it/export/sites/comune-di-como/.galleries/amministrazione-trasparente/bilancio-previsionale-anno-corrente/Bilancio-2026-2028-Nota-integrativa.pdf"
+    },
+    {
+     "titolo": "ComoZero, investimenti non spesi",
+     "url": "https://comozero.it/attualita/como-laccusa-decine-di-milioni-a-disposizione-rapinese-annuncia-investimenti-ma-non-e-in-grado-di-farli-poi-criticavano-lucini/"
+    },
+    {
+     "titolo": "EspansioneTv, 686 alloggi ad ALER",
+     "url": "https://www.espansionetv.it/2025/02/03/como-il-comune-trasferisce-686-appartamenti-ad-aler-254-risultano-sfitti/"
+    },
+    {
+     "titolo": "EspansioneTv, nidi a terzo settore e privati",
+     "url": "https://www.espansionetv.it/2025/02/21/nidi-comunali-apertura-a-terzo-settore-e-privati-la-delibera-approvata-in-giunta-dovra-passare-in-consiglio/"
+    },
+    {
+     "titolo": "Comune, regolamento sull'amministrazione condivisa",
+     "url": "https://www.comune.como.it/amministrazione/documenti-e-dati/Regolamento-per-lAmministrazione-condivisa-di-beni-materiali-e-immateriali-del-Comune-di-Como/"
+    }
+   ]
+  },
+  {
+   "nome": "Stadio e Como 1907",
+   "fonti": [
+    {
+     "titolo": "EspansioneTv, il Consiglio di Stato sospende la delibera sulla Corridoni",
+     "url": "https://www.espansionetv.it/2026/09/16/como-la-scuola-corridoni-e-salva-il-consiglio-di-stato-sospende-la-delibera-del-comune/"
+    },
+    {
+     "titolo": "ComoZero, progetto del nuovo stadio depositato",
+     "url": "https://comozero.it/attualita/il-como-ha-depositato-il-progetto-del-nuovo-stadio-sinigaglia-rapinese-non-faccia-finta-di-non-sapere/"
+    },
+    {
+     "titolo": "EspansioneTv, accordo sul Sinigaglia fino al 2032",
+     "url": "https://www.espansionetv.it/2024/12/24/stadio-nuovo-accordo-con-palazzo-cernezzi-sinigaglia-al-como-fino-al-2032-e-non-solo-per-il-calcio"
+    },
+    {
+     "titolo": "Calcio e Finanza, quanto hanno speso i proprietari",
+     "url": "https://www.calcioefinanza.it/2025/12/10/quanto-hanno-speso-i-proprietari-del-como-2025/"
+    },
+    {
+     "titolo": "ComoZero, Villa d'Este compra Terminus e Vista",
+     "url": "https://comozero.it/attualita/passaggio-storico-sul-lago-di-como-per-gli-hotel-di-lusso-villa-deste-compra-terminus-e-vista/"
+    },
+    {
+     "titolo": "Comune, determina conferenza dei servizi 7/1/2026",
+     "url": "https://comune.como.it/export/sites/comune-di-como/.galleries/Settore-09/DETERMINAZIONE-CONFERENZA-SERVIZI-PRELIMINARE-RG-4-DEL-07.01.2026.PDF"
+    },
+    {
+     "titolo": "EspansioneTv, nuovo progetto",
+     "url": "https://www.espansionetv.it/2026/11/27/stadio-sinigaglia-ecco-il-nuovo-progetto-meno-spazi-commerciali-via-lhotel-e-investimento-ridotto-del-40/"
+    },
+    {
+     "titolo": "Calcio e Finanza, quanto costa",
+     "url": "https://www.calcioefinanza.it/2026/11/30/nuovo-sinigaglia-quanto-costa-como/"
+    },
+    {
+     "titolo": "Il Post, stadio e turismo",
+     "url": "https://www.ilpost.it/2025/06/05/stadio-calcio-como-hartono-turismo-massa-sinigaglia-suwarso/"
+    },
+    {
+     "titolo": "EspansioneTv, appello degli architetti",
+     "url": "https://www.espansionetv.it/2025/03/28/lappello-a-como-di-cento-architetti-di-tutto-il-mondo-fermate-il-progetto-del-nuovo-stadio"
+    },
+    {
+     "titolo": "ComoZero, scuola Corridoni",
+     "url": "https://comozero.it/attualita/la-scuola-da-abbattere-per-lautosilo-rapinese-ribadisce-il-parcheggio-serve-quartiere-e-stadio-dal-como-toni-soft/"
+    },
+    {
+     "titolo": "ItaliaOggi, il business del club",
+     "url": "https://www.italiaoggi.it/marketing-e-media/marketing/como-un-business-nel-pallone-sdlledz2"
+    }
+   ]
+  },
+  {
+   "nome": "Turismo",
+   "fonti": [
+    {
+     "titolo": "Il Giorno, affitti in Lombardia",
+     "url": "https://www.ilgiorno.it/cronaca/affitto-stanza-universitari-costi-lombardia-yuoo6p73"
+    },
+    {
+     "titolo": "ComoZero, code alla funicolare",
+     "url": "https://comozero.it/attualita/funicolare-como-brunate-residenti-beffati-in-coda-con-i-turisti-per-attivare-e-ricaricare-labbonamento/"
+    },
+    {
+     "titolo": "ComoZero, FdI contro la giunta sul turismo",
+     "url": "https://comozero.it/politica/tufano-contro-buttadentro-guide-turistiche-gruppi-la-giunta-di-como-sa-solo-reprimere-limitare-vietare/"
+    },
+    {
+     "titolo": "ComoZero, Spallino: città per residenti o turisti",
+     "url": "https://comozero.it/punti-di-vista/como-2046-citta-per-residenti-o-per-turisti-i-cinque-pezzi-non-facili-di-lorenzo-spallino/"
+    },
+    {
+     "titolo": "Comune, tariffe imposta di soggiorno",
+     "url": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/Settore-14/TARIFFE-IMPOSTA-DI-SOGGIORNO.pdf"
+    },
+    {
+     "titolo": "ComoZero, riforma dell'imposta",
+     "url": "https://comozero.it/politica/como-multe-record-per-la-tassa-di-soggiorno-che-si-allunga-e-non-risparmia-nessuno-legittimita-dubbia/"
+    },
+    {
+     "titolo": "ComoZero, limite ai gruppi e buttadentro",
+     "url": "https://comozero.it/attualita/como-vieta-i-buttadentro-turisti-massimo-in-25-e-divieti-di-fermata-in-centro-guide-turistiche-stop-ai-microfoni/"
+    },
+    {
+     "titolo": "La Provincia, prezzi delle case",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/economia/le-case-sono-sempre-piu-care-in-lombardia-solo-milano-supera-como-o_3789956_11/"
+    },
+    {
+     "titolo": "Il Giorno, lavoro precario sul Lario",
+     "url": "https://www.ilgiorno.it/lecco/cronaca/turismo-lario-lavoro-precario-h8hry04e"
+    }
+   ]
+  },
+  {
+   "nome": "Edifici fermi",
+   "fonti": [
+    {
+     "titolo": "EspansioneTv, Politeama: via i vincoli, terza asta",
+     "url": "https://www.espansionetv.it/2026/11/13/politeama-via-i-vincoli-sullutilizzo-del-teatro-terza-asta-il-valore-risale/"
+    },
+    {
+     "titolo": "EspansioneTv, Politeama in consiglio comunale",
+     "url": "https://www.espansionetv.it/2026/11/23/politeama-di-como-via-i-vincoli-sullutilizzo-la-variazione-approda-in-consiglio-comunale/"
+    },
+    {
+     "titolo": "La Provincia, Ticosa e tariffe",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/ticosa-aumento-tariffe-como-parcheggi-o_3993082_11/"
+    },
+    {
+     "titolo": "La Provincia, parcheggio Ticosa: le critiche",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/parcheggio-ticosa-piovono-critiche-tanti-annunci-e-lennesima-beffa-o_3993756_11/"
+    },
+    {
+     "titolo": "CiaoComo, il nuovo lungolago",
+     "url": "https://www.ciaocomo.it/2025/03/20/tutto-vero-via-reti-e-recinzioni-ecco-il-nuovo-lungolago-di-como-a-17-anni-dallinizio-del-cantiere-delle-paratie/301048/"
+    },
+    {
+     "titolo": "QuiComo, Ceriello e la Corridoni",
+     "url": "https://www.quicomo.it/attualita/ceriello-preliminare-rapinese-corridoni-chiude.html"
+    },
+    {
+     "titolo": "EspansioneTv, Ticosa",
+     "url": "https://www.espansionetv.it/2026/08/22/ticosa-attesa-la-valutazione-finale-del-progetto-passo-avanti-ma-i-tempi-restano-incerti/"
+    },
+    {
+     "titolo": "La Provincia, Ticosa a 36 milioni",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/recupero-ticosa-il-nuovo-piano-vola-a-36-milioni-o_3919038_11/"
+    },
+    {
+     "titolo": "EspansioneTv, Politeama seconda asta deserta",
+     "url": "https://www.espansionetv.it/2026/06/25/politeama-di-como-seconda-asta-deserta-per-la-vendita-dellex-cineteatro/"
+    },
+    {
+     "titolo": "La Provincia, ex Sant'Anna",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/ex-sant-anna-edifici-precarie-o_3971495_11/"
+    },
+    {
+     "titolo": "EspansioneTv, ex San Martino",
+     "url": "https://www.espansionetv.it/2026/08/12/ex-san-martino-il-pd-volevamo-dare-nuova-vita-e-renderla-uno-spazio-vivo-proposta-bocciata/"
+    },
+    {
+     "titolo": "ComoZero, Muggiò nuovo bando",
+     "url": "https://comozero.it/attualita/como-piscina-palazzetto-muggio-nuovo-bando-25-milioni/"
+    },
+    {
+     "titolo": "ComoZero, mappa delle aree dismesse",
+     "url": "https://comozero.it/politica/mappa-aree-dismesse-como/"
+    }
+   ]
+  },
+  {
+   "nome": "Cultura, sport e altri temi",
+   "fonti": [
+    {
+     "titolo": "ComoZero, convenzione Teatro Sociale",
+     "url": "https://comozero.it/cultura-e-spettacolo/dieci-anni-di-intesa-per-il-teatro-sociale-rinnovata-fino-al-2026-la-convenzione-aslico-comune-di-como-per-il-teatro-sociale/"
+    },
+    {
+     "titolo": "ComoZero, bando della palestra Ronchetti",
+     "url": "https://comozero.it/attualita/como-clamoroso-dopo-le-proteste-del-basket-il-comune-sospende-il-bando-per-la-palestra-ronchetti/"
+    },
+    {
+     "titolo": "EspansioneTv, PD sulla palestra di via Giulini",
+     "url": "https://www.espansionetv.it/2026/04/08/palestra-di-via-giulini-il-pd-rapinese-scenda-dal-piedistallo-la-replica-non-accetto-lezioni-da-chi-ha-miseramente-fallito/"
+    },
+    {
+     "titolo": "EspansioneTv, Forza Italia sulla piscina di Muggiò",
+     "url": "https://www.espansionetv.it/2025/09/21/piscina-di-muggio-forza-italia-al-sindaco-tempistica-comoda-solo-fumo-negli-occhi/"
+    },
+    {
+     "titolo": "La Provincia, attese al pronto soccorso",
+     "url": "https://www.laprovinciadicomo.it/stories/premium/como-citta/al-pronto-soccorso-del-santanna-si-attende-fino-a-10-ore-o_3759392_11/"
+    },
+    {
+     "titolo": "CiaoComo, pronto soccorso del Sant'Anna",
+     "url": "https://www.ciaocomo.it/2026/07/05/raffica-di-malori-per-il-caldo-di-queste-ore-il-pronto-soccorso-del-santanna-scoppia-per-il-grande-afflusso/338669"
+    },
+    {
+     "titolo": "ComoZero, scuola di Ponte Chiasso al TAR",
+     "url": "https://comozero.it/attualita/scuola-di-ponte-chiasso-il-tar-boccia-il-ricorso-delle-famiglie-ha-ragione-il-comune-di-como-e-puo-essere-chiusa-pochi-alunni-e-edifici-sottoutilizzati/"
+    },
+    {
+     "titolo": "ComoZero, stanze per universitari",
+     "url": "https://comozero.it/attualita/como-il-business-delle-stanzette-per-gli-universitari-camera-da-letto-a-750-euro-al-mese/"
+    },
+    {
+     "titolo": "EspansioneTv, musei chiusi",
+     "url": "https://www.espansionetv.it/2025/06/10/musei-cittadini-chiusi-per-lavori-si-prevede-almeno-un-altro-anno-di-stop/"
+    },
+    {
+     "titolo": "Artribune, mostra Turner",
+     "url": "https://www.artribune.com/?p=1245415"
+    },
+    {
+     "titolo": "ComoZero, lettera delle 46 associazioni",
+     "url": "https://comozero.it/punti-di-vista/como-lettera-a-sorpresa-di-46-associazioni-al-sindaco-rapinese-voltiamo-pagina/"
+    },
+    {
+     "titolo": "ComoZero, impianti sportivi ai privati",
+     "url": "https://comozero.it/attualita/como-impianti-sportivi-a-privati-le-nuove-tariffe-approvate-per-piscine-stadio-del-ghiaccio-e-campi/"
+    },
+    {
+     "titolo": "Il Post, calcio femminile",
+     "url": "https://ilpost.it/2026/10/02/como-1907-como-women-calcio-femminile"
+    },
+    {
+     "titolo": "EspansioneTv, parapetti del lungolago",
+     "url": "https://www.espansionetv.it/2026/07/10/lungolago-la-regione-parapetti-semplici-e-gestione-delle-paratie-condivisa-nei-primi-anni/"
+    },
+    {
+     "titolo": "EspansioneTv, variante dei giardini a lago",
+     "url": "https://www.espansionetv.it/2026/07/16/giardini-a-lago-tutti-i-dettagli-della-variante-no-ai-peri-e-piu-spazi-per-gli-eventi/"
+    }
+   ]
+  }
+ ]
+}

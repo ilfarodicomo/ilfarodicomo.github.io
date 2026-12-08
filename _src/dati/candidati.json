@@ -1,0 +1,446 @@
+{
+ "candidati": [
+  {
+   "id": "bottone",
+   "nome": "Luigi Bottone",
+   "stato": "annunciato",
+   "area": "Lista di centro",
+   "chi": "Ex consigliere comunale, uscito da Forza Italia.",
+   "programma": "Programma presentato a marzo 2026: parcheggi meno cari, sicurezza, periferie.",
+   "pro": "Conosce il consiglio comunale.",
+   "contro": "Pochi sostegni; potrebbe confluire nel centrodestra.",
+   "scheda": {
+    "nome": "Luigi Bottone",
+    "etichetta": "Lista di centro",
+    "sintesi": "Lista di centro, programma su parcheggi e sicurezza senza dettagli.",
+    "dati": [
+     {
+      "voce": "Chi è",
+      "testo": "Ex consigliere comunale, uscito da Forza Italia. Candidato da febbraio 2026, aperto a un candidato unico del centrodestra. [[luigi-bottone]]"
+     },
+     {
+      "voce": "Squadra",
+      "testo": "Nota solo un'insegnante della scuola Corridoni."
+     }
+    ],
+    "titolo_proposte": "Le proposte",
+    "colonne": [
+     "Proposta",
+     "Fattibilità",
+     "Perché"
+    ],
+    "proposte": [
+     {
+      "testo": "Parcheggi meno cari per i residenti",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Si può fare rivedendo le tariffe, ma riduce le entrate della sosta, che vanno compensate."
+     },
+     {
+      "testo": "Più sicurezza e attenzione alle periferie",
+      "livello": "na",
+      "giudizio": "n.v.",
+      "perche": "Programma presentato a marzo 2026 senza dettagli disponibili."
+     }
+    ],
+    "conclusione": "Per ora senza alleanze dichiarate; si è detto aperto a un candidato unico del centrodestra, quindi potrebbe non arrivare alla scheda."
+   }
+  },
+  {
+   "id": "cecconi",
+   "nome": "Alessandro Cecconi",
+   "stato": "ufficiale",
+   "area": "Civica Inséma",
+   "chi": "32 anni, ricercatore in filosofia all'USI di Lugano.",
+   "programma": "Tre pilastri (casa, lavoro, servizi); programma con costi promesso entro dicembre.",
+   "pro": "Mette al centro casa e lavoro povero.",
+   "contro": "Diverse proposte esistono già o non sono di competenza del Comune.",
+   "scheda": {
+    "nome": "Alessandro Cecconi",
+    "etichetta": "Civica Inséma",
+    "sintesi": "Programma centrato su casa e lavoro; diverse proposte esistono già o non sono di competenza del Comune.",
+    "dati": [
+     {
+      "voce": "Chi è",
+      "testo": "32 anni, nato a Cantù. Dottorato in Filosofia a Ginevra, ricercatore all'USI di Lugano. Nessuna esperienza politica o amministrativa. [[debutta-la-lista-civica]]"
+     },
+     {
+      "voce": "Squadra",
+      "testo": "Cofondatrice Ilaria Grignoli, 30 anni, economia dei beni culturali a Ca' Foscari. Lista nata in meno di un mese; gli altri componenti non sono ancora candidati."
+     },
+     {
+      "voce": "Finanziamento",
+      "testo": "Non dichiarato. Nessun sito ufficiale trovato."
+     }
+    ],
+    "titolo_proposte": "Le proposte, una per una",
+    "colonne": [
+     "Proposta",
+     "Fattibilità",
+     "Perché"
+    ],
+    "proposte": [
+     {
+      "testo": "Più edilizia residenziale pubblica",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Il Comune ha già 254 case popolari sfitte su 686 affidate ad ALER: prima di costruire va recuperato il patrimonio vuoto. Nessuna cifra indicata."
+     },
+     {
+      "testo": "Aiuti all'acquisto per redditi medio-bassi",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "È spesa corrente nuova senza copertura indicata; con prezzi a 3.300 €/m² un contributo comunale sposta poco."
+     },
+     {
+      "testo": "Tutele contrattuali obbligatorie per ottenere concessioni comunali",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Negli appalti il contratto collettivo è già obbligatorio per legge (codice del 2023). Imporlo a bar e hotel per un dehors esce dalle competenze del Comune e rischia l'annullamento al TAR."
+     },
+     {
+      "testo": "Tavolo permanente con sindacati e associazioni",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Costa poco, ma da solo non cambia salari e contratti."
+     },
+     {
+      "testo": "Censimento degli immobili sfitti e dismessi",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Esiste già dal 2021 (48 aree): va aggiornato, non rifatto."
+     },
+     {
+      "testo": "Restituire le 32 aree dismesse con patti di collaborazione",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Quasi tutte le 32 aree sono private, mentre i patti funzionano sui beni pubblici. Il regolamento comunale del 2023 vale solo per gli enti del terzo settore."
+     },
+     {
+      "testo": "Riaprire i nidi in gestione comunale",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Contratti in corso da rispettare e, secondo il Comune, un costo per bambino quasi doppio (16.786 € contro 8.341 €)."
+     },
+     {
+      "testo": "Riaprire piscine e impianti chiusi",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Muggiò è fermo dal 2013 sotto due giunte: servono decine di milioni e uffici capaci di gestire il cantiere."
+     },
+     {
+      "testo": "\"Como seconda in Lombardia per affitti, ultima per stipendio mediano\"",
+      "livello": "na",
+      "giudizio": "n.v.",
+      "perche": "Dato senza fonte. I frontalieri pagano le tasse in Svizzera e abbassano le statistiche sui redditi."
+     }
+    ],
+    "conclusione": "Mette al centro casa, salari bassi nel turismo e una città che fatica a trattenere chi ci vive. Delle proposte presentate alcune esistono già, altre non sono di competenza del Comune e nessuna ha ancora una cifra: il programma con i costi è promesso entro dicembre. Sul traffico, il primo problema indicato dai comaschi, non si è ancora espresso."
+   }
+  },
+  {
+   "id": "clark",
+   "nome": "Adam C. Clark",
+   "stato": "ufficiale",
+   "area": "Civica Como, E' tutti noi",
+   "chi": "57 anni, ex manager Pfizer e Novartis, a Como dal 2013.",
+   "programma": "Programma completo online, oltre 100 proposte.",
+   "pro": "Proposte puntuali, molte sul turismo.",
+   "contro": "Quasi nessun costo indicato; squadra non ancora nota.",
+   "scheda": {
+    "nome": "Adam Christopher Clark",
+    "etichetta": "Civica Como, E' tutti noi",
+    "sintesi": "Il programma con più proposte finora (oltre 100), quasi mai con costi e tempi.",
+    "dati": [
+     {
+      "voce": "Chi è",
+      "testo": "57 anni, nato in California, cittadino italiano, a Como dal 2013. Studi alla Johns Hopkins e alla Waseda di Tokyo, vent'anni da manager in Pfizer e Novartis. Oggi traduttore giurato e accompagnatore turistico. [[californiano-adam]]"
+     },
+     {
+      "voce": "Squadra",
+      "testo": "Nessun nome pubblicato; cerca 32 candidati consiglieri. Campagna autofinanziata."
+     }
+    ],
+    "titolo_proposte": "Le proposte principali del programma",
+    "colonne": [
+     "Proposta",
+     "Fattibilità",
+     "Perché"
+    ],
+    "proposte": [
+     {
+      "testo": "Ticket d'ingresso per i pullman turistici",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Competenza del Comune; oggi si paga solo la sosta."
+     },
+     {
+      "testo": "Più notti tassate e lotta all'evasione dell'imposta di soggiorno",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "In parte già fatto: la giunta ha portato le notti da 4 a 7; la lotta all'evasione resta da organizzare."
+     },
+     {
+      "testo": "Far rispettare il limite di 25 persone per gruppo",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "La regola esiste dal 2025; servono vigili, e il concorso 2026 non ha trovato idonei."
+     },
+     {
+      "testo": "Primo PUMS di Como, BiciPlan, navette per stadio e centro",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Piani dovuti e finanziabili; le navette costano in spesa corrente."
+     },
+     {
+      "testo": "Sconti per i residenti su sosta, bus, battelli e treni",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Sosta e impianti sì; battelli e treni dipendono da Navigazione Laghi, Trenord e Regione."
+     },
+     {
+      "testo": "Centralino per gli anziani aperto tutta la settimana, URP nei quartieri",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Costi contenuti, ma con meno personale di prima."
+     },
+     {
+      "testo": "Ticosa parcheggio in ghiaia, Politeama museo della seta",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Soluzioni tampone o legate a fondi UE incerti; il Politeama è all'asta."
+     },
+     {
+      "testo": "Malpensa Express diretto da Como",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Decidono Regione, Trenord e RFI."
+     },
+     {
+      "testo": "Nuovi musei, Palio del Baradello",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Fondi europei senza importi né tempi, con i musei esistenti ancora chiusi."
+     }
+    ],
+    "conclusione": "Finora è il programma con più proposte (oltre 100), ma quasi mai con costi e tempi. Una parte delle proposte sul turismo la giunta l'ha già attuata; molte altre richiedono personale che il Comune oggi non ha."
+   }
+  },
+  {
+   "id": "cosenza",
+   "nome": "Giuseppe Cosenza",
+   "stato": "ufficiale",
+   "area": "Centrosinistra, 8 sigle",
+   "chi": "70 anni, architetto, ex dirigente dell'Urbanistica di Comune e Provincia.",
+   "programma": "Programma in costruzione; posizioni precise su stadio e mobilità.",
+   "pro": "Competenza tecnica sui grandi dossier urbanistici.",
+   "contro": "Otto sigle da tenere insieme; programma non ancora scritto.",
+   "scheda": {
+    "nome": "Giuseppe \"Beppe\" Cosenza",
+    "etichetta": "Centrosinistra · 8 sigle",
+    "sintesi": "Idee urbanistiche precise su stadio e mobilità, programma ancora da scrivere.",
+    "dati": [
+     {
+      "voce": "Chi è",
+      "testo": "Architetto, 70 anni. Per molti anni dirigente in Provincia, poi dirigente dell'Urbanistica del Comune con la giunta Lucini (2012–2017), in tandem con l'assessore Lorenzo Spallino. Nel 2016 preparò la variante al PGT che tiene lo stadio dov'è. Mai candidato prima."
+     },
+     {
+      "voce": "Come è stato scelto",
+      "testo": "Indicato dal PD il 28 novembre, ufficiale il 4 dicembre 2026 con otto sigle, dopo il ritiro di Elisabetta Patelli (AVS) e Patrizia Di Giuseppe (M5S). [[e-ufficiale-giuseppe-cosenza]]"
+     },
+     {
+      "voce": "Squadra",
+      "testo": "PD, AVS, M5S, Azione, Italia Viva, PSI, Civitas, Svolta Civica. Nessun nome di squadra ancora."
+     },
+     {
+      "voce": "Da sapere",
+      "testo": "Nel 2016 figurava tra gli indagati, come dirigente, nell'inchiesta sulle paratie. Non risulta tra gli imputati del processo, chiuso in Cassazione nel 2024 con l'assoluzione di tutti perché il fatto non sussiste. [[fatto-non-sussiste]]"
+     }
+    ],
+    "titolo_proposte": "Le posizioni espresse dal 2021 a oggi",
+    "colonne": [
+     "Proposta",
+     "Fattibilità",
+     "Perché"
+    ],
+    "proposte": [
+     {
+      "testo": "Stadio dov'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Il club ha già ridotto il commerciale e chiede 80 anni: resta un margine di trattativa, non un ribaltamento."
+     },
+     {
+      "testo": "Autosilo all'ex Stecav invece che al Pulesin e alla Corridoni",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Area più vicina allo stadio; il progetto di parcheggio lì è stato sospeso nel 2024, va capito perché."
+     },
+     {
+      "testo": "Città libera dalle auto, viale Lecco e viale Varese senza traffico, più autosili (2025)",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Pedonalizzare è competenza del Comune; senza parcheggi di attestamento e un PUMS rischia di spostare le code."
+     },
+     {
+      "testo": "Ticosa come polo per giovani e creativi, circa 10.000 m² di housing sociale (2021)",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Oggi c'è un partenariato con Acinque in corso: cambiare strada significa ripartire da capo, con una bonifica stimata in circa 11 mln."
+     },
+     {
+      "testo": "Ex Sant'Anna per piccole imprese ad affitto calmierato (2021)",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "L'area è di ASST e Regione: il Comune può solo negoziare."
+     },
+     {
+      "testo": "Zona stadio: ZTL, promenade in viale Puecher, niente grande distribuzione (2024)",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Scelte urbanistiche e di traffico di competenza del Comune."
+     }
+    ],
+    "conclusione": "Ha posizioni urbanistiche precise, espresse tra il 2021 e il 2026 da dirigente e da cittadino; il programma della coalizione non è ancora scritto. Dal 2012 al 2017 ha diretto l'Urbanistica del Comune con la giunta Lucini."
+   }
+  },
+  {
+   "id": "rapinese",
+   "nome": "Alessandro Rapinese",
+   "stato": "ufficiale",
+   "area": "Sindaco uscente, civica",
+   "chi": "50 anni, agente immobiliare, sindaco dal 2022.",
+   "programma": "Nessun programma 2027: promette di completare gli iter avviati.",
+   "pro": "Conti in ordine: debito quasi azzerato, fornitori pagati in anticipo.",
+   "contro": "Grandi opere senza cantiere<span data-sondaggio>; 78% di giudizi negativi (Piepoli)</span>.",
+   "scheda": {
+    "nome": "Alessandro Rapinese",
+    "etichetta": "Sindaco uscente · civica",
+    "sintesi": "Promesse del 2022: realizzate quelle che dipendevano da un atto, ferme quelle che richiedono un cantiere.",
+    "dati": [
+     {
+      "voce": "Chi è",
+      "testo": "Nato a Como nel 1976, perito industriale, agente immobiliare. In politica dal 1994, consigliere comunale dal 2007, 14 anni all'opposizione. Candidato sindaco nel 2012 e 2017 senza ballottaggio."
+     },
+     {
+      "voce": "Come ha vinto",
+      "testo": "2022, solo con la sua lista: 27,3% al primo turno, 55% al ballottaggio contro Barbara Minghetti, con un'affluenza del 44%. [[wikipedia]]"
+     },
+     {
+      "voce": "Squadra",
+      "testo": "7 assessori più il sindaco. Vicesindaca Nicoletta Roperto (sociale, casa, scuola, nidi). Cultura a Enrico Colombo, eventi a Chiara Bodero Maccabeo. Il sindaco tiene Urbanistica, Mobilità, Patrimonio, Sport, Sicurezza, Personale, Turismo e Commercio."
+     },
+     {
+      "voce": "Consenso",
+      "testo": "Nel 2022 il 27,3% al primo turno e il 55% al ballottaggio.<span data-sondaggio> Piepoli, maggio 2026: 22% di giudizi positivi; il 18% ritiene probabile la sua rielezione. Lui ricorda che nel 2022 lo stesso istituto gli dava il 22% e prese il 27%. [[sondaggio-piepoli]]</span>"
+     }
+    ],
+    "titolo_proposte": "Le promesse del 2022, oggi",
+    "colonne": [
+     "Promessa",
+     "Stato",
+     "Perché"
+    ],
+    "proposte": [
+     {
+      "testo": "Almeno 1.000 posti auto per residenti (Ticosa, ex Stecav, Tavernola, Muggiò)",
+      "livello": "lo",
+      "giudizio": "ferma",
+      "perche": "Nessun posto nuovo; progetto all'ex Stecav sospeso, San Giovanni chiuso per ricorsi. Il sindaco: \"iter avviato, promessa mantenuta\"."
+     },
+     {
+      "testo": "Ticosa: parcheggio con fotovoltaico",
+      "livello": "md",
+      "giudizio": "avviata",
+      "perche": "Partenariato con Acinque; costo circa 36 mln, nessun cantiere."
+     },
+     {
+      "testo": "Muggiò: quartiere dello sport",
+      "livello": "lo",
+      "giudizio": "ferma",
+      "perche": "Due progetti tramontati in quattro anni; nuovo avviso fino a 25 mln."
+     },
+     {
+      "testo": "Stadio: concessione più tutelante per il Comune",
+      "livello": "md",
+      "giudizio": "avviata",
+      "perche": "Canone raddoppiato nel 2024; il nuovo stadio resta da decidere."
+     },
+     {
+      "testo": "Vigile di quartiere",
+      "livello": "lo",
+      "giudizio": "non fatta",
+      "perche": "Organico in calo; il concorso 2026 per 3 posti si è chiuso senza idonei."
+     },
+     {
+      "testo": "Macchina comunale più snella",
+      "livello": "hi",
+      "giudizio": "fatta",
+      "perche": "Da 703 a 644 dipendenti; fornitori pagati in anticipo. Ma solo il 27% degli investimenti 2024 e il 18% di quelli 2025 è stato impegnato."
+     },
+     {
+      "testo": "Meno tasse",
+      "livello": "md",
+      "giudizio": "in parte",
+      "perche": "Irpef dallo 0,80% allo 0,70%; Tari in aumento nel 2025, sosta più cara."
+     },
+     {
+      "testo": "Nidi con il \"modello Bologna\"",
+      "livello": "hi",
+      "giudizio": "fatta",
+      "perche": "Aperti a terzo settore e privati, chiuso il Magnolia."
+     },
+     {
+      "testo": "ZTL in Borgovico e centro",
+      "livello": "lo",
+      "giudizio": "non fatta",
+      "perche": "Dipendeva dai parcheggi, che non ci sono."
+     },
+     {
+      "testo": "Strade e marciapiedi",
+      "livello": "md",
+      "giudizio": "avviata",
+      "perche": "4 mln nel 2023, 5,8 mln nel 2024: ordinaria amministrazione."
+     }
+    ],
+    "conclusione": "Il bilancio completo del mandato è nella sezione dedicata più in alto. Per il secondo mandato non c'è ancora un programma: promette di completare gli iter avviati."
+   }
+  },
+  {
+   "id": "centrodestra",
+   "nome": "Centrodestra",
+   "stato": "in attesa",
+   "area": "FdI, Lega, FI, Noi Moderati",
+   "chi": "Candidato atteso tra fine dicembre e gennaio.",
+   "programma": "Nomi in campo: Molinari, Gelpi, Tambini, Favara.",
+   "pro": "Ha governato Como dal 2017 al 2022 (giunta Landriscina)<span data-sondaggio>; prima coalizione nei sondaggi (35%)</span>.",
+   "contro": "Divisi sul nome a pochi mesi dal voto."
+  }
+ ],
+ "centrodestra_nomi": [
+  {
+   "nome": "Stefano Molinari",
+   "testo": "FdI, presidente provinciale, ex assessore comunale a viabilità e trasporti. Il candidato del partito, ma FI è tiepida. [[3-nomi-al-tavolo|progetto-como]]"
+  },
+  {
+   "nome": "Enrico Gelpi",
+   "testo": "Presidente di ACI Como, passato nell'ala moderata del Pdl, oggi senza tessera. Gradito a parte di FI. [[progetto-como]]"
+  },
+  {
+   "nome": "Patrizio Tambini",
+   "testo": "Proposto dall'area di Comunione e Liberazione dentro Forza Italia; a inizio dicembre la candidatura si raffredda. [[candidatura-di-tambini|almeno-otto-candidati]]"
+  },
+  {
+   "nome": "Gioacchino Favara",
+   "testo": "Presidente dello Yacht Club, ex consigliere ed ex sindacalista UIL, guida \"Progetto Como\". Gradito a Noi Moderati. [[3-nomi-al-tavolo|progetto-como]]"
+  },
+  {
+   "nome": "Nomi della Lega",
+   "testo": "Locatelli, Fermi e Negretti i più votati alle primarie interne di luglio; a ottobre la stampa ipotizzava la ministra Locatelli o l'assessore regionale Fermi. [[primarie-lega|elezioni-comunali-2027-ku8xu4ai]]"
+  },
+  {
+   "nome": "Teresa Minniti",
+   "testo": "Civica, vicepresidente di Nova Como (presidente Vincenzo Falanga). Più probabile in lista che come candidata sindaca. [[nova-como-falanga]]"
+  }
+ ]
+}
