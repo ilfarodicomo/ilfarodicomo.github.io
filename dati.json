@@ -1,0 +1,174 @@
+{
+ "aggiornato": "2026-12-08",
+ "data_voto": "",
+ "telegram": "",
+ "contatto": "",
+ "corsa": [
+  {
+   "n": "Rapinese",
+   "from": "2023-03-21",
+   "lbl": "annuncio mar 2023",
+   "col": "--red",
+   "arrow": true
+  },
+  {
+   "n": "Bottone",
+   "from": "2026-02-26",
+   "lbl": "feb 2026",
+   "col": "--lake"
+  },
+  {
+   "n": "Clark",
+   "from": "2026-11-29",
+   "lbl": "29 nov",
+   "col": "--lake"
+  },
+  {
+   "n": "Cecconi",
+   "from": "2026-12-01",
+   "lbl": "1 dic",
+   "col": "--lake"
+  },
+  {
+   "n": "Cosenza",
+   "from": "2026-12-04",
+   "lbl": "4 dic",
+   "col": "--lake"
+  },
+  {
+   "n": "Centrodestra",
+   "from": "2027-01-15",
+   "lbl": "atteso gen",
+   "col": "--mut",
+   "dash": true
+  }
+ ],
+ "novita": [
+  {
+   "data": "2026-12-07",
+   "tema": "candidati",
+   "candidato": "",
+   "titolo": "Futuro Nazionale: Roscio si candida, il partito smentisce",
+   "testo": "Piercarlo Roscio si è proposto come candidato sindaco di Futuro Nazionale; lo stesso giorno il coordinatore provinciale Galimberti ha smentito. Decisione attesa entro Natale, il partito correrebbe da solo.",
+   "fonte": "https://comozero.it/politica/como-caos-e-ribaltone-in-futuro-nazionale-galimberti-smentisce-roscio-non-e-il-candidato-sindaco/",
+   "fonte_nome": "ComoZero"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "centrodestra",
+   "candidato": "centrodestra",
+   "titolo": "Almeno otto candidati possibili, si raffredda Tambini",
+   "testo": "Secondo EspansioneTv i candidati possibili sono almeno otto. Nel centrodestra la candidatura di Tambini si raffredda; restano in campo soprattutto Gelpi e Molinari.",
+   "fonte": "https://www.espansionetv.it/2026/12/07/elezioni-amministrative-como-2027-almeno-otto-candidati-per-una-poltrona-a-palazzo-cernezzi/",
+   "fonte_nome": "EspansioneTv"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "centrodestra",
+   "candidato": "centrodestra",
+   "titolo": "Forza Italia: nessun nome, decisione a gennaio",
+   "testo": "Tajani esclude strappi nella coalizione e apre a figure civiche. Il segretario regionale Sorte indica gennaio per la scelta del candidato.",
+   "fonte": "https://www.espansionetv.it/2026/12/05/elezioni-como-2027-da-forza-italia-nessuna-ufficialita-tajani-non-ci-sono-strappi-troveremo-il-candidato-migliore/",
+   "fonte_nome": "EspansioneTv"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "candidati",
+   "candidato": "cosenza",
+   "titolo": "Il centrosinistra si presenta compatto su Cosenza",
+   "testo": "Primo confronto pubblico della coalizione a Villa Gallia, organizzato da Azione. Il programma è rinviato ai prossimi mesi.",
+   "fonte": "https://www.espansionetv.it/2026/12/05/como-il-centrosinistra-compatto-sul-nome-di-cosenza-a-villa-galia-il-confronto-organizzato-da-azione/",
+   "fonte_nome": "EspansioneTv"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "turismo",
+   "candidato": "",
+   "titolo": "Il PD contesta la riforma dell'imposta di soggiorno",
+   "testo": "Notti tassate da 4 a 7, multe più alte e niente più obbligo di pubblicare le opere finanziate. Per il PD la riforma ha una legittimità dubbia perché non c'è stato il confronto con le categorie.",
+   "fonte": "https://comozero.it/politica/como-multe-record-per-la-tassa-di-soggiorno-che-si-allunga-e-non-risparmia-nessuno-legittimita-dubbia/",
+   "fonte_nome": "ComoZero"
+  },
+  {
+   "data": "2026-12-04",
+   "tema": "candidati",
+   "candidato": "cosenza",
+   "titolo": "Cosenza è il candidato del centrosinistra",
+   "testo": "Scelta unanime di otto sigle, da AVS ad Azione. Si sono ritirate Elisabetta Patelli (AVS) e Patrizia Di Giuseppe (M5S).",
+   "fonte": "https://www.espansionetv.it/2026/12/04/elezioni-como-2027-e-ufficiale-giuseppe-cosenza-e-il-candidato-sindaco-della-coalizione-di-centrosinistra/",
+   "fonte_nome": "EspansioneTv"
+  },
+  {
+   "data": "2026-12-04",
+   "tema": "candidati",
+   "candidato": "cecconi",
+   "titolo": "Inséma si presenta allo Spazio Aru",
+   "testo": "Tre pilastri: casa, lavoro, servizi. La lista promette entro dicembre un programma completo con costi, tempi e coperture.",
+   "fonte": "https://comozero.it/attualita/como-e-le-elezioni-del-2027-debutta-la-lista-civica-insema-vivere-in-citta-deve-tornare-una-possibilita-non-un-lusso/",
+   "fonte_nome": "ComoZero"
+  },
+  {
+   "data": "2026-12-03",
+   "tema": "cultura",
+   "candidato": "rapinese",
+   "titolo": "Apre la sede del Tesoro di Como",
+   "testo": "Le circa mille monete d'oro romane sono esposte nell'ex Oratorio delle Orfanelle, nel Museo Giovio, dopo vari rinvii. Aperto al pubblico dal 4 dicembre.",
+   "fonte": "https://quifinanza.it/lifestyle/tesoro-como-monete-museo/1024133/",
+   "fonte_nome": "QuiFinanza"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "stadio",
+   "candidato": "",
+   "titolo": "Stadio: concessione di 80 anni nel piano del Como",
+   "testo": "Investimento sceso a 96 milioni, canone di circa 250 mila euro l'anno che sale a 1 milione dal 2050. Mancano pubblico interesse e voto del consiglio.",
+   "fonte": "https://www.espansionetv.it/2026/11/30/stadio-sinigaglia-nuovi-dettagli-sul-progetto-nel-piano-del-como-prevista-una-concessione-di-80-anni/",
+   "fonte_nome": "EspansioneTv"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "centrodestra",
+   "candidato": "centrodestra",
+   "titolo": "Butti: il candidato entro fine anno",
+   "testo": "Il coordinatore di FdI indica la fine del 2026 per la scelta. In campo restano Molinari, Gelpi e Favara.",
+   "fonte": "https://www.espansionetv.it/2026/11/30/elezioni-como-2027-parla-butti-candidato-del-centrodestra-entro-fine-anno/",
+   "fonte_nome": "EspansioneTv"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "turismo",
+   "candidato": "rapinese",
+   "titolo": "Approvata la nuova imposta di soggiorno, dal 1° marzo 2027",
+   "testo": "Il consiglio vota 19 a 11: fino a 7 notti tassate, multa minima da 25 a 300 euro, pagano anche autisti e guide. Rapinese annuncia una delibera per applicare alle case vacanza gli oneri di urbanizzazione delle attività commerciali.",
+   "fonte": "https://www.laprovinciadicomo.it/stories/premium/como-citta/imposta-di-soggiorno-fino-a-7-notti-o_4005871_11/",
+   "fonte_nome": "La Provincia di Como"
+  },
+  {
+   "data": "2026-11-29",
+   "tema": "candidati",
+   "candidato": "clark",
+   "titolo": "Adam Clark si candida con una civica",
+   "testo": "Ex manager californiano, a Como dal 2013, campagna autofinanziata e programma già online.",
+   "fonte": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam/",
+   "fonte_nome": "ComoZero"
+  },
+  {
+   "data": "2026-11-23",
+   "tema": "stadio",
+   "candidato": "rapinese",
+   "titolo": "Il nuovo progetto dello stadio emerge in consiglio",
+   "testo": "Il club lo aveva depositato a metà novembre; il consiglio lo ha saputo da un accesso agli atti di Vittorio Nessi (Svolta Civica). Il sindaco promette di portarlo subito in giunta.",
+   "fonte": "https://comozero.it/attualita/il-como-ha-depositato-il-progetto-del-nuovo-stadio-sinigaglia-rapinese-non-faccia-finta-di-non-sapere/",
+   "fonte_nome": "ComoZero"
+  },
+  {
+   "data": "2026-11-22",
+   "tema": "turismo",
+   "candidato": "rapinese",
+   "titolo": "Imposta di soggiorno su più notti",
+   "testo": "La giunta propone di tassare fino a 7 notti invece di 4 e di togliere varie esenzioni.",
+   "fonte": "https://www.laprovinciadicomo.it/stories/premium/como-citta/tassa-di-soggiorno-piu-notti-a-pagamento-o_3999966_11/",
+   "fonte_nome": "La Provincia di Como"
+  }
+ ]
+}
