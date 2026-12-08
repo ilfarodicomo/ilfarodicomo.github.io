@@ -10,18 +10,14 @@
 <meta property="og:description" content="Candidati, programmi, conti del Comune e temi della città in un unico posto. Solo fatti con fonte, aggiornato ogni settimana.">
 <meta property="og:image" content="https://farodicomo.it/og.png">
 <meta property="og:url" content="https://farodicomo.it/">
+<meta property="og:site_name" content="Il Faro di Como">
+<meta property="og:locale" content="it_IT">
 <link rel="canonical" href="https://farodicomo.it/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css">
 <script data-goatcounter="https://ilfarodicomo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
-/* VOICE work: guida alle comunali, leggibile in un colpo d'occhio e poi approfondibile
-   IDEA il quadro della città vista dal lago: prima la sintesi, poi i fascicoli
-   PICTURE paesaggio di Como in testata e una dashboard di cifre e barre
-   COLOUR bianco, blu lago #0f3b57, rosso croce di Como #c8102e come accento
-   TYPE Archivo 800 per titoli, Inter per il testo
-   LAYOUT testata, dashboard, candidati in breve, chi dice cosa, agenda, dossier, conti, bilancio, schede, novità, fonti */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1820);--ink:light-dark(#121a20,#e6edf1);--mut:light-dark(#5a6670,#93a3ae);--rule:light-dark(#dfe4e8,#24343f);--lake:light-dark(#0f3b57,#7fb6d6);--lakebg:light-dark(#0f3b57,#0f2a3b);--red:light-dark(#c8102e,#ff5a6e);--soft:light-dark(#f3f6f8,#122330);--ok:light-dark(#1f6b3a,#7fd19a);--mid:light-dark(#9a6200,#f0b856);--lo:light-dark(#b0122b,#ff7b8a)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -156,17 +152,20 @@ td b{font-weight:600}
 .nv ul{margin:0;padding-left:18px;font-size:15px}
 .nv li{margin-bottom:6px}
 .nv time{color:var(--mut);font-size:13px;white-space:nowrap}
-.op{background:light-dark(#fbf1f2,#1f1418);border-top:4px solid var(--red)}
+.op{background:var(--soft);border-top:4px solid var(--lake)}
 .opint{color:var(--mut)}
 .opg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:16px;margin-top:18px}
-.opc{background:var(--bg);border-radius:6px;padding:16px 18px;border-left:3px solid var(--red)}
+.opc{background:var(--bg);border-radius:6px;padding:16px 18px;border-left:3px solid var(--mut)}
 .opc h3{font-size:19px;margin-bottom:8px}
 .opc ul{margin:0;padding-left:18px;font-size:15px}
 .opc li{margin-bottom:7px}
 .opc.ok{border-left-color:var(--ok)}
 .opc.ok h3{color:var(--ok)}
-.opc.no h3{color:var(--red)}
-.opend{font:700 clamp(18px,2vw,21px)/1.35 Archivo,sans-serif;margin:22px 0 0;max-width:62ch}
+.opc.no{border-left-color:var(--mid)}
+.opc.no h3{color:var(--mid)}
+.opc.ct h3,.opc.ef h3{color:var(--ink)}
+.oprep{margin:18px 0 0;font-size:15px;color:var(--mut)}
+.opend{font:600 clamp(17px,1.9vw,19px)/1.45 Archivo,sans-serif;margin:22px 0 0;max-width:68ch}
 .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px 44px;padding:30px 0;border-top:1px solid var(--rule)}
 .card:first-of-type{border-top:2px solid var(--ink)}
 .who .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:3px;background:var(--soft);color:var(--lake);margin:8px 0 12px}
@@ -313,9 +312,9 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <div class="in">
 <p class="brand"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 22h4l-.6-12h-2.8z" fill="#f2c46d"/><rect x="9" y="8.6" width="6" height="1.4" fill="#f2c46d"/><rect x="10.4" y="4.6" width="3.2" height="4" fill="#fff"/><path d="M10.2 4.6 12 2.6l1.8 2z" fill="#f2c46d"/><path d="M14 6.6 24 3.6v2z" fill="#fff" opacity=".7"/><path d="M14 6.6 24 7v2z" fill="#ff5a6e" opacity=".8"/><path d="M10 6.6 0 4v2z" fill="#7fd19a" opacity=".8"/></svg>Il Faro di Como · osservatorio indipendente</p>
 <h1>Como 2027: chi si candida e che città trova</h1>
-<p class="lead">Cinque candidati in campo, altri annunciati, e il centrodestra ancora senza nome: una città in cui traffico, parcheggi e turismo di massa sono i primi problemi e il 68% chiede di cambiare amministrazione. Prima il quadro in sintesi, poi i dettagli su candidati, temi e conti.</p>
+<p class="lead">Cinque candidati annunciati, il centrodestra ancora senza nome, altre liste in arrivo. Chi corre, cosa propone, come stanno i conti del Comune: tutto con la fonte. Il quadro in due minuti, i dettagli quando vuoi.</p>
 <p class="meta" id="tg" hidden></p>
-<p class="meta">Aggiornato al <span id="upd">7 dicembre 2026</span> · novità aggiunte ogni lunedì · si vota tra il 15 aprile e il 15 giugno 2027</p>
+<p class="meta">Aggiornato al <span id="upd">8 dicembre 2026</span> · novità aggiunte di solito il lunedì · si vota tra il 15 aprile e il 15 giugno 2027</p>
 </div>
 </div>
 <div class="scene" aria-hidden="true">
@@ -366,19 +365,20 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <div class="in">
 <p class="sec-lab">In sintesi</p>
 <h2>Il quadro in un colpo d'occhio</h2>
+<p class="note" id="pollnote" hidden>Dal quindicesimo giorno prima del voto la legge vieta di pubblicare sondaggi (L. 28/2000, art. 8): li abbiamo tolti da tutta la pagina.</p>
 <ol class="five">
-<li><b>La corsa è aperta.</b> Il centrodestra è primo nei sondaggi (35%) ma non ha ancora un candidato; il centrosinistra ha scelto Giuseppe Cosenza; corrono anche tre civici. [[sondaggio-piepoli|e-ufficiale-giuseppe-cosenza]]</li>
-<li><b>Il sindaco uscente parte in salita.</b> Rapinese si ricandida con il 78% di giudizi negativi; il 68% dei comaschi vuole cambiare (Piepoli, maggio 2026). A novembre un'altra rilevazione, con metodo diverso, lo dà al 51,5% di gradimento, 62° su 83 sindaci. [[sondaggio-piepoli|il-sondaggio-etv|indice-di-gradimento]]</li>
-<li><b>Il primo problema è il traffico.</b> Lo indica il 60%, seguito da viabilità e parcheggi; lo stadio pesa solo il 7%. [[sondaggio-piepoli]]</li>
+<li><b>La corsa è aperta.</b> Il centrodestra non ha ancora un candidato<span data-sondaggio> ed è primo nei sondaggi (35%)</span>; il centrosinistra ha scelto Giuseppe Cosenza; corrono anche tre civici. [[sondaggio-piepoli|e-ufficiale-giuseppe-cosenza]]</li>
+<li data-sondaggio><b>Due rilevazioni, due quadri diversi sul sindaco.</b> Per Piepoli (maggio 2026) il 78% dà un giudizio negativo su Rapinese e il 68% vuole cambiare amministrazione. Per LAB21 (per Affaritaliani, 1–12 novembre 2026, 600 interviste per città) il gradimento è al 51,5%, 62° su 83 sindaci. [[sondaggio-piepoli|il-sondaggio-etv|indice-di-gradimento]]</li>
+<li data-sondaggio><b>Il primo problema è il traffico.</b> Lo indica il 60%, seguito da viabilità e parcheggi; lo stadio il 7%. [[sondaggio-piepoli]]</li>
 <li><b>Il Comune ha i soldi ma non li spende.</b> 39 milioni di avanzo libero e 163 in cassa, ma nel 2025 impegnato solo il 18% degli investimenti previsti. [[Relazione-sulla-gestione-Rendiconto-2025|Parere-Revisori]]</li>
 <li><b>Le grandi scelte toccano al prossimo sindaco.</b> Stadio, Ticosa, Muggiò, scuola Corridoni, parcheggio di San Giovanni: nessuna ha un cantiere aperto. [[ecco-il-nuovo-progetto|vola-a-36|muggio-nuovo-bando|scuola-da-abbattere|ex-scalo-merci]]</li>
 </ol>
 <div class="dash">
 <div class="tile cd"><h3>Alla finestra di voto</h3><div class="big" id="cd">—</div><p>giorni al 15 aprile 2027, primo giorno utile. Data non ancora fissata: l'ipotesi più citata è maggio.</p></div>
 <div class="tile w8"><h3>In corsa</h3><div class="chipl" id="chipl"></div><p class="note" style="margin:12px 0 0"><span style="color:var(--ok)">●</span> ufficiale &nbsp; <span style="color:var(--mid)">●</span> annunciato &nbsp; ◌ in attesa del nome</p></div>
-<div class="tile w6" data-sondaggio><h3>Come la vedono i comaschi</h3><div class="hb" id="hb1"></div><p class="note" style="margin:10px 0 0">Sondaggio Istituto Piepoli per EspansioneTv, interviste dal 19 al 25 maggio 2026 a 600 residenti di Como. Nota metodologica: vedi <a href="https://www.espansionetv.it/2026/05/29/como-2027-i-risultati-del-sondaggio-piepoli-per-etv-rapinese-bocciato-fratelli-ditalia-primo-partito-pd-secondo-traffico-posteggi-e-overtourism-in-cima-ai-problemi/">EspansioneTv</a>.</p></div>
+<div class="tile w6" data-sondaggio><h3>Come la vedono i comaschi</h3><div class="hb" id="hb1"></div><p class="note" style="margin:10px 0 0">Sondaggio Istituto Piepoli per EspansioneTv, interviste dal 19 al 25 maggio 2026 a 600 residenti di Como. La nota informativa non risulta pubblicata sul sito ufficiale <a href="https://www.sondaggipoliticoelettorali.it" target="_blank" rel="noopener">sondaggipoliticoelettorali.it</a> (verifica dell'8 dicembre 2026); le testate non riportano metodo e margine d'errore.</p></div>
 <div class="tile w6" data-sondaggio><h3>Coalizione preferita</h3><div class="hb" id="hb2"></div><p class="note" style="margin:10px 0 0">Stesso sondaggio. Per partito: FdI 27%, PD 22%, Lega 10%, FI 9%, AVS 8,5%, M5S 7%.</p></div>
-<div class="tile w6" data-sondaggio><h3>I problemi della città</h3><div class="hb" id="hb3"></div><p class="note" style="margin:10px 0 0">Più risposte possibili. Lo stadio pesa solo il 7%.</p></div>
+<div class="tile w6" data-sondaggio><h3>I problemi della città</h3><div class="hb" id="hb3"></div><p class="note" style="margin:10px 0 0">Più risposte possibili. Elenco completo riportato da ComoZero; EspansioneTv indica anche il turismo di massa, per circa un comasco su tre.</p></div>
 <div class="tile w6"><h3>La città in cifre</h3><div class="kn">
 <div><b>−3,4%</b><span>residenti dal 2019: 83.035 a inizio 2026 (stima Istat) [[capoluoghi/popolazione|andamento-demografico]]</span></div>
 <div><b>+8%</b><span>presenze turistiche 2024</span></div>
@@ -397,8 +397,8 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <section class="band" id="candidati">
 <div class="in">
 <p class="sec-lab">I candidati</p>
-<h2>Cinque in campo, uno in arrivo: chi sono in breve</h2>
-<p class="note">In ordine alfabetico. Ogni scheda completa è più in basso, con le proposte e la loro fattibilità.</p>
+<h2>Cinque candidati annunciati, il centrodestra in arrivo: chi sono in breve</h2>
+<p class="note">In ordine alfabetico. Ogni scheda completa è più in basso, con le proposte e la loro fattibilità. Altre candidature sono possibili ma non ancora ufficiali: Futuro Nazionale ha indicato Piercarlo Roscio, smentito lo stesso giorno dal coordinatore provinciale, con decisione attesa entro Natale. [[futuro-nazionale-ha-il-suo-candidato|smentisce-roscio]]</p>
 <div class="ov" id="ov"></div>
 <div class="fig"><svg id="s" role="img" aria-label="Corsie dei candidati dalla data di discesa in campo alla finestra di voto"></svg></div>
 <p class="note">Quando sono scesi in campo. La linea rossa è oggi, la fascia blu la finestra di voto.</p>
@@ -416,8 +416,8 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <section class="band alt" id="centrodestra">
 <div class="in">
 <p class="sec-lab">In attesa</p>
-<h2>Centrodestra: primo nei sondaggi, ancora senza candidato</h2>
-<p>La coalizione è data al 35% contro il 32% del centrosinistra, ma al 7 dicembre non c'è accordo. FdI, primo partito con il 27%, spinge Molinari; Forza Italia dice "nessuno strappo" e apre a figure civiche. Butti e Sorte indicano fine anno o gennaio come scadenza. [[sondaggio-piepoli|3-nomi-al-tavolo]]</p>
+<h2>Centrodestra: la coalizione non ha ancora un candidato</h2>
+<p><span data-sondaggio>Nel sondaggio Piepoli la coalizione è al 35% contro il 32% del centrosinistra e FdI è il primo partito con il 27%. </span>Al 7 dicembre non c'è accordo sul nome. FdI spinge Molinari; Forza Italia dice "nessuno strappo" e apre a figure civiche. Butti e Sorte indicano fine anno o gennaio come scadenza. [[sondaggio-piepoli|3-nomi-al-tavolo]]</p>
 <div class="cdx-g">
 <div><b>Stefano Molinari</b><span>FdI, presidente provinciale, ex assessore comunale a viabilità e trasporti. Il candidato del partito, ma FI è tiepida. [[3-nomi-al-tavolo|progetto-como]]</span></div>
 <div><b>Enrico Gelpi</b><span>Presidente di ACI Como, passato nell'ala moderata del Pdl, oggi senza tessera. Gradito a parte di FI. [[progetto-como]]</span></div>
@@ -434,7 +434,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <section class="band alt" id="temi">
 <div class="in">
 <p class="sec-lab">Chi dice cosa</p>
-<h2>Sui temi più sentiti le posizioni chiare sono poche, e i civici sono i più concreti</h2>
+<h2>Sui temi più sentiti: chi ha detto cosa, e chi non si è ancora espresso</h2>
 <div class="tw"><table class="stack mx" id="mx"></table></div>
 <div class="key"><span><i style="background:var(--ok)"></i>posizione chiara</span><span><i style="background:var(--mid)"></i>generica o indiretta</span><span><i style="background:var(--rule)"></i>non si è espresso</span></div>
 </div>
@@ -447,13 +447,13 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <p class="sec-lab">Dossier · il primo problema</p>
 <h2>Mobilità e sicurezza: sosta più cara, nessun piano per il traffico, vigili che mancano</h2>
 <div class="kfs">
-<div class="kf"><b>60%</b><span>indica il traffico come problema [[sondaggio-piepoli]]</span></div>
+<div class="kf" data-sondaggio><b>60%</b><span>indica il traffico come problema [[sondaggio-piepoli]]</span></div>
 <div class="kf"><b>3 €/ora</b><span>tariffa "Vulcano" 24 ore su 24 in 11 vie dal 2026 [[tariffa-vulcano]]</span></div>
 <div class="kf"><b>376</b><span>posti gratuiti passati a pagamento tra 2026 e 2027 [[parcheggi-pagamento-pd]]</span></div>
 <div class="kf"><b>0</b><span>idonei al concorso 2026 per 3 vigili [[aspiranti-vigili]]</span></div>
 </div>
 <div class="cols">
-<div><p class="take"><b>Il punto.</b> È il tema che i comaschi sentono di più ed è quello su cui la giunta ha agito con le tariffe, non con i piani: niente PUMS, parcheggi promessi non aperti, meno vigili. Sarà il terreno su cui tutti gli sfidanti attaccheranno.</p>
+<div><p class="take"><b>Il punto.</b> È il tema che i comaschi sentono di più. La giunta è intervenuta sulle tariffe; il piano della mobilità (PUMS) non c'è, i parcheggi promessi non sono aperti e i vigili sono meno. Ogni candidato dovrà dire cosa farebbe.</p>
 <details class="more"><summary>I fatti nel dettaglio</summary>
 <h4>Traffico e parcheggi</h4>
 <ul class="f">
@@ -495,7 +495,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <div class="kf"><b>96 mln €</b><span>investimento nel progetto di novembre 2026, erano 165 [[ecco-il-nuovo-progetto|nuovo-sinigaglia-quanto-costa]]</span></div>
 <div class="kf"><b>80 anni</b><span>durata della concessione richiesta [[nuovo-sinigaglia-quanto-costa]]</span></div>
 <div class="kf"><b>~250 mila €</b><span>canone annuo, fino a 1 mln dal 2050 [[nuovo-sinigaglia-quanto-costa]]</span></div>
-<div class="kf"><b>7%</b><span>dei comaschi lo indica tra i problemi [[sondaggio-piepoli]]</span></div>
+<div class="kf" data-sondaggio><b>7%</b><span>dei comaschi lo indica tra i problemi [[sondaggio-piepoli]]</span></div>
 </div>
 <div class="cols">
 <div><p class="take"><b>Il punto.</b> La giunta uscente ha sostenuto il progetto in ogni passaggio, ma pubblico interesse, durata della concessione e parcheggi restano da decidere. Chi vince nel 2027 firmerà, o rinegozierà, un accordo da 80 anni.</p>
@@ -524,7 +524,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <dt>Cecconi</dt><dd>Non si è espresso.</dd>
 <dt>Clark</dt><dd>Gestire gli effetti sui residenti; navetta stadio–Camerlata. [[adamsindacocomo]]</dd>
 <dt>Cosenza</dt><dd>Sì allo stadio dov'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale. No al Pulesin e alla demolizione della Corridoni: propone l'ex Stecav. Nel 2016, da dirigente, preparò la variante che tiene lo stadio dov'è. [[nuovo-stadio-a-como-si|zona-stadio-il-pd]]</dd>
-<dt>Rapinese</dt><dd>A favore senza riserve, con toni duri verso chi si oppone.</dd>
+<dt>Rapinese</dt><dd>Favorevole al progetto del club.</dd>
 <dt>Centrodestra</dt><dd>Nessuna linea; Forza Italia ha contestato in consiglio la chiusura della Corridoni. [[ceriello-preliminare]]</dd>
 </dl>
 </div>
@@ -552,7 +552,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <li>Lavoro: 23–25 mila addetti al turismo in provincia. Secondo la CGIL solo 2 su 10 sono stabili, con stipendi medi sotto i 13 mila € lordi l'anno. [[lavoro-precario]]</li>
 <li>Regole già in vigore: da giugno 2025 gruppi guidati di massimo 25 persone in centro, niente microfoni e niente procacciatori di clienti. I pullman non entrano nella ZTL e pagano la sosta 10 €/ora, ma non c'è un ticket d'ingresso. [[vieta-i-buttadentro]]</li>
 <li>La riforma dell'imposta di soggiorno, approvata 19 voti a 11 e in vigore dal 1° marzo 2027, porta le notti tassate da 4 a 7, alza le multe e toglie l'obbligo di pubblicare le opere finanziate. [[multe-record-per-la-tassa]]</li>
-<li>Nell'estate 2025 residenti abbonati in coda fino a 45 minuti in biglietteria alla funicolare per Brunate, insieme ai turisti. Il 33% dei comaschi indica il turismo di massa tra i problemi. [[funicolare-como-brunate|sondaggio-piepoli]]</li>
+<li>Nell'estate 2025 residenti abbonati in coda fino a 45 minuti in biglietteria alla funicolare per Brunate, insieme ai turisti. <span data-sondaggio>Secondo EspansioneTv il turismo di massa è un problema per circa un comasco su tre.</span> [[funicolare-como-brunate|sondaggio-piepoli]]</li>
 </ul>
 </details>
 </div>
@@ -574,7 +574,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <article class="dos" id="edifici">
 <p class="sec-lab">Dossier</p>
 <h2>Edifici fermi: nessuno dei grandi contenitori ha un cantiere aperto</h2>
-<p class="take"><b>Il punto.</b> La giunta ha scelto di affidare quasi tutto ai privati, con partenariati e vendite. Due aste del Politeama sono andate deserte, il costo della Ticosa è salito a circa 35 milioni e la proposta su Muggiò è stata bocciata dallo stesso Comune: il prossimo sindaco eredita iter avviati, non opere.</p>
+<p class="take"><b>Il punto.</b> La giunta ha scelto di affidare quasi tutto ai privati, con partenariati e vendite. Due aste del Politeama sono andate deserte, il costo della Ticosa è salito a circa 36 milioni e la proposta su Muggiò è stata bocciata dallo stesso Comune: il prossimo sindaco eredita iter avviati, non opere.</p>
 <p>Il censimento comunale del 2021 conta 48 aree dismesse per 217.000 m²: 32 immobili abbandonati, quasi tutti privati, e 16 edifici storici. La Ticosa non era inclusa, perché considerata area strategica. [[mappa-aree-dismesse]]</p>
 <details class="more"><summary>I 10 edifici, uno per uno</summary>
 <div class="tw"><table class="stack" id="ed"></table></div>
@@ -624,7 +624,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <p class="sec-lab">Dossier</p>
 <h2>Gli altri temi in discussione</h2>
 <ul class="f">
-<li><b>Sanità.</b> Al pronto soccorso del Sant'Anna la permanenza media è di circa 10 ore (dati 2025), con quasi 100 persone in attesa nei giorni di caldo di luglio 2026. È competenza regionale, ma pesa sul giudizio dei cittadini (19% la indica tra i problemi). [[si-attende-fino-a-10-ore|raffica-di-malori|sondaggio-piepoli]]</li>
+<li><b>Sanità.</b> Al pronto soccorso del Sant'Anna la permanenza media è di circa 10 ore (dati 2025), con quasi 100 persone in attesa nei giorni di caldo di luglio 2026. È competenza regionale, ma pesa sul giudizio dei cittadini<span data-sondaggio> (19% la indica tra i problemi)</span>. [[si-attende-fino-a-10-ore|raffica-di-malori|sondaggio-piepoli]]</li>
 <li><b>Lungolago.</b> Il cantiere delle paratie si è chiuso nel 2025 dopo 17 anni, ma i parapetti provvisori sono danneggiati; la Regione ha accantonato 1,7 milioni per quelli definitivi e il passaggio delle paratie al Comune non è formalizzato. [[parapetti-semplici]]</li>
 <li><b>Verde.</b> La variante per i giardini a lago prevede più spazio per eventi e un parcheggio per lo stadio; la Soprintendenza ha bloccato la sostituzione dei ciliegi di via XX Settembre. [[giardini-a-lago]]</li>
 <li><b>Scuole.</b> Oltre alla Corridoni, il ricorso delle famiglie contro la chiusura della scuola di Ponte Chiasso, respinto dal TAR. [[scuola-di-ponte-chiasso]]</li>
@@ -700,8 +700,8 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <details class="more"><summary>Grandi opere e PNRR: i costi</summary>
 <ul class="f">
 <li><b>PNRR:</b> 26,9 mln assegnati al Comune, 17,1 erogati (febbraio 2026). Le voci maggiori: bus elettrici e a basse emissioni (11,3 mln, quasi tutti erogati), Villa Olmo (8,8 mln, 4 erogati), polo infanzia di via Longhena (1,9), campo CONI (1,7), nido Peter Pan (1,2). [[Parere-Revisori]]</li>
-<li><b>Ticosa:</b> da 26–27 mln (2024) a circa 36 mln (luglio 2026), ora circa 35 (17 pubblici, 18 Acinque, novembre 2026); bonifica stimata in circa 11 mln, in verifica. [[vola-a-36|spunta-il-progetto-della-bonifica|ticosa-aumento-tariffe]]</li>
-<li><b>Muggiò:</b> costo stimato del palazzetto da 6,9 mln (2017) a 11 (2021); proposta privata da 39 mln respinta a settembre 2026; nuovo avviso con contributo pubblico massimo di 25 mln. [[bocciata-proposta-privati]]</li>
+<li><b>Ticosa:</b> da 26–27 mln (2024) a circa 36 mln (luglio e novembre 2026; quote indicate: circa 17 pubblici e 18 Acinque); bonifica stimata in circa 11 mln, in verifica. [[vola-a-36|spunta-il-progetto-della-bonifica|ticosa-aumento-tariffe]]</li>
+<li><b>Muggiò:</b> costo stimato del palazzetto da 6,9 mln (2017) a 11 (2021); proposta privata da 55 mln respinta a settembre 2026; nuovo avviso con contributo pubblico massimo di 25 mln. [[bocciata-proposta-privati]]</li>
 <li><b>Villa Olmo:</b> oltre 11 mln di interventi; le serre (oltre 2 mln) sono alla quarta proroga, fino a febbraio 2027. [[fiorisce-letteralmente-villa-olmo|serre-di-villa-olmo]]</li>
 <li><b>Paratie:</b> opera regionale da 32,5 a 38 mln secondo le fonti, cantiere concluso a marzo 2025. [[paratie-lungolago-d59fe542|il-nuovo-lungolago]]</li>
 </ul>
@@ -721,10 +721,10 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <section class="band op" id="bilancio">
 <div class="in">
 <p class="sec-lab">Bilancio di mandato 2022–2027</p>
-<h2>Cinque anni di Rapinese: fatti i tagli e i divieti, mancate le opere e gran parte delle promesse</h2>
-<p class="opint">Il mandato messo in fila: cosa ha realizzato, cosa ha promesso nel 2022 e non ha fatto, e come ha governato. Ogni punto rimanda a fatti documentati nei dossier e nelle fonti.</p>
+<h2>Il mandato 2022–2027 messo in fila: cosa è stato fatto, cosa no, cosa è contestato</h2>
+<p class="opint">Le promesse del programma 2022 e le principali scelte della giunta Rapinese, con lo stato degli atti. Ogni punto ha la sua fonte; il giudizio spetta a chi legge.</p>
 <div class="opg">
-<div class="opc ok"><h3>Cosa ha fatto</h3><ul>
+<div class="opc ok"><h3>Realizzato</h3><ul>
 <li>Personale ridotto da 703 a 644 dipendenti (−8%); fornitori pagati prima della scadenza; debito quasi azzerato. [[personale-degli-enti-locali|DUP-2026]]</li>
 <li>Addizionale Irpef scesa dallo 0,80% allo 0,70%. [[addizionale-comunale-irpef-2026]]</li>
 <li>Regole sul turismo: gruppi di massimo 25 persone, stop ai procacciatori, imposta di soggiorno su 7 notti. Gettito passato da 1,9 a 4,85 milioni. [[vieta-i-buttadentro|multe-record-per-la-tassa]]</li>
@@ -732,28 +732,29 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <li>Canone dello stadio raddoppiato nel 2024; mostra su Turner e sede del Tesoro di Como. [[nuovo-sinigaglia-quanto-costa|artribune]]</li>
 <li>Manutenzione ordinaria di strade e marciapiedi: 4–6 milioni l'anno. [[stanziati-4-milioni|maxi-piano-asfalti]]</li>
 </ul></div>
-<div class="opc no"><h3>Cosa ha promesso e non ha fatto</h3><ul>
+<div class="opc no"><h3>Promesso nel 2022, non realizzato</h3><ul>
 <li>I 1.000 posti auto per residenti: nessun posto nuovo, progetto all'ex Stecav sospeso, parcheggio di San Giovanni chiuso per ricorsi. [[parlava-di-1000|ex-scalo-merci]]</li>
-<li>Ticosa: nessun cantiere, e il costo è salito da 27 a circa 36 milioni. [[vola-a-36]]</li>
+<li>Ticosa: nessun cantiere; il costo è passato da 27 a circa 36 milioni. [[vola-a-36]]</li>
 <li>Muggiò: due progetti tramontati in quattro anni, palazzetto chiuso dal 2013. [[muggio-nuovo-bando]]</li>
 <li>Il vigile di quartiere: organico in calo, concorso 2026 chiuso senza idonei. [[programma-elettorale-rapinese|aspiranti-vigili]]</li>
 <li>La ZTL in Borgovico e in centro, legata ai parcheggi mai fatti. [[programma-elettorale-rapinese]]</li>
 <li>Musei civici chiusi dal 2023, riapertura rinviata più volte; Politeama con due aste deserte. [[musei-cittadini-chiusi|seconda-asta-deserta]]</li>
 <li>Investimenti: impegnato il 27% di quelli previsti nel 2024 e il 18% nel 2025, con 39 milioni di avanzo libero e 163 di cassa. [[Relazione-sulla-gestione-Rendiconto-2025|decine-di-milioni]]</li>
 </ul></div>
-<div class="opc no"><h3>Come ha governato</h3><ul>
-<li><b>Accentramento.</b> Il sindaco tiene urbanistica, mobilità, patrimonio, sport, sicurezza, personale, turismo e commercio. Assessori revocati con giudizi pubblici durissimi e non sostituiti. [[nuovo-assetto-di-giunta|deleghe-giunta-como]]</li>
-<li><b>Scontro come metodo.</b> Conflitti aperti con 46 associazioni (proteste definite "stucchevoli e insopportabili"), con le società di basket, con i giostrai (causa persa al TAR), con i ciclisti, con i genitori della Corridoni e con il comitato dello stadio. Sui disagi nei giorni di partita: "me ne frego". [[46-associazioni|me-ne-frego|rincari-centri-civici]]</li>
-<li><b>Poca trasparenza.</b> Il nuovo progetto dello stadio è arrivato in consiglio solo con un accesso agli atti dell'opposizione. La riforma dell'imposta di soggiorno abolisce l'obbligo di pubblicare le opere finanziate e il tavolo con gli albergatori. [[multe-record-per-la-tassa]]</li>
+<div class="opc ct"><h3>Scelte contestate</h3><ul>
+<li><b>Deleghe.</b> Il sindaco tiene urbanistica, mobilità, patrimonio, sport, sicurezza, personale, turismo e commercio; gli assessori revocati non sono stati sostituiti. [[nuovo-assetto-di-giunta|deleghe-giunta-como]]</li>
+<li><b>Contenziosi e proteste.</b> Con 46 associazioni per i rincari dei centri civici (il sindaco ha definito le proteste "stucchevoli e insopportabili"); con i giostrai, ricorso vinto da loro al TAR; con società di basket, ciclisti, genitori della Corridoni e comitato dello stadio. Sui disagi nei giorni di partita, a novembre 2024: "C'è un disagio? Me ne frego. La città deve vivere." [[46-associazioni|me-ne-frego|rincari-centri-civici]]</li>
+<li><b>Trasparenza.</b> Il nuovo progetto dello stadio è arrivato in consiglio dopo un accesso agli atti dell'opposizione. La riforma dell'imposta di soggiorno elimina l'obbligo di pubblicare le opere finanziate con il gettito e il tavolo con gli albergatori. [[multe-record-per-la-tassa]]</li>
 </ul></div>
-<div class="opc no"><h3>Chi ha pagato le scelte</h3><ul>
-<li>Automobilisti e residenti: sosta a 3 € l'ora giorno e notte in 11 vie, 376 posti gratuiti trasformati in blu. [[tariffa-vulcano]]</li>
-<li>Associazioni: tariffe dei centri civici aumentate da 10 a 30 volte, contributi in forte calo. [[46-associazioni]]</li>
-<li>Famiglie: Tari aumentata e tolta l'esenzione per Isee sotto 8.000 €; chiuso il nido Magnolia. [[tari-2025|asilo-magnolia]]</li>
-<li>Sport di base: impianti fermi o affidati a privati con nuove tariffe, squadre femminili costrette a giocare fuori città. [[impianti-sportivi-a-privati|como-women]]</li>
+<div class="opc ef"><h3>Effetti su cittadini e associazioni</h3><ul>
+<li>Sosta: 3 € l'ora giorno e notte in 11 vie, 376 posti gratuiti diventati a pagamento. [[tariffa-vulcano]]</li>
+<li>Associazioni: tariffe dei centri civici aumentate da 10 a 30 volte, contributi in calo. [[46-associazioni]]</li>
+<li>Famiglie: Tari in aumento e tolta l'esenzione per Isee sotto 8.000 €; chiuso il nido Magnolia. [[tari-2025|asilo-magnolia]]</li>
+<li>Sport di base: impianti fermi o affidati a privati con nuove tariffe; squadre femminili costrette a giocare fuori città. [[impianti-sportivi-a-privati|como-women]]</li>
 </ul></div>
 </div>
-<p class="opend">Rapinese ha mantenuto le promesse che richiedevano una firma (tagli, tasse, tariffe, divieti, esternalizzazioni) e ha mancato quasi tutte quelle che richiedevano progetti, cantieri e accordi. Un metodo accentrato, conflittuale e poco trasparente ha aperto fronti con associazioni, scuole, sport di base e ciclisti. A maggio 2026 il 78% dei comaschi dava un giudizio negativo sul sindaco e il 51% diceva che la qualità della vita era peggiorata.</p>
+<p class="opend">Sugli atti: realizzate soprattutto le misure che dipendevano da una delibera (tariffe, tasse, regolamenti, affidamenti a terzi); non avviate le opere che richiedevano progetti, gare e cantieri.<span data-sondaggio> Nel sondaggio Piepoli di maggio 2026 il 78% dava un giudizio negativo sul sindaco e il 51% riteneva peggiorata la qualità della vita; per LAB21, a novembre, il gradimento era al 51,5%.</span></p>
+<p class="oprep">Il sindaco sostiene che sui 1.000 posti auto "l'iter è avviato, la promessa mantenuta". Sindaco e giunta, come ogni candidato, possono inviare una replica dal modulo in fondo alla pagina: la pubblichiamo per intero.</p>
 </div>
 </section>
 
@@ -847,19 +848,21 @@ const td=new Date();const today=new Date(td.getFullYear(),td.getMonth(),td.getDa
 
 /* dashboard */
 let VOTO=new Date(2027,3,15);const setCd=()=>{const days=Math.round((VOTO-today)/864e5);document.getElementById('cd').textContent=days>0?days:'0'};setCd();
+/* divieto sondaggi (L. 28/2000, art. 8): dai 15 giorni prima del voto spariscono tutti gli elementi data-sondaggio. Senza data ufficiale vale il primo giorno utile (15 aprile), quindi si spegne dal 31 marzo. */
+const pollGate=()=>{if(today>=new Date(VOTO.getTime()-15*864e5)){document.querySelectorAll('[data-sondaggio]').forEach(e=>e.remove());const n=document.getElementById('pollnote');if(n)n.hidden=false}};
 const HB=(id,rows,max)=>{document.getElementById(id).innerHTML=rows.map(r=>`<div><span>${r[0]}</span><b class="${r[2]||''}" style="width:${r[1]/max*100}%"></b><em>${String(r[1]).replace('.',',')}%</em></div>`).join('')};
-HB('hb1',[['Giudizio negativo sul sindaco',78,'r'],['Vuole cambiare amministrazione',68,'r'],['Qualità della vita peggiorata',51,'r'],['Giudizio positivo',22,'g']],100);
+HB('hb1',[['Giudizio negativo sul sindaco',78],['Vuole cambiare amministrazione',68],['Qualità della vita peggiorata',51],['Giudizio positivo sul sindaco',22]],100);
 HB('hb2',[['Centrodestra',35],['Centrosinistra',32],['Liste civiche',19,'g']],100);
-HB('hb3',[['Traffico',60,'r'],['Viabilità',43],['Tariffe e posteggi',41],['Turismo di massa',33],['Inquinamento',25],['Sanità',19]],100);
+HB('hb3',[['Traffico',60],['Viabilità',43],['Tariffe dei parcheggi',41],['Inquinamento',25],['Spazi pubblici agli esercenti',24],['Sanità',19],['Trasporti',18],['Extracomunitari',15],['Fasce deboli e sicurezza percepita',9],['Microcriminalità',8],['Scuola',7],['Nuovo stadio',7],['Attività culturali',5],['Rifiuti',3]],100);
 
 /* candidati in breve: alfabetico */
 const OV=[
-{id:'bottone',n:'Luigi Bottone',st:'an',ar:'Lista di centro',who:'Età non resa pubblica, ex consigliere comunale, uscito da Forza Italia.',pg:'Programma presentato a marzo 2026: parcheggi meno cari, sicurezza, periferie.',f:'Conosce il consiglio comunale.',d:'Pochi sostegni; potrebbe confluire nel centrodestra.'},
-{id:'cecconi',n:'Alessandro Cecconi',st:'uf',ar:'Civica Inséma',who:'32 anni, ricercatore in filosofia all\'USI di Lugano.',pg:'Tre pilastri (casa, lavoro, servizi); programma con costi promesso entro dicembre.',f:'La diagnosi più centrata su casa e lavoro povero.',d:'Proposte che esistono già o non sono di competenza del Comune.'},
-{id:'clark',n:'Adam C. Clark',st:'uf',ar:'Civica Como, E\' tutti noi',who:'57 anni, ex manager Pfizer e Novartis, a Como dal 2013.',pg:'Programma completo online, oltre 100 proposte.',f:'Il programma più dettagliato, soprattutto sul turismo.',d:'Quasi nessun costo indicato; squadra non ancora nota.'},
-{id:'cosenza',n:'Giuseppe Cosenza',st:'uf',ar:'Centrosinistra, 8 sigle',who:'70 anni, architetto, ex dirigente dell\'Urbanistica di Comune e Provincia.',pg:'Programma in costruzione; posizioni precise su stadio e mobilità.',f:'Competenza tecnica sui grandi dossier urbanistici.',d:'Coalizione eterogenea, continuità con la giunta Lucini.'},
-{id:'rapinese',n:'Alessandro Rapinese',st:'uf',ar:'Sindaco uscente, civica',who:'50 anni, agente immobiliare, sindaco dal 2022.',pg:'Nessun programma 2027: promette di completare gli iter avviati.',f:'Conti in ordine, decisioni rapide su tasse e regole.',d:'Grandi opere ferme, 78% di giudizi negativi.'},
-{id:'centrodestra',n:'Centrodestra',st:'at',ar:'FdI, Lega, FI, Noi Moderati',who:'Candidato atteso tra fine dicembre e gennaio.',pg:'Nomi in campo: Molinari, Gelpi, Tambini, Favara.',f:'Prima coalizione nei sondaggi (35%).',d:'Divisi sul nome a pochi mesi dal voto.'}
+{id:'bottone',n:'Luigi Bottone',st:'an',ar:'Lista di centro',who:'Ex consigliere comunale, uscito da Forza Italia.',pg:'Programma presentato a marzo 2026: parcheggi meno cari, sicurezza, periferie.',f:'Conosce il consiglio comunale.',d:'Pochi sostegni; potrebbe confluire nel centrodestra.'},
+{id:'cecconi',n:'Alessandro Cecconi',st:'uf',ar:'Civica Inséma',who:'32 anni, ricercatore in filosofia all\'USI di Lugano.',pg:'Tre pilastri (casa, lavoro, servizi); programma con costi promesso entro dicembre.',f:'Mette al centro casa e lavoro povero.',d:'Diverse proposte esistono già o non sono di competenza del Comune.'},
+{id:'clark',n:'Adam C. Clark',st:'uf',ar:'Civica Como, E\' tutti noi',who:'57 anni, ex manager Pfizer e Novartis, a Como dal 2013.',pg:'Programma completo online, oltre 100 proposte.',f:'Proposte puntuali, molte sul turismo.',d:'Quasi nessun costo indicato; squadra non ancora nota.'},
+{id:'cosenza',n:'Giuseppe Cosenza',st:'uf',ar:'Centrosinistra, 8 sigle',who:'70 anni, architetto, ex dirigente dell\'Urbanistica di Comune e Provincia.',pg:'Programma in costruzione; posizioni precise su stadio e mobilità.',f:'Competenza tecnica sui grandi dossier urbanistici.',d:'Otto sigle da tenere insieme; programma non ancora scritto.'},
+{id:'rapinese',n:'Alessandro Rapinese',st:'uf',ar:'Sindaco uscente, civica',who:'50 anni, agente immobiliare, sindaco dal 2022.',pg:'Nessun programma 2027: promette di completare gli iter avviati.',f:'Conti in ordine: debito quasi azzerato, fornitori pagati in anticipo.',d:'Grandi opere senza cantiere<span data-sondaggio>; 78% di giudizi negativi (Piepoli)</span>.'},
+{id:'centrodestra',n:'Centrodestra',st:'at',ar:'FdI, Lega, FI, Noi Moderati',who:'Candidato atteso tra fine dicembre e gennaio.',pg:'Nomi in campo: Molinari, Gelpi, Tambini, Favara.',f:'Ha governato Como dal 2017 al 2022 (giunta Landriscina)<span data-sondaggio>; prima coalizione nei sondaggi (35%)</span>.',d:'Divisi sul nome a pochi mesi dal voto.'}
 ];
 document.getElementById('ov').innerHTML=OV.map(o=>`<div class="oc${o.st==='at'?' cdx':''}"><span class="ar">${o.ar}</span><h3>${o.n}</h3><p>${o.who}</p><p class="note" style="margin:0">${o.pg}</p><p class="pf"><b>+</b> ${o.f}</p><p class="pf"><b class="m">−</b> ${o.d}</p><a class="more" href="#${o.id==='centrodestra'?'centrodestra':'c-'+o.id}">Scheda completa</a></div>`).join('');
 document.getElementById('chipl').innerHTML=OV.map(o=>`<a href="#${o.id==='centrodestra'?'centrodestra':'c-'+o.id}"><i class="${o.st==='an'?'an':o.st==='at'?'at':''}"></i>${o.n}</a>`).join('');
@@ -909,7 +912,7 @@ document.getElementById('bars').innerHTML=G.map(g=>`<div class="bar"><span>${g[0
 
 /* edifici */
 const E=[
-['Ex Ticosa','Comune','Oltre 40 anni','Parcheggio con fotovoltaico in partenariato con Acinque: presentato a 27 mln, ora circa 35 (17 pubblici, 18 Acinque). Concessione di 32 anni e mezzo, circa 1.000 posti a 2,50 €/ora. Bonifica stimata in circa 11 mln, in verifica. Pubblico interesse non ancora dichiarato. [[vola-a-36|ticosa-aumento-tariffe|piovono-critiche]]','Nessun cantiere'],
+['Ex Ticosa','Comune','Oltre 40 anni','Parcheggio con fotovoltaico in partenariato con Acinque: presentato a 27 mln, ora circa 36 (quote indicate: circa 17 pubblici e 18 Acinque). Concessione di 32 anni e mezzo, circa 1.000 posti a 2,50 €/ora. Bonifica stimata in circa 11 mln, in verifica. Pubblico interesse non ancora dichiarato. [[vola-a-36|ticosa-aumento-tariffe|piovono-critiche]]','Nessun cantiere'],
 ['Teatro Politeama','Comune, dal 2023','—','Il Comune vende invece di restaurare (recupero stimato 20 mln). Aste deserte a marzo e giugno 2026, base 3,82 e 3,25 mln. A novembre tolti i vincoli d\'uso; nuova perizia: 4,39 mln. [[seconda-asta-deserta|terza-asta-il-valore-risale|approda-in-consiglio]]','Terza asta attesa entro fine 2026'],
 ['Ex ospedale Sant\'Anna','ASST Lariana e Regione','Accordo del 2003','Asta del 2016 da 22,5 mln senza esito. Edifici con cedimenti; recuperati solo monoblocco e Casa di Comunità.','La Regione prende tempo'],
 ['Ex San Martino','ASST Lariana','—','Servono oltre 12 mln. La proposta PD di farne un parco è stata bocciata ad agosto 2026. [[ex-san-martino]]','Fermo'],
@@ -925,29 +928,29 @@ document.getElementById('ed').innerHTML=`<thead><tr><th>Edificio</th><th>Proprie
 /* schede complete, alfabetico */
 const C=[
 {id:'bottone',s:'Lista di centro, programma su parcheggi e sicurezza senza dettagli.',n:'Luigi Bottone',tag:'Lista di centro',
-d:[['Chi è','Ex consigliere comunale, uscito da Forza Italia; l\'età non è stata resa pubblica. Candidato da febbraio 2026, aperto a un candidato unico del centrodestra. [[luigi-bottone]]'],['Squadra','Nota solo un\'insegnante della scuola Corridoni.']],
+d:[['Chi è','Ex consigliere comunale, uscito da Forza Italia. Candidato da febbraio 2026, aperto a un candidato unico del centrodestra. [[luigi-bottone]]'],['Squadra','Nota solo un\'insegnante della scuola Corridoni.']],
 pt:'Le proposte',
-p:[['Parcheggi meno cari per i residenti','md','media','Si può fare rivedendo le tariffe, ma riduce entrate per circa milioni l\'anno da compensare.'],['Più sicurezza e attenzione alle periferie','na','n.v.','Programma presentato a marzo 2026 senza dettagli disponibili.']],
-v:'Una candidatura di testimonianza. Potrebbe non arrivare alla scheda se il centrodestra trova un nome unitario.'},
-{id:'cecconi',s:'Diagnosi centrata su casa e lavoro, ricette deboli o non di competenza del Comune.',n:'Alessandro Cecconi',tag:'Civica Inséma',
-d:[['Chi è','32 anni, nato a Cantù. Dottorato in Filosofia a Ginevra, ricercatore all\'USI di Lugano. Nessuna esperienza politica o amministrativa. Rientrato a Como circa un anno fa. [[debutta-la-lista-civica]]'],['Squadra','Cofondatrice Ilaria Grignoli, 30 anni, economia dei beni culturali a Ca\' Foscari. Altri nomi riportati: Chiara Guggiari, Michele Mandaglio, Camilla Pizzi, Claudia Bertolini. Lista nata in meno di un mese; tra i riferimenti dichiarati c\'è il sindaco di New York Zohran Mamdani.'],['Finanziamento','Non dichiarato. Nessun sito ufficiale trovato.']],
+p:[['Parcheggi meno cari per i residenti','md','media','Si può fare rivedendo le tariffe, ma riduce le entrate della sosta, che vanno compensate.'],['Più sicurezza e attenzione alle periferie','na','n.v.','Programma presentato a marzo 2026 senza dettagli disponibili.']],
+v:'Per ora senza alleanze dichiarate; si è detto aperto a un candidato unico del centrodestra, quindi potrebbe non arrivare alla scheda.'},
+{id:'cecconi',s:'Programma centrato su casa e lavoro; diverse proposte esistono già o non sono di competenza del Comune.',n:'Alessandro Cecconi',tag:'Civica Inséma',
+d:[['Chi è','32 anni, nato a Cantù. Dottorato in Filosofia a Ginevra, ricercatore all\'USI di Lugano. Nessuna esperienza politica o amministrativa. [[debutta-la-lista-civica]]'],['Squadra','Cofondatrice Ilaria Grignoli, 30 anni, economia dei beni culturali a Ca\' Foscari. Lista nata in meno di un mese; gli altri componenti non sono ancora candidati.'],['Finanziamento','Non dichiarato. Nessun sito ufficiale trovato.']],
 pt:'Le proposte, una per una',
 p:[['Più edilizia residenziale pubblica','lo','bassa','Il Comune ha già 254 case popolari sfitte su 686 affidate ad ALER: prima di costruire va recuperato il patrimonio vuoto. Nessuna cifra indicata.'],['Aiuti all\'acquisto per redditi medio-bassi','lo','bassa','È spesa corrente nuova senza copertura indicata; con prezzi a 3.300 €/m² un contributo comunale sposta poco.'],['Tutele contrattuali obbligatorie per ottenere concessioni comunali','lo','bassa','Negli appalti il contratto collettivo è già obbligatorio per legge (codice del 2023). Imporlo a bar e hotel per un dehors esce dalle competenze del Comune e rischia l\'annullamento al TAR.'],['Tavolo permanente con sindacati e associazioni','hi','alta','Costa poco, ma da solo non cambia salari e contratti.'],['Censimento degli immobili sfitti e dismessi','hi','alta','Esiste già dal 2021 (48 aree): va aggiornato, non rifatto.'],['Restituire le 32 aree dismesse con patti di collaborazione','lo','bassa','Quasi tutte le 32 aree sono private, mentre i patti funzionano sui beni pubblici. Il regolamento comunale del 2023 vale solo per gli enti del terzo settore.'],['Riaprire i nidi in gestione comunale','lo','bassa','Contratti in corso da rispettare e, secondo il Comune, un costo per bambino quasi doppio (16.786 € contro 8.341 €).'],['Riaprire piscine e impianti chiusi','md','media','Muggiò è fermo dal 2013 sotto due giunte: servono decine di milioni e uffici capaci di gestire il cantiere.'],['"Como seconda in Lombardia per affitti, ultima per stipendio mediano"','na','n.v.','Dato senza fonte. I frontalieri pagano le tasse in Svizzera e abbassano le statistiche sui redditi.']],
-v:'La diagnosi è la più centrata del campo: casa, salari bassi nel turismo, una città che espelle chi ci vive. Le ricette per ora non reggono: alcune esistono già, altre non sono di competenza del Comune, nessuna ha una cifra. Sul primo problema dei comaschi, il traffico, non ha ancora detto nulla.'},
-{id:'clark',s:'Il programma più ricco e concreto, quasi mai con costi e tempi.',n:'Adam Christopher Clark',tag:'Civica Como, E\' tutti noi',
+v:'Mette al centro casa, salari bassi nel turismo e una città che fatica a trattenere chi ci vive. Delle proposte presentate alcune esistono già, altre non sono di competenza del Comune e nessuna ha ancora una cifra: il programma con i costi è promesso entro dicembre. Sul traffico, il primo problema indicato dai comaschi, non si è ancora espresso.'},
+{id:'clark',s:'Il programma con più proposte finora (oltre 100), quasi mai con costi e tempi.',n:'Adam Christopher Clark',tag:'Civica Como, E\' tutti noi',
 d:[['Chi è','57 anni, nato in California, cittadino italiano, a Como dal 2013. Studi alla Johns Hopkins e alla Waseda di Tokyo, vent\'anni da manager in Pfizer e Novartis. Oggi traduttore giurato e accompagnatore turistico. [[californiano-adam]]'],['Squadra','Nessun nome pubblicato; cerca 32 candidati consiglieri. Campagna autofinanziata.']],
 pt:'Le proposte principali del programma',
-p:[['Ticket d\'ingresso per i pullman turistici','hi','alta','Competenza del Comune; oggi si paga solo la sosta.'],['Più notti tassate e lotta all\'evasione dell\'imposta di soggiorno','hi','alta','La giunta ha già portato le notti da 4 a 7.'],['Far rispettare il limite di 25 persone per gruppo','md','media','La regola esiste dal 2025; servono vigili, e il concorso 2026 non ha trovato idonei.'],['Primo PUMS di Como, BiciPlan, navette per stadio e centro','hi','alta','Piani dovuti e finanziabili; le navette costano in spesa corrente.'],['Sconti per i residenti su sosta, bus, battelli e treni','md','media','Sosta e impianti sì; battelli e treni dipendono da Navigazione Laghi, Trenord e Regione.'],['Centralino per gli anziani aperto tutta la settimana, URP nei quartieri','hi','alta','Costi contenuti, ma con meno personale di prima.'],['Ticosa parcheggio in ghiaia, Politeama museo della seta','md','media','Soluzioni tampone o legate a fondi UE incerti; il Politeama è all\'asta.'],['Malpensa Express diretto da Como','lo','bassa','Decidono Regione, Trenord e RFI.'],['Nuovi musei, Palio del Baradello','lo','bassa','Fondi europei senza importi né tempi, con i musei esistenti ancora chiusi.']],
-v:'Il programma più ricco e concreto, ma quasi mai con costi e tempi. Una parte delle sue proposte sul turismo la giunta l\'ha già fatta; molte altre richiedono personale che il Comune oggi non ha.'},
+p:[['Ticket d\'ingresso per i pullman turistici','hi','alta','Competenza del Comune; oggi si paga solo la sosta.'],['Più notti tassate e lotta all\'evasione dell\'imposta di soggiorno','hi','alta','In parte già fatto: la giunta ha portato le notti da 4 a 7; la lotta all\'evasione resta da organizzare.'],['Far rispettare il limite di 25 persone per gruppo','md','media','La regola esiste dal 2025; servono vigili, e il concorso 2026 non ha trovato idonei.'],['Primo PUMS di Como, BiciPlan, navette per stadio e centro','hi','alta','Piani dovuti e finanziabili; le navette costano in spesa corrente.'],['Sconti per i residenti su sosta, bus, battelli e treni','md','media','Sosta e impianti sì; battelli e treni dipendono da Navigazione Laghi, Trenord e Regione.'],['Centralino per gli anziani aperto tutta la settimana, URP nei quartieri','hi','alta','Costi contenuti, ma con meno personale di prima.'],['Ticosa parcheggio in ghiaia, Politeama museo della seta','md','media','Soluzioni tampone o legate a fondi UE incerti; il Politeama è all\'asta.'],['Malpensa Express diretto da Como','lo','bassa','Decidono Regione, Trenord e RFI.'],['Nuovi musei, Palio del Baradello','lo','bassa','Fondi europei senza importi né tempi, con i musei esistenti ancora chiusi.']],
+v:'Finora è il programma con più proposte (oltre 100), ma quasi mai con costi e tempi. Una parte delle proposte sul turismo la giunta l\'ha già attuata; molte altre richiedono personale che il Comune oggi non ha.'},
 {id:'cosenza',s:'Idee urbanistiche precise su stadio e mobilità, programma ancora da scrivere.',n:'Giuseppe "Beppe" Cosenza',tag:'Centrosinistra · 8 sigle',
 d:[['Chi è','Architetto, 70 anni. Per molti anni dirigente in Provincia, poi dirigente dell\'Urbanistica del Comune con la giunta Lucini (2012–2017), in tandem con l\'assessore Lorenzo Spallino. Nel 2016 preparò la variante al PGT che tiene lo stadio dov\'è. Mai candidato prima.'],['Come è stato scelto','Indicato dal PD il 28 novembre, ufficiale il 4 dicembre 2026 con otto sigle, dopo il ritiro di Elisabetta Patelli (AVS) e Patrizia Di Giuseppe (M5S). [[e-ufficiale-giuseppe-cosenza]]'],['Squadra','PD, AVS, M5S, Azione, Italia Viva, PSI, Civitas, Svolta Civica. Nessun nome di squadra ancora.'],['Da sapere','Nel 2016 figurava tra gli indagati, come dirigente, nell\'inchiesta sulle paratie. Non risulta tra gli imputati del processo, chiuso in Cassazione nel 2024 con l\'assoluzione di tutti perché il fatto non sussiste. [[fatto-non-sussiste]]']],
 pt:'Le posizioni espresse dal 2021 a oggi',
-p:[['Stadio dov\'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale','md','media','Il club ha già ridotto il commerciale e chiede 80 anni: resta un margine di trattativa, non un ribaltamento.'],['Autosilo all\'ex Stecav invece che al Pulesin e alla Corridoni','md','media','Area più vicina allo stadio; il progetto di parcheggio lì è stato sospeso nel 2024, va capito perché.'],['Città libera dalle auto, viale Lecco e viale Varese senza traffico, più autosili (2025)','md','media','Pedonalizzare è competenza del Comune; senza parcheggi di attestamento e un PUMS rischia di spostare le code.'],['Ticosa come polo per giovani e creativi, circa 10.000 m² di housing sociale (2021)','lo','bassa','Oggi c\'è un partenariato con Acinque in corso: cambiare strada significa ripartire da capo, con una bonifica da 12 mln.'],['Ex Sant\'Anna per piccole imprese ad affitto calmierato (2021)','lo','bassa','L\'area è di ASST e Regione: il Comune può solo negoziare.'],['Zona stadio: ZTL, promenade in viale Puecher, niente grande distribuzione (2024)','hi','alta','Scelte urbanistiche e di traffico di competenza del Comune.']],
-v:'Ha più idee urbanistiche precise di quanto dica la nota della coalizione, ma sono dichiarazioni sparse tra il 2021 e il 2026, non ancora un programma. Gli avversari gli rinfacceranno la continuità con la giunta Lucini su Ticosa e paratie.'},
-{id:'rapinese',s:'Promesse del 2022: fatte quelle di firma, ferme quelle di cantiere.',n:'Alessandro Rapinese',tag:'Sindaco uscente · civica',
-d:[['Chi è','Nato a Como nel 1976, perito industriale, agente immobiliare. In politica dal 1994, consigliere comunale dal 2007, 14 anni all\'opposizione. Candidato sindaco nel 2012 e 2017 senza ballottaggio.'],['Come ha vinto','2022, solo con la sua lista: 27,3% al primo turno, 55% al ballottaggio contro Barbara Minghetti, con un\'affluenza del 44%. [[wikipedia]]'],['Squadra','7 assessori più il sindaco. Vicesindaca Nicoletta Roperto (sociale, casa, scuola, nidi). Cultura a Enrico Colombo, eventi a Chiara Bodero Maccabeo. Il sindaco tiene Urbanistica, Mobilità, Patrimonio, Sport, Sicurezza, Personale, Turismo e Commercio.'],['Consenso','Piepoli, maggio 2026: 22% di giudizi positivi; solo il 18% ritiene probabile la sua rielezione. Lui ricorda che nel 2022 lo stesso istituto gli dava il 22% e prese il 27%. [[sondaggio-piepoli]]']],
+p:[['Stadio dov\'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale','md','media','Il club ha già ridotto il commerciale e chiede 80 anni: resta un margine di trattativa, non un ribaltamento.'],['Autosilo all\'ex Stecav invece che al Pulesin e alla Corridoni','md','media','Area più vicina allo stadio; il progetto di parcheggio lì è stato sospeso nel 2024, va capito perché.'],['Città libera dalle auto, viale Lecco e viale Varese senza traffico, più autosili (2025)','md','media','Pedonalizzare è competenza del Comune; senza parcheggi di attestamento e un PUMS rischia di spostare le code.'],['Ticosa come polo per giovani e creativi, circa 10.000 m² di housing sociale (2021)','lo','bassa','Oggi c\'è un partenariato con Acinque in corso: cambiare strada significa ripartire da capo, con una bonifica stimata in circa 11 mln.'],['Ex Sant\'Anna per piccole imprese ad affitto calmierato (2021)','lo','bassa','L\'area è di ASST e Regione: il Comune può solo negoziare.'],['Zona stadio: ZTL, promenade in viale Puecher, niente grande distribuzione (2024)','hi','alta','Scelte urbanistiche e di traffico di competenza del Comune.']],
+v:'Ha posizioni urbanistiche precise, espresse tra il 2021 e il 2026 da dirigente e da cittadino; il programma della coalizione non è ancora scritto. Dal 2012 al 2017 ha diretto l\'Urbanistica del Comune con la giunta Lucini.'},
+{id:'rapinese',s:'Promesse del 2022: realizzate quelle che dipendevano da un atto, ferme quelle che richiedono un cantiere.',n:'Alessandro Rapinese',tag:'Sindaco uscente · civica',
+d:[['Chi è','Nato a Como nel 1976, perito industriale, agente immobiliare. In politica dal 1994, consigliere comunale dal 2007, 14 anni all\'opposizione. Candidato sindaco nel 2012 e 2017 senza ballottaggio.'],['Come ha vinto','2022, solo con la sua lista: 27,3% al primo turno, 55% al ballottaggio contro Barbara Minghetti, con un\'affluenza del 44%. [[wikipedia]]'],['Squadra','7 assessori più il sindaco. Vicesindaca Nicoletta Roperto (sociale, casa, scuola, nidi). Cultura a Enrico Colombo, eventi a Chiara Bodero Maccabeo. Il sindaco tiene Urbanistica, Mobilità, Patrimonio, Sport, Sicurezza, Personale, Turismo e Commercio.'],['Consenso','Nel 2022 il 27,3% al primo turno e il 55% al ballottaggio.<span data-sondaggio> Piepoli, maggio 2026: 22% di giudizi positivi; il 18% ritiene probabile la sua rielezione. Lui ricorda che nel 2022 lo stesso istituto gli dava il 22% e prese il 27%. [[sondaggio-piepoli]]</span>']],
 pt:'Le promesse del 2022, oggi',
-p:[['Almeno 1.000 posti auto per residenti (Ticosa, ex Stecav, Tavernola, Muggiò)','lo','ferma','Nessun posto nuovo; progetto all\'ex Stecav sospeso, San Giovanni chiuso per ricorsi. Il sindaco: "iter avviato, promessa mantenuta".'],['Ticosa: parcheggio con fotovoltaico','md','avviata','Partenariato con Acinque; costo circa 35 mln, nessun cantiere.'],['Muggiò: quartiere dello sport','lo','ferma','Due progetti tramontati in quattro anni; nuovo avviso fino a 25 mln.'],['Stadio: concessione più tutelante per il Comune','md','avviata','Canone raddoppiato nel 2024; il nuovo stadio resta da decidere.'],['Vigile di quartiere','lo','non fatta','Organico in calo; il concorso 2026 per 3 posti si è chiuso senza idonei.'],['Macchina comunale più snella','hi','fatta','Da 703 a 644 dipendenti; fornitori pagati in anticipo. Ma solo il 27% degli investimenti 2024 e il 18% di quelli 2025 è stato impegnato.'],['Meno tasse','md','in parte','Irpef dallo 0,80% allo 0,70%; Tari in aumento nel 2025, sosta più cara.'],['Nidi con il "modello Bologna"','hi','fatta','Aperti a terzo settore e privati, chiuso il Magnolia.'],['ZTL in Borgovico e centro','lo','non fatta','Dipendeva dai parcheggi, che non ci sono.'],['Strade e marciapiedi','md','avviata','4 mln nel 2023, 5,8 mln nel 2024: ordinaria amministrazione.']],
+p:[['Almeno 1.000 posti auto per residenti (Ticosa, ex Stecav, Tavernola, Muggiò)','lo','ferma','Nessun posto nuovo; progetto all\'ex Stecav sospeso, San Giovanni chiuso per ricorsi. Il sindaco: "iter avviato, promessa mantenuta".'],['Ticosa: parcheggio con fotovoltaico','md','avviata','Partenariato con Acinque; costo circa 36 mln, nessun cantiere.'],['Muggiò: quartiere dello sport','lo','ferma','Due progetti tramontati in quattro anni; nuovo avviso fino a 25 mln.'],['Stadio: concessione più tutelante per il Comune','md','avviata','Canone raddoppiato nel 2024; il nuovo stadio resta da decidere.'],['Vigile di quartiere','lo','non fatta','Organico in calo; il concorso 2026 per 3 posti si è chiuso senza idonei.'],['Macchina comunale più snella','hi','fatta','Da 703 a 644 dipendenti; fornitori pagati in anticipo. Ma solo il 27% degli investimenti 2024 e il 18% di quelli 2025 è stato impegnato.'],['Meno tasse','md','in parte','Irpef dallo 0,80% allo 0,70%; Tari in aumento nel 2025, sosta più cara.'],['Nidi con il "modello Bologna"','hi','fatta','Aperti a terzo settore e privati, chiuso il Magnolia.'],['ZTL in Borgovico e centro','lo','non fatta','Dipendeva dai parcheggi, che non ci sono.'],['Strade e marciapiedi','md','avviata','4 mln nel 2023, 5,8 mln nel 2024: ordinaria amministrazione.']],
 v:'Il bilancio completo del mandato è nella sezione dedicata più in alto. Per il secondo mandato non c\'è ancora un programma: promette di completare gli iter avviati.'}
 ];
 document.getElementById('cards').innerHTML=C.map(c=>`<details class="card" id="c-${c.id}"><summary><h3>${c.n} <span class="tag">${c.tag}</span></h3><span class="sv">${c.s}</span><span class="op2">Scheda</span></summary><div class="cardin"><div class="who"><dl>${c.d.map(x=>`<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl></div><div><h4>${c.pt}</h4><div class="tw"><table class="stack"><thead><tr><th>${c.id==='rapinese'?'Promessa':'Proposta'}</th><th>${c.id==='rapinese'?'Stato':'Fattibilità'}</th><th>Perché</th></tr></thead><tbody>${c.p.map(x=>`<tr><td>${x[0]}</td><td><span class="fz ${x[1]}">${x[2]}</span></td><td>${x[3]}</td></tr>`).join('')}</tbody></table></div><p class="verdict">${c.v}</p><div class="nv" data-c="${c.id}"></div></div></div></details>`).join('');
@@ -1108,6 +1111,7 @@ if(miss.length)console.warn('Fonti non trovate:',miss)}
 const openHash=id=>{const d=document.getElementById(id);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(()=>d.scrollIntoView(),0)}};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#c-"]');if(a)openHash(a.getAttribute('href').slice(1))});
 if(location.hash.startsWith('#c-'))openHash(location.hash.slice(1));
+addEventListener('hashchange',()=>{if(location.hash.startsWith('#c-'))openHash(location.hash.slice(1))});
 const tabs=[...document.querySelectorAll('#tabs a')];const caps=tabs.map(a=>document.querySelector(a.getAttribute('href')));
 const setOn=()=>{let k=0;caps.forEach((c,i)=>{if(c&&c.getBoundingClientRect().top<120)k=i});tabs.forEach((a,i)=>a.classList.toggle('on',i===k))};
 addEventListener('scroll',setOn,{passive:true});setOn();
@@ -1204,10 +1208,12 @@ if(!narrow){g+=`<text x="${r.arrow?a+10:a}" y="${cy-bh/2-6}" style="font-size:13
 s.innerHTML=g};
 const ro=new ResizeObserver(draw);ro.observe(s);
 
+pollGate();
 fetch('dati.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{
 if(d&&Array.isArray(d.novita)){NV=d.novita.filter(n=>n&&n.titolo&&n.data).sort((a,b)=>String(b.data).localeCompare(String(a.data)))}
 if(d&&Array.isArray(d.corsa)&&d.corsa.length){R=d.corsa.filter(r=>r&&r.n&&r.from)}
-if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.data_voto||'')){VOTO=pd(d.data_voto);setCd();const t=document.querySelector('.tile.cd p');if(t)t.textContent=`giorni al voto del ${fd(d.data_voto)}.`;if(today>=new Date(VOTO.getTime()-15*864e5))document.querySelectorAll('[data-sondaggio]').forEach(e=>e.remove())}
+if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d.data_voto||'')){VOTO=pd(d.data_voto);setCd();const t=document.querySelector('.tile.cd p');if(t)t.textContent=`giorni al voto del ${fd(d.data_voto)}.`;}
+pollGate();
 if(d&&okUrl(d.telegram)){const e=document.getElementById('tg');e.innerHTML=`Aggiornamenti ogni settimana sul <a href="${esc(d.telegram)}">canale Telegram</a>`;e.hidden=false}
 if(d&&/^[^@\s<>"']+@[^@\s<>"']+$/.test(d.contatto||'')){const e=document.getElementById('contatto');e.innerHTML=`Segnalazioni e correzioni: <a href="mailto:${esc(d.contatto)}">${esc(d.contatto)}</a>`;e.hidden=false}
 if(d&&d.aggiornato){const u=pd(d.aggiornato);if(!isNaN(u))document.getElementById('upd').textContent=`${u.getDate()} ${MF[u.getMonth()]} ${u.getFullYear()}`}

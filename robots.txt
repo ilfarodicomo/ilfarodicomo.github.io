@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://farodicomo.it/sitemap.xml
