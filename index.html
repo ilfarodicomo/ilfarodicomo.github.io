@@ -14,9 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts.css">
-<!-- STATISTICHE (GoatCounter, senza cookie): togliere il commento e mettere il codice del sito
-<script data-goatcounter="https://CODICE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
--->
+<script data-goatcounter="https://ilfarodicomo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <style>
 /* VOICE work: guida alle comunali, leggibile in un colpo d'occhio e poi approfondibile
    IDEA il quadro della città vista dal lago: prima la sintesi, poi i fascicoli
@@ -113,6 +111,27 @@ td b{font-weight:600}
 .todo li{padding:10px 0 10px 28px;border-bottom:1px solid var(--rule);position:relative;font-size:15px}
 .todo li::before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;border:2px solid var(--red);border-radius:3px}
 .todo li b{display:block}
+.wf{max-width:720px}
+.wf fieldset{border:0;padding:0;margin:0 0 18px}
+.wf legend{font-weight:700;font-size:16px;margin-bottom:8px}
+.wf .chips{display:flex;flex-wrap:wrap;gap:8px}
+.wf .chips label{position:relative;cursor:pointer}
+.wf .chips input{position:absolute;opacity:0;inset:0}
+.wf .chips span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--rule);border-radius:22px;background:var(--bg);font-size:15px}
+.wf .chips input:checked+span{background:var(--lake);border-color:var(--lake);color:var(--bg);font-weight:600}
+.wf .chips input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+.wf .fld{display:block;margin-bottom:14px}
+.wf .fld b{display:block;font-size:15px;margin-bottom:6px}
+.wf .fld small{color:var(--mut);font-weight:400}
+.wf input[type=text],.wf input[type=email],.wf input[type=url],.wf select,.wf textarea{width:100%;font:16px Inter,sans-serif;padding:11px 13px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+.wf textarea{min-height:130px;resize:vertical}
+.wf input:focus,.wf select:focus,.wf textarea:focus{outline:2px solid var(--lake);outline-offset:1px}
+.wf .hp{position:absolute;left:-9999px}
+.wf .send{border:0;border-radius:24px;background:#c8102e;color:#fff;font:700 16px Inter,sans-serif;padding:13px 26px;min-height:48px;cursor:pointer}
+.wf .send[disabled]{opacity:.6;cursor:wait}
+.wf .msg{margin-top:12px;font-size:15px}
+.wf .msg.ok{color:var(--ok)}.wf .msg.ko{color:var(--lo)}
+.wf .step2[hidden]{display:none}
 .rules{background:var(--soft);border-radius:6px;padding:14px 16px;margin-top:16px;font-size:15px}
 .rules ul{margin:6px 0 0;padding-left:18px}
 .dos{padding-block:clamp(28px,4vw,52px);border-top:2px solid var(--ink)}
@@ -771,12 +790,38 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 </div>
 </section>
 
+<section class="band" id="scrivi">
+<div class="in">
+<p class="sec-lab">Scrivi al Faro</p>
+<h2>Una domanda, un errore, un'informazione da aggiungere?</h2>
+<p class="note" style="max-width:62ch">Il messaggio arriva direttamente alla redazione del Faro. Le segnalazioni con una fonte vengono verificate e, se confermate, entrano nella pagina. L'email è facoltativa: serve solo se vuoi una risposta.</p>
+<form class="wf" id="wf" novalidate>
+<fieldset><legend>1. Di cosa si tratta?</legend><div class="chips">
+<label><input type="radio" name="tipo" value="Domanda" required><span>Ho una domanda</span></label>
+<label><input type="radio" name="tipo" value="Errore da correggere"><span>Segnalo un errore</span></label>
+<label><input type="radio" name="tipo" value="Informazione da aggiungere"><span>Ho un'informazione</span></label>
+<label><input type="radio" name="tipo" value="Consiglio sul sito"><span>Un consiglio sul sito</span></label>
+</div></fieldset>
+<div class="step2" id="wf2" hidden>
+<label class="fld"><b>2. Su quale tema?</b><select name="tema" id="wftema"><option>Candidati e coalizioni</option><option>Mobilità e sicurezza</option><option>Stadio e Como 1907</option><option>Turismo</option><option>Edifici fermi</option><option>Cultura e sport</option><option>Conti del Comune</option><option>Voto e regole</option><option>Altro</option></select></label>
+<label class="fld"><b id="wflab">3. Il tuo messaggio</b><textarea name="messaggio" id="wfmsg" maxlength="3000" required></textarea></label>
+<label class="fld" id="wffonte" hidden><b>Link alla fonte <small>(facoltativo, ma ci aiuta a verificare)</small></b><input type="url" name="fonte" placeholder="https://…" inputmode="url"></label>
+<label class="fld"><b>La tua email <small>(facoltativa, solo per ricevere risposta)</small></b><input type="email" name="email" autocomplete="email" placeholder="nome@esempio.it"></label>
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="note" style="margin:0 0 14px">Usiamo i dati solo per rispondere e verificare la segnalazione, poi li cancelliamo. Dettagli in <a href="metodo.html#privacy">Metodo e privacy</a>.</p>
+<button class="send" type="submit" id="wfsend">Invia il messaggio</button>
+<p class="msg" id="wfout" role="status" aria-live="polite"></p>
+</div>
+</form>
+</div>
+</section>
+
 <section class="band" id="fonti">
 <div class="in">
 <h2>Fonti</h2>
 <p class="note">Quasi tutte testate locali; diversi articoli de La Provincia di Como sono a pagamento e sono stati letti solo in estratto. Dove le fonti non concordano è indicato nel testo. Le fonti delle novità sono nelle singole notizie.</p>
 <div id="src"></div>
-<footer><p style="margin-top:20px"><b>Il Faro di Como</b> è un osservatorio indipendente, senza nomi né sponsor e non affiliato a nessun candidato o partito. Raccoglie in un solo posto informazioni pubbliche oggi sparse tra giornali, delibere e bilanci. Le valutazioni di fattibilità sono stime ragionate sui dati disponibili. <a href="metodo.html">Metodo, fonti e privacy</a>.</p><p id="contatto" hidden></p></footer>
+<footer><p style="margin-top:20px"><b>Il Faro di Como</b> è un osservatorio indipendente, senza nomi né sponsor e non affiliato a nessun candidato o partito. Raccoglie in un solo posto informazioni pubbliche oggi sparse tra giornali, delibere e bilanci. Le valutazioni di fattibilità sono stime ragionate sui dati disponibili. <a href="metodo.html">Metodo, fonti e privacy</a> · <a href="#scrivi">Scrivi al Faro</a>.</p><p id="contatto" hidden></p></footer>
 </div>
 </section>
 
@@ -786,7 +831,7 @@ details.card:not([open])>summary .op2::after{content:" ▼"}
 <div class="asklog" id="asklog" aria-live="polite"></div>
 <div class="asksug" id="asksug" aria-label="Domande suggerite"></div>
 <form class="askf" id="askf"><input id="askq" autocomplete="off" placeholder="Es. quanto prende il sindaco?" aria-label="La tua domanda"><button>Chiedi</button></form>
-<p class="askn">Cerca tra i contenuti di questa pagina e porta al punto giusto, con le fonti.</p>
+<p class="askn">Cerca tra i contenuti di questa pagina e porta al punto giusto, con le fonti. Non trovi la risposta? <a href="#scrivi" id="ask2form">Scrivi al Faro</a>.</p>
 </div>
 
 <script>
@@ -1171,6 +1216,24 @@ if(!d){document.getElementById('feed').innerHTML='<p class="note">Le novità non
 else{renderChips();renderFeed();fillBoxes();ln.innerHTML=NV.slice(0,4).map(n=>`<li><time>${esc(fd(n.data))}</time> · ${esc(n.titolo)}</li>`).join('')||'<li class="note">Nessuna novità.</li>'}
 draw()});
 }
+</script>
+<script>
+{const KEY='05f486d6-97f5-4bed-b51e-d442f23d2468';
+const f=document.getElementById('wf'),s2=document.getElementById('wf2'),out=document.getElementById('wfout'),btn=document.getElementById('wfsend'),msg=document.getElementById('wfmsg'),lab=document.getElementById('wflab'),fo=document.getElementById('wffonte');
+const PH={'Domanda':'Scrivi la tua domanda: cerchiamo la risposta e, se serve, la aggiungiamo alla pagina.','Errore da correggere':'Quale dato è sbagliato o superato? Indica dove si trova nella pagina e qual è quello corretto.','Informazione da aggiungere':'Cosa manca? Un fatto, un documento, una notizia sul tema.','Consiglio sul sito':'Cosa miglioreresti? Leggibilità, contenuti, grafica, uso da telefono…'};
+f.addEventListener('change',e=>{if(e.target.name!=='tipo')return;const v=e.target.value;s2.hidden=false;msg.placeholder=PH[v]||'';lab.textContent='3. '+({'Domanda':'La tua domanda','Errore da correggere':'L\'errore da correggere','Informazione da aggiungere':'L\'informazione','Consiglio sul sito':'Il tuo consiglio'}[v]||'Il tuo messaggio');fo.hidden=!/Errore|Informazione/.test(v)});
+f.addEventListener('submit',async e=>{e.preventDefault();out.className='msg';const d=new FormData(f);const tipo=d.get('tipo'),testo=(d.get('messaggio')||'').trim(),em=(d.get('email')||'').trim();
+if(!tipo){out.textContent='Scegli prima di cosa si tratta.';out.className='msg ko';return}
+if(testo.length<10){out.textContent='Scrivi qualche parola in più (almeno 10 caratteri).';out.className='msg ko';msg.focus();return}
+if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){out.textContent='L\'email non sembra valida: correggila o lasciala vuota.';out.className='msg ko';return}
+if(d.get('botcheck'))return;
+if(!KEY){out.textContent='Il modulo sarà attivo a breve.';out.className='msg ko';return}
+const body={access_key:KEY,subject:'[Il Faro] '+tipo+' · '+d.get('tema'),from_name:'Il Faro di Como, modulo del sito',tipo,tema:d.get('tema'),messaggio:testo,fonte:d.get('fonte')||'—',email:em||'non indicata',pagina:location.href};if(em)body.replyto=em;
+btn.disabled=true;btn.textContent='Invio…';
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.success){f.reset();s2.hidden=true;out.textContent=em?'Grazie, messaggio ricevuto. Ti risponderemo all\'email indicata.':'Grazie, messaggio ricevuto.';out.className='msg ok';try{window.goatcounter&&goatcounter.count({path:'modulo-inviato',title:tipo,event:true})}catch(_){}}
+else throw 0}catch(_){out.textContent='Invio non riuscito. Riprova tra qualche minuto.';out.className='msg ko'}
+finally{btn.disabled=false;btn.textContent='Invia il messaggio'}});const a2=document.getElementById('ask2form');a2&&a2.addEventListener('click',()=>{const b=document.getElementById('askbtn');if(b&&b.getAttribute('aria-expanded')==='true')b.click()})}
 </script>
 </body>
 </html>
