@@ -84,9 +84,9 @@ document.addEventListener('toggle', e => {
 addEventListener('scroll', () => { $$('.pop.placed').forEach(p => { try { p.hidePopover(); } catch (_) {} }); }, {passive: true});
 
 /* ---------- conto alla rovescia e divieto sondaggi (L. 28/2000, art. 8) */
-const cd = $('#cd');
-let VOTO = cd ? pd(cd.dataset.voto) : new Date(2027, 3, 15);
-const setCd = () => { if (cd) { const n = Math.round((VOTO - today) / 864e5); cd.textContent = n > 0 ? n : '0'; } };
+const cds = $$('.cdn');
+let VOTO = cds.length ? pd(cds[0].dataset.voto) : new Date(2027, 3, 15);
+const setCd = () => { const n = Math.round((VOTO - today) / 864e5); cds.forEach(c => { c.textContent = n > 0 ? n : '0'; }); };
 setCd();
 let spento = false;
 const pollGate = () => {
@@ -157,12 +157,12 @@ const renderNovita = NV => {
     applyFilter();
   }
 };
-if ($('#lastn,.nv,#feed,#cd,#corsa-svg')) {
+if ($('#lastn,.nv,#feed,.cdn,#corsa-svg')) {
   fetch('/dati.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
     if (!d) return;
     if (/^\d{4}-\d{2}-\d{2}$/.test(d.data_voto || '')) {
       VOTO = pd(d.data_voto); B.dataset.spegnimento = ''; setCd();
-      const ct = $('#cd-t'); if (ct) ct.textContent = `giorni al voto del ${fd(d.data_voto)}.`;
+      $$('.cd-t').forEach(ct => { ct.textContent = `giorni al voto del ${fd(d.data_voto)}.`; });
       pollGate();
     }
     if (Array.isArray(d.corsa) && d.corsa.length && sv) { R = d.corsa.filter(r => r && r.n && r.from); draw(); }
@@ -262,9 +262,9 @@ if (ask && typeof ask.showModal === 'function') {
   $('#asksug').addEventListener('click', e => { const b = e.target.closest('button'); if (b) answer(b.textContent); });
   $('#askf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; inp.value = ''; answer(q); });
   let greeted = false, opener = null;
-  const openAsk = o => { opener = o; if (!greeted) { add('bot', 'Ciao! Fammi una domanda su candidati, temi, conti del Comune o regole del voto: ti mostro i punti del sito che rispondono, con la loro fonte.'); greeted = true; } ask.showModal(); $$('.askbtn').forEach(b => b.classList.add('nasc')); inp.focus(); load().catch(() => {}); };
+  const openAsk = o => { opener = o; if (!greeted) { add('bot', 'Ciao! Fammi una domanda su candidati, temi, conti del Comune o regole del voto: ti mostro i punti del sito che rispondono, con la loro fonte.'); greeted = true; } ask.showModal(); inp.focus(); load().catch(() => {}); };
   $$('.ask-open').forEach(b => b.addEventListener('click', () => openAsk(b)));
-  ask.addEventListener('close', () => { $$('.askbtn').forEach(b => b.classList.remove('nasc')); if (opener && document.contains(opener)) opener.focus(); });
+  ask.addEventListener('close', () => { if (opener && document.contains(opener)) opener.focus(); });
   $('.askx', ask).addEventListener('click', () => ask.close());
   ask.addEventListener('click', e => { if (e.target !== ask) return; const r = ask.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) ask.close(); });
   $$('.askn a', ask).forEach(a => a.addEventListener('click', () => ask.close()));

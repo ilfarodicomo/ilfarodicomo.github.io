@@ -557,10 +557,6 @@ details.more h3,details.more h4{font-size:17px;margin:14px 0 8px}
 .p404-l{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin:20px auto 0}
 
 /* ---------- Chiedi al Faro */
-.askbtn{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 20px 12px 14px;border:0;border-radius:28px;background:#0f3b57;color:#fff;font:700 15px Archivo,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.28);cursor:pointer;transition:transform .2s,opacity .2s}
-.askbtn svg{width:24px;height:24px}
-.askbtn:focus-visible{outline:3px solid var(--gold)}
-.askbtn.nasc{opacity:0;transform:translateY(20px);pointer-events:none}
 .ask{padding:0;margin:auto 18px 18px auto;width:min(420px,calc(100vw - 24px));height:min(640px,calc(100dvh - 36px));max-height:none;max-width:none;flex-direction:column;background:var(--bg);color:var(--ink);border-radius:16px;box-shadow:0 12px 48px rgba(0,0,0,.35);overflow:hidden;border:1px solid var(--rule)}
 .ask[open]{display:flex}
 .ask::backdrop{background:rgba(6,20,30,.35)}
@@ -586,7 +582,7 @@ details.more h3,details.more h4{font-size:17px;margin:14px 0 8px}
 .askf input{flex:1;min-width:0;border:1px solid var(--rule);border-radius:22px;padding:11px 14px;font:16px Inter,sans-serif;background:var(--bg);color:var(--ink)}
 .askf button{border:0;border-radius:22px;background:#c8102e;color:#fff;font:700 14px Inter,sans-serif;padding:0 18px;cursor:pointer}
 .askn{margin:0;padding:0 14px 12px;font-size:12px;color:var(--mut)}
-@media (max-width:600px){.ask{margin:0;width:100vw;height:100dvh;border-radius:0;border:0}.askbtn{right:12px;bottom:12px;padding:11px 16px 11px 12px}}
+@media (max-width:600px){.ask{margin:0;width:100vw;height:100dvh;border-radius:0;border:0}}
 .flash{outline:3px solid var(--gold);outline-offset:6px;border-radius:4px;transition:outline-color .4s}
 
 /* ---------- tabelle impilate su mobile */
@@ -614,7 +610,7 @@ details.more h3,details.more h4{font-size:17px;margin:14px 0 8px}
 @media print{
  :root{color-scheme:light}
  body{font-size:11pt;color:#000;background:#fff}
- .hdr,.toc-w,.askbtn,.ask,.share,.chips,.pn,.ftr-g,.scene,.skip,.fnb,.ing-go,.op2,.come-more{display:none!important}
+ .hdr,.toc-w,.ask,.share,.chips,.pn,.ftr-g,.scene,.skip,.fnb,.ing-go,.op2,.come-more{display:none!important}
  .phero,.hero,.tile.cd{background:none!important;color:#000!important;padding:12pt 0}
  .phero::before,.phero::after,.hero::after{display:none}
  .phero h1,.hero h1,.phero .sub,.hero .lead,.hero .lead b,.phero .meta,.hero .meta,.tile.cd .big,.tile.cd p,.tile.cd h3{color:#000!important}
@@ -628,3 +624,23 @@ details.more h3,details.more h4{font-size:17px;margin:14px 0 8px}
  .come .wrap{box-shadow:none;margin-top:0}
  .ingressi-b{display:none}
 }
+
+/* ---------- pannello in testata (home, desktop) */
+.solo-d{display:none}
+@media (min-width:1024px){
+ .solo-d{display:block}.solo-m{display:none!important}
+ .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:56px;align-items:end}
+ .hpanel{background:rgba(8,26,38,.55);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px 24px;color:#fff;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+ .hpanel .tile.cd{background:none;border:0;padding:0 0 18px;border-bottom:1px solid rgba(255,255,255,.14);border-radius:0;overflow:visible}
+ .hpanel .tile.cd::after{display:none}
+ .hpanel .big{font-size:76px}
+ .hp-corsa{padding-top:16px}
+ .hp-corsa h3{font:700 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#b6cbd8;margin:0 0 12px}
+ .hpanel .chipl{gap:6px}
+ .hpanel .chipl a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#fff;font-size:14px;min-height:36px;padding:4px 12px}
+ .hpanel .chipl a:hover{border-color:var(--gold)}
+ .hpanel .chipl i.at,.hpanel .dot.at{border-color:#b6cbd8}
+ .hpanel .legend{color:#b6cbd8;font-size:13px}
+ .hpanel .tlink{color:var(--gold)}
+}
+@media (min-width:1024px){.hpanel .chipl i,.hpanel .dot.ok{background:#7fd19a}.hpanel .chipl i.an,.hpanel .dot.an{background:#f0b856}.hpanel .chipl i.at,.hpanel .dot.at{background:none}}

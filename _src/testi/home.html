@@ -1,9 +1,14 @@
 <div class="hero">
-<div class="wrap hero-in">
+<div class="wrap hero-in hero-grid"><div>
 <p class="kicker">Comunali di Como 2027 · osservatorio indipendente</p>
 <h1>Como 2027: chi si candida e che città trova</h1>
 <p class="lead"><b>Como sceglie chi la governerà fino al 2032.</b> Per scegliere servono informazioni complete, verificabili e uguali per tutti. Il Faro le raccoglie in un posto solo: chi si candida, cosa propone, cosa si può fare davvero, come stanno i conti della città.</p>
 <p class="meta">Aggiornato al {{aggiornato}} · novità aggiunte di solito il lunedì · si vota tra il 15 aprile e il 15 giugno 2027</p>
+</div>
+<aside class="hpanel solo-d" aria-label="Da qui al voto">
+{{countdown}}
+<div class="hp-corsa"><h3>In corsa</h3>{{in_corsa}}<p class="legend"><span class="dot ok" aria-hidden="true"></span> ufficiale <span class="dot an" aria-hidden="true"></span> annunciato <span class="dot at" aria-hidden="true"></span> in attesa del nome</p><a class="tlink" href="/candidati/">Tutti i candidati →</a></div>
+</aside>
 </div>
 <div class="scene" aria-hidden="true">
 {{scena}}
@@ -29,7 +34,7 @@
 <h2 id="sintesi-h">Il quadro in un colpo d'occhio</h2>
 <ol class="five">
 <li><b>La corsa è aperta.</b> Il centrodestra non ha ancora un candidato; il centrosinistra ha scelto Giuseppe Cosenza; corrono anche tre civici. [[!almeno-otto-candidati|e-ufficiale-giuseppe-cosenza]]</li>
-<li><b>Il Comune ha i soldi ma non li spende.</b> 39 milioni di ((avanzo libero)) e 163 in cassa, ma nel 2025 ((impegnato)) solo il 18% degli investimenti previsti. [[!Relazione-sulla-gestione-Rendiconto-2025|Parere-Revisori]]</li>
+<li><b>Molti fondi disponibili, pochi investimenti avviati.</b> 39 milioni di ((avanzo libero)) e 163 in cassa, ma nel 2025 ((impegnato)) solo il 18% degli investimenti previsti. [[!Relazione-sulla-gestione-Rendiconto-2025|Parere-Revisori]]</li>
 <li><b>Le grandi scelte toccano al prossimo sindaco.</b> Stadio, Ticosa, Muggiò, scuola Corridoni, parcheggio di San Giovanni: nessuna ha un cantiere aperto. [[!ecco-il-nuovo-progetto|vola-a-36|muggio-nuovo-bando|scuola-da-abbattere|ex-scalo-merci]]</li>
 <li><b>Meno residenti, più turisti.</b> I residenti sono scesi del 3,4% dal 2019: 83.035 a inizio 2026 (stima Istat). Le presenze turistiche in città sono state 912 mila nel 2024, +8% sul 2023. [[!capoluoghi/popolazione|andamento-demografico|como-2046]]</li>
 <li><b>Come si vota.</b> Si eleggono il sindaco e 32 consiglieri. Vince al primo turno chi supera il 50% dei voti validi; altrimenti ((ballottaggio)) tra i primi due due settimane dopo. [[!elezioni-italiane/elezioni-comunali-2027|legge-elettorale-comuni]]</li>
@@ -41,8 +46,8 @@
 <div class="wrap">
 <h2 class="vh" id="quadro-h">Da qui al voto</h2>
 <div class="dash">
-{{countdown}}
-<div class="tile w8"><h3>In corsa</h3>{{in_corsa}}<p class="note legend"><span class="dot ok" aria-hidden="true"></span> ufficiale <span class="dot an" aria-hidden="true"></span> annunciato <span class="dot at" aria-hidden="true"></span> in attesa del nome</p></div>
+{{countdown classe=solo-m}}
+<div class="tile w8 solo-m"><h3>In corsa</h3>{{in_corsa}}<p class="note legend"><span class="dot ok" aria-hidden="true"></span> ufficiale <span class="dot an" aria-hidden="true"></span> annunciato <span class="dot at" aria-hidden="true"></span> in attesa del nome</p></div>
 <div class="tile w6"><h3>Ultime notizie</h3>{{ultime_novita}}<a class="tlink" href="/voto/#novita">Tutte le novità →</a></div>
 <div class="tile w6"><h3>Prossime scadenze</h3>{{prossime_scadenze}}<a class="tlink" href="/voto/#calendario">Tutto il calendario →</a></div>
 <div class="tile w12"><h3>La città in cifre</h3><div class="kn">

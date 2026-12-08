@@ -411,7 +411,8 @@ def c_countdown(p, a):
         txt = f'giorni al voto del {fd(C.data_voto.isoformat())}.'
     else:
         txt = "giorni al 15 aprile 2027, primo giorno utile. Data non ancora fissata: l'ipotesi più citata è maggio."
-    return (f'<div class="tile cd"><h3>Alla finestra di voto</h3><div class="big" id="cd" data-voto="{C.voto.isoformat()}">{giorni}</div><p id="cd-t">{txt}</p></div>')
+    cls = a.get('classe', '')
+    return (f'<div class="tile cd {cls}"><h3>Alla finestra di voto</h3><div class="big cdn" data-voto="{C.voto.isoformat()}">{giorni}</div><p class="cd-t">{txt}</p></div>')
 
 
 def c_in_corsa(p, a):
