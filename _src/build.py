@@ -1029,7 +1029,8 @@ def minuti_lettura(h):
     h = re.sub(r'<div class="cf-d" hidden>.*?</div></div>(?=<div class="cf-nojs">)', ' ', h, flags=re.S)
     h = re.sub(r'<sup class="fn">.*?</sup>|<button type="button" class="fnb".*?</button>', ' ', h, flags=re.S)
     n = len(re.findall(r'\w+', re.sub(r'<[^>]+>', ' ', h)))
-    return f'lettura circa {max(1, jsround(n / 220))} min'
+    m = max(1, jsround(n / 220))
+    return f'lettura circa {m} min · ' if m <= 8 else ''
 
 
 def pagina_html(pagina, base):
@@ -1055,7 +1056,7 @@ def pagina_html(pagina, base):
     else:
         hero = (f'<div class="phero"><div class="wrap"><p class="kicker">Sezione {pagina["numero"]} di 5</p>'
                 f'<h1>{esc(pagina["h1"])}</h1><p class="sub">{esc(pagina["sottotitolo"])}</p>'
-                f'<p class="meta">Aggiornato al {fdl(C.aggiornato)} · {minuti_lettura(corpo)} · fonti in fondo alla pagina</p></div></div>')
+                f'<p class="meta">Aggiornato al {fdl(C.aggiornato)} · {minuti_lettura(corpo)}fonti in fondo alla pagina</p></div></div>')
         inner = corpo + fp + prevnext(pagina)
         toc = toc_html(inner)
         layout = hero + f'<div class="wrap page">{toc}<main id="main" class="main">{inner}</main></div>'
