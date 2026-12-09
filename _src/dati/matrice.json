@@ -157,16 +157,16 @@
      "testo": "Nessuna proposta specifica"
     },
     {
-     "tipo": "c",
-     "testo": "Ticosa hub giovani, Sant'Anna per le imprese (2021)"
+     "tipo": "a",
+     "testo": "Nessuna proposta specifica trovata"
     },
     {
      "tipo": "a",
      "testo": "Nulla di specifico"
     },
     {
-     "tipo": "g",
-     "testo": "Housing sociale in Ticosa (2021)"
+     "tipo": "a",
+     "testo": "Nessuna proposta specifica trovata"
     }
    ]
   },
@@ -183,7 +183,10 @@
     },
     {
      "tipo": "c",
-     "testo": "A favore senza riserve"
+     "testo": "A favore del nuovo stadio: «Lo stadio nuovo noi lo vogliamo» (2025)",
+     "fonti": [
+      "li-schiacceremo"
+     ]
     },
     {
      "tipo": "c",
@@ -244,7 +247,10 @@
     },
     {
      "tipo": "g",
-     "testo": "FI critica gli eventi della giunta"
+     "testo": "FI critica musei chiusi, vendita del Politeama ed eventi estivi (2024)",
+     "fonti": [
+      "gaddi-attacca-il-sindaco"
+     ]
     },
     {
      "tipo": "a",
