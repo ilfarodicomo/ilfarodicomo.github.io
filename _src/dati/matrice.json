@@ -18,7 +18,10 @@
    "celle": [
     {
      "tipo": "g",
-     "testo": "Parcheggi meno cari, sicurezza"
+     "testo": "Parcheggi meno cari, sicurezza",
+     "fonti": [
+      "luigi-bottone"
+     ]
     },
     {
      "tipo": "a",
@@ -55,19 +58,32 @@
     },
     {
      "tipo": "c",
-     "testo": "Tutele per chi lavora nel turismo"
+     "testo": "Tutele per chi lavora nel turismo",
+     "fonti": [
+      "debutta-la-lista-civica"
+     ]
     },
     {
      "tipo": "g",
-     "testo": "Censimento e patti, ma su aree quasi tutte private"
+     "testo": "Censimento e patti, ma su aree quasi tutte private",
+     "fonti": [
+      "debutta-la-lista-civica",
+      "mappa-aree-dismesse"
+     ]
     },
     {
      "tipo": "g",
-     "testo": "Riaprire impianti e musei sottoutilizzati"
+     "testo": "Riaprire impianti e musei sottoutilizzati",
+     "fonti": [
+      "debutta-la-lista-civica"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Edilizia pubblica e aiuti all'acquisto, senza cifre"
+     "testo": "Edilizia pubblica e aiuti all'acquisto, senza cifre",
+     "fonti": [
+      "debutta-la-lista-civica"
+     ]
     }
    ]
   },
@@ -76,27 +92,45 @@
    "celle": [
     {
      "tipo": "c",
-     "testo": "PUMS, navette, sconti sosta residenti"
+     "testo": "PUMS, navette, sconti sosta residenti",
+     "fonti": [
+      "adamsindacocomo"
+     ]
     },
     {
      "tipo": "g",
-     "testo": "Gestire gli effetti, navetta per lo stadio"
+     "testo": "Gestire gli effetti, navetta per lo stadio",
+     "fonti": [
+      "adamsindacocomo"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Ticket pullman, sconti ai residenti"
+     "testo": "Ticket pullman, sconti ai residenti",
+     "fonti": [
+      "adamsindacocomo"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Ticosa parcheggio, Politeama museo"
+     "testo": "Ticosa parcheggio, Politeama museo",
+     "fonti": [
+      "adamsindacocomo"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Nuovi musei, Baradello, Muggiò"
+     "testo": "Nuovi musei, Baradello, Muggiò",
+     "fonti": [
+      "adamsindacocomo"
+     ]
     },
     {
      "tipo": "g",
-     "testo": "\"Casa Como\" senza dettagli"
+     "testo": "\"Casa Como\" senza dettagli",
+     "fonti": [
+      "adamsindacocomo"
+     ]
     }
    ]
   },
@@ -105,11 +139,18 @@
    "celle": [
     {
      "tipo": "c",
-     "testo": "Città libera dalle auto, autosili, viali senza traffico"
+     "testo": "Città libera dalle auto, autosili, viali senza traffico",
+     "fonti": [
+      "via-i-posti-blu"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Sì allo stadio, no a Pulesin, Corridoni e 99 anni"
+     "testo": "Sì allo stadio, no a Pulesin, Corridoni e 99 anni",
+     "fonti": [
+      "nuovo-stadio-a-como-si",
+      "zona-stadio-il-pd"
+     ]
     },
     {
      "tipo": "a",
@@ -134,7 +175,11 @@
    "celle": [
     {
      "tipo": "c",
-     "testo": "Sosta più cara, bici a mano in centro, autosili"
+     "testo": "Sosta più cara, bici a mano in centro, autosili",
+     "fonti": [
+      "tariffa-vulcano",
+      "divieto-bici"
+     ]
     },
     {
      "tipo": "c",
@@ -142,15 +187,26 @@
     },
     {
      "tipo": "c",
-     "testo": "Limiti ai gruppi, più notti tassate"
+     "testo": "Limiti ai gruppi, più notti tassate",
+     "fonti": [
+      "vieta-i-buttadentro",
+      "multe-record-per-la-tassa"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Iter avviati, nessun cantiere"
+     "testo": "Iter avviati, nessun cantiere",
+     "fonti": [
+      "vola-a-36",
+      "muggio-nuovo-bando"
+     ]
     },
     {
      "tipo": "c",
-     "testo": "Rivendica musei e grandi mostre"
+     "testo": "Rivendica musei e grandi mostre",
+     "fonti": [
+      "artribune"
+     ]
     },
     {
      "tipo": "a",
@@ -163,15 +219,24 @@
    "celle": [
     {
      "tipo": "g",
-     "testo": "\"I comaschi non sono un bancomat\" (FdI)"
+     "testo": "\"I comaschi non sono un bancomat\" (FdI)",
+     "fonti": [
+      "non-sono-un-bancomat"
+     ]
     },
     {
      "tipo": "g",
-     "testo": "FI contro la chiusura della Corridoni"
+     "testo": "FI contro la chiusura della Corridoni",
+     "fonti": [
+      "ceriello-preliminare"
+     ]
     },
     {
      "tipo": "g",
-     "testo": "FdI critica i divieti"
+     "testo": "FdI critica i divieti",
+     "fonti": [
+      "tufano-contro-buttadentro"
+     ]
     },
     {
      "tipo": "a",

@@ -518,6 +518,126 @@ def c_fonti_complete(p, a):
     return '<div class="fonti-all">' + ''.join(out) + '</div>'
 
 
+# ---------------------------------------------------------------- V2: mappa, confronto, calendario
+
+MAPPA_SVG = (
+    '<svg class="mp-svg" viewBox="0 0 1000 700" aria-hidden="true" focusable="false">'
+    '<rect class="mp-land" x="0" y="0" width="1000" height="700"/>'
+    '<path class="mp-hill" d="M600 120 C680 170 760 260 800 380 C830 470 900 520 1000 540 L1000 0 L740 0 C700 50 650 90 600 120Z"/>'
+    '<path class="mp-hill" d="M0 300 C70 280 140 330 190 420 C230 500 220 600 260 700 L0 700Z"/>'
+    '<path class="mp-lake" d="M120 0 C200 90 300 170 360 250 C385 285 400 312 425 322 L520 322 C548 304 562 262 592 200 C632 120 690 60 760 0Z"/>'
+    '<path class="mp-wave" d="M380 120 q20 -8 40 0 t40 0 M470 70 q20 -8 40 0 t40 0 M430 210 q20 -8 40 0 t40 0"/>'
+    '<path class="mp-rail" d="M120 700 C200 560 260 470 300 400 C330 350 350 330 372 316"/>'
+    '<path class="mp-rail" d="M620 700 C600 600 590 520 575 440"/>'
+    '<rect class="mp-walls" x="420" y="334" width="112" height="108" rx="6"/>'
+    '<text class="mp-lab" x="476" y="384" text-anchor="middle">Città</text>'
+    '<text class="mp-lab" x="476" y="404" text-anchor="middle">murata</text>'
+    '<text class="mp-lab mp-lab-l" x="470" y="150" text-anchor="middle">Lago di Como</text>'
+    '<text class="mp-lab mp-lab-s" x="820" y="200" text-anchor="middle">Brunate</text>'
+    '<text class="mp-lab mp-lab-s" x="150" y="470" text-anchor="middle">collina</text>'
+    '<g class="mp-nord"><path d="M940 56 l12 30 h-24z"/><text x="940" y="112" text-anchor="middle">N</text></g>'
+    '%%PUNTI%%</svg>')
+
+
+def c_mappa_edifici(p, a):
+    E = C.edifici['edifici']
+    col = C.edifici['colonne']
+    punti, pins, lis = [], [], []
+    for i, x in enumerate(E, 1):
+        m = x.get('mappa')
+        if not m or 'id' not in x:
+            fail(f'edifici.json: a «{x["nome"]}» mancano id o posizione sulla mappa')
+        X, Y = m['x'] * 10, m['y'] * 7
+        punti.append(f'<g class="mp-dot"><circle cx="{X}" cy="{Y}" r="17"/><text x="{X}" y="{Y + 6}" text-anchor="middle">{i}</text></g>')
+        nm = re.sub(r'<[^>]+>', '', x['nome'])
+        pins.append(f'<button type="button" class="mp-pin" style="left:{m["x"]}%;top:{m["y"]}%" data-i="{esc(x["id"])}" aria-controls="mp-{esc(x["id"])}" aria-pressed="false">'
+                    f'<span aria-hidden="true">{i}</span><span class="vh">{esc(nm)}: mostra la scheda</span></button>')
+        lis.append(f'<li id="mp-{esc(x["id"])}" class="mp-c"><h4><span class="mp-n" aria-hidden="true">{i}</span>{x["nome"]}</h4>'
+                   f'<dl><dt>{col[1]}</dt><dd>{x["proprieta"]}</dd><dt>{col[2]}</dt><dd>{x["fermo_da"]}</dd>'
+                   f'<dt>{col[4]}</dt><dd>{x["stato"]}</dd></dl><p>{x["situazione"]}</p></li>')
+    svg = MAPPA_SVG.replace('%%PUNTI%%', ''.join(punti))
+    return (f'<div class="mp" id="mappa-edifici"><h3>Dove sono: mappa degli edifici fermi</h3>'
+            f'<p class="note">Schema indicativo, non in scala: le posizioni sono approssimative e servono solo a orientarsi. '
+            f'<span class="mp-js">Tocca o seleziona un numero per aprire la scheda dell\'edificio.</span></p>'
+            f'<div class="mp-g"><figure class="mp-fig" role="group" aria-label="Schema indicativo di Como, non in scala, con {len(E)} edifici fermi">'
+            f'{svg}<div class="mp-pins">{"".join(pins)}</div><figcaption class="mp-cap">Schema indicativo, non in scala</figcaption></figure>'
+            f'<ol class="mp-l" aria-live="polite">{"".join(lis)}</ol></div></div>')
+
+
+def c_confronto(p, a):
+    m = C.matrice
+    righe = m['righe']
+    ids = [slug(r['candidato']) for r in righe]
+    cand = {c['id']: c for c in C.cand['candidati']}
+    dossier = {'Mobilità e parcheggi': 'mobilita', 'Stadio e Como 1907': 'stadio', 'Turismo': 'turismo',
+               'Edifici fermi': 'edifici', 'Cultura e sport': 'cultura'}
+    opz = ''
+    gruppo = ''
+    for r, i in zip(righe, ids):
+        c = cand.get(i)
+        if c and c['stato'] == 'in attesa':
+            gruppo += f'<option value="{i}">{esc(r["candidato"])} (nessun candidato)</option>'
+        else:
+            opz += f'<option value="{i}">{esc(r["candidato"])}</option>'
+    if gruppo:
+        opz = f'<optgroup label="Candidati, in ordine alfabetico">{opz}</optgroup><optgroup label="Coalizione senza candidato">{gruppo}</optgroup>'
+    temi = ''.join(f'<button type="button" data-t="{k}" aria-pressed="{"true" if k == 0 else "false"}">{esc(t)}</button>' for k, t in enumerate(m['temi']))
+    celle = []
+    for r, i in zip(righe, ids):
+        c = cand.get(i)
+        scheda = '/candidati/#centrodestra' if i == 'centrodestra' else f'/candidati/#c-{i}'
+        nome = c['nome'] if c else r['candidato']
+        for k, x in enumerate(r['celle']):
+            f = x.get('fonti') or []
+            nota = ' [[' + '|'.join(f) + ']]' if f else ''
+            if f:
+                fonte = ''
+            elif x['tipo'] == 'a':
+                fonte = '<p class="cf-f">Nessuna presa di posizione trovata nelle fonti consultate.</p>'
+            else:
+                fonte = f'<p class="cf-f">Senza fonte puntuale in questa tabella: vedi <a href="{scheda}">la scheda</a>.</p>'
+            link = f' · <a href="/temi/#{dossier[m["temi"][k]]}">dossier {esc(m["temi"][k])}</a>' if m['temi'][k] in dossier else ''
+            celle.append(f'<div data-c="{i}" data-t="{k}"><h4>{esc(nome)}</h4><p class="cf-tx">{x["testo"]}{nota}</p>'
+                         f'<p class="cf-k">{esc(m["legenda"][x["tipo"]])}</p>{fonte}'
+                         f'<p class="cf-l"><a href="{scheda}">Scheda completa</a>{link}</p></div>')
+    return (f'<div class="cf" id="cf"><div class="cf-ctl">'
+            f'<label class="cf-s"><span>Primo candidato</span><select id="cf-a">{opz}</select></label>'
+            f'<label class="cf-s"><span>Secondo candidato</span><select id="cf-b">{opz}</select></label></div>'
+            f'<div class="chips cf-t" role="group" aria-label="Tema da confrontare">{temi}</div>'
+            f'<div class="cf-g" id="cf-g" aria-live="polite"><div class="cf-col"></div><div class="cf-col"></div></div>'
+            f'<div class="cf-d" hidden>{"".join(celle)}</div></div>'
+            f'<div class="cf-nojs">{c_matrice(p, a)}</div>')
+
+
+def testo_puro(s):
+    s = re.sub(r'\s?\[\[[^\]]*\]\]', '', s)
+    s = re.sub(r'\(\(([^()|]+?)(?:\|[^()]+?)?\)\)', r'\1', s)
+    return html.unescape(re.sub(r'<[^>]+>', '', s)).strip()
+
+
+def c_calendario_ics(p, a):
+    ev = []
+    for s in C.cal['scadenze']:
+        d = pd(s['data'])
+        preciso = bool(re.match(r'^\d{1,2} [a-z]+$', s['quando']))
+        if s.get('voto'):
+            if C.data_voto:
+                ev.append({'d': C.data_voto.isoformat(), 'f': C.data_voto.isoformat(), 't': 'Como 2027: si vota (primo turno)',
+                           'n': 'Data fissata. Il ballottaggio, se serve, è due settimane dopo.'})
+            else:
+                ev.append({'d': d.isoformat(), 'f': '2027-06-15', 't': 'Como 2027: finestra di voto (data da fissare)',
+                           'n': testo_puro(s['testo'])})
+            continue
+        ev.append({'d': d.isoformat(), 'f': d.isoformat(), 't': ('' if preciso else '(data indicativa) ') + testo_puro(s['testo']),
+                   'n': 'Quando: ' + testo_puro(s['quando']) + ('.' if preciso else '. Data indicativa: il giorno esatto non è fissato.')})
+    j = json.dumps(ev, ensure_ascii=False, separators=(',', ':'))
+    return (f'<div class="ics"><button type="button" class="ics-b" data-ev="{esc(j)}">'
+            f'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>'
+            f'<span>Aggiungi le date al calendario</span></button>'
+            f'<p class="note ics-n">Scarica un file .ics con le scadenze future e la finestra di voto, da aprire con il calendario del telefono o del computer. '
+            f'Il file è creato nel tuo browser: nessun dato viene inviato.</p></div>')
+
+
 COMPONENTI = {
     'candidati_breve': c_candidati_breve, 'corsa': c_corsa, 'schede': c_schede, 'centrodestra_nomi': c_centrodestra_nomi,
     'novita': c_novita, 'matrice': c_matrice, 'edifici': c_edifici, 'imposta_soggiorno': c_imposta,
@@ -526,6 +646,7 @@ COMPONENTI = {
     'countdown': c_countdown, 'in_corsa': c_in_corsa, 'ultime_novita': c_ultime, 'prossime_scadenze': c_prossime,
     'sondaggi': c_sondaggi, 'pollnote': c_pollnote, 'ingressi': c_ingressi, 'scena': c_scena, 'aggiornato': c_aggiornato,
     'condividi': c_condividi, 'glossario': c_glossario, 'fonti_complete': c_fonti_complete,
+    'mappa_edifici': c_mappa_edifici, 'confronto': c_confronto, 'calendario_ics': c_calendario_ics,
 }
 
 
@@ -666,7 +787,7 @@ class Albero(HTMLParser):
 
 
 ESCLUSI_TAG = {'nav', 'footer', 'form', 'script', 'style', 'svg', 'header', 'button', 'summary', 'noscript', 'figure'}
-ESCLUSI_CLS = {'chipl', 'share', 'pop', 'fn', 'fnb', 'toc', 'vh', 'nv', 'chips', 'fonti-pag', 'fonti-all', 'pn'}
+ESCLUSI_CLS = {'chipl', 'share', 'pop', 'fn', 'fnb', 'toc', 'vh', 'nv', 'chips', 'fonti-pag', 'fonti-all', 'pn', 'cf', 'cf-nojs', 'mp', 'tk-fig', 'tk-meta'}
 
 
 def testo(n, salta_fn=True):
@@ -902,6 +1023,15 @@ def head_meta(pagina):
                 OGTYPE='website' if pagina['id'] == 'home' else 'article', JSONLD=ld)
 
 
+def minuti_lettura(h):
+    """Tempo di lettura stimato (220 parole al minuto), senza grafici, dati nascosti e note."""
+    h = re.sub(r'<(svg|script|style)\b.*?</\1>', ' ', h, flags=re.S)
+    h = re.sub(r'<div class="cf-d" hidden>.*?</div></div>(?=<div class="cf-nojs">)', ' ', h, flags=re.S)
+    h = re.sub(r'<sup class="fn">.*?</sup>|<button type="button" class="fnb".*?</button>', ' ', h, flags=re.S)
+    n = len(re.findall(r'\w+', re.sub(r'<[^>]+>', ' ', h)))
+    return f'lettura circa {max(1, jsround(n / 220))} min'
+
+
 def pagina_html(pagina, base):
     nome = pagina['testo']
     corpo = leggi(os.path.join(SRC, 'testi', nome))
@@ -925,7 +1055,7 @@ def pagina_html(pagina, base):
     else:
         hero = (f'<div class="phero"><div class="wrap"><p class="kicker">Sezione {pagina["numero"]} di 5</p>'
                 f'<h1>{esc(pagina["h1"])}</h1><p class="sub">{esc(pagina["sottotitolo"])}</p>'
-                f'<p class="meta">Aggiornato al {fdl(C.aggiornato)} · fonti in fondo alla pagina</p></div></div>')
+                f'<p class="meta">Aggiornato al {fdl(C.aggiornato)} · {minuti_lettura(corpo)} · fonti in fondo alla pagina</p></div></div>')
         inner = corpo + fp + prevnext(pagina)
         toc = toc_html(inner)
         layout = hero + f'<div class="wrap page">{toc}<main id="main" class="main">{inner}</main></div>'

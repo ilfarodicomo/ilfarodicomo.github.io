@@ -463,4 +463,131 @@ if (f) {
     finally { btn.disabled = false; btn.textContent = 'Invia il messaggio'; }
   });
 }
+/* ---------- V2 fase 4 · testata che si riduce e barra di lettura */
+(() => {
+  const H = document.documentElement;
+  const interna = B.dataset.pagina && B.dataset.pagina !== 'home';
+  let bar = null;
+  if (interna && hdr) { const p = document.createElement('div'); p.className = 'prog'; p.setAttribute('aria-hidden', 'true'); p.innerHTML = '<i></i>'; hdr.append(p); bar = p.firstChild; }
+  let tick = false;
+  const upd = () => {
+    tick = false;
+    const y = scrollY;
+    H.classList.toggle('hsm', y > 90);
+    if (bar) { const max = document.documentElement.scrollHeight - innerHeight; bar.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`; }
+  };
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, {passive: true});
+  addEventListener('resize', upd); upd();
+})();
+
+/* ---------- V2 fase 2 · Ticosa passo per passo */
+const tkFig = $('.tk-fig');
+if (tkFig) {
+  const steps = $$('.tk-s'), els = $$('.tk-el', tkFig), cap = $('.tk-cap', tkFig);
+  let cur = -1;
+  const vai = s => {
+    if (s === cur) return; cur = s;
+    tkFig.dataset.s = s;
+    steps.forEach(x => x.classList.toggle('on', +x.dataset.s === s));
+    els.forEach(e => e.classList.toggle('on', +e.dataset.in <= s));
+    const st = steps.find(x => +x.dataset.s === s);
+    if (st && cap) { const [a, b] = (st.dataset.cap || '').split('|'); cap.innerHTML = `<b>${esc(a)}</b><span>${esc(b || '')}</span>`; cap.classList.remove('cambia'); void cap.offsetWidth; cap.classList.add('cambia'); }
+  };
+  if ('IntersectionObserver' in window) {
+    vai(0);
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) vai(+e.target.dataset.s); }), {rootMargin: '-40% 0px -50% 0px'});
+    steps.forEach(s => io.observe(s));
+  } else vai(steps.length - 1);
+}
+
+/* ---------- V2 fase 2 · mappa degli edifici fermi */
+const mp = $('#mappa-edifici');
+if (mp) {
+  const pins = $$('.mp-pin', mp), cards = $$('.mp-c', mp);
+  const scegli = (id, fuoco) => {
+    pins.forEach(p => p.setAttribute('aria-pressed', String(p.dataset.i === id)));
+    cards.forEach(c => c.classList.toggle('on', c.id === 'mp-' + id));
+    const c = $('#mp-' + id);
+    if (fuoco && c && innerWidth < 900) c.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'nearest'});
+  };
+  pins.forEach((p, i) => {
+    p.addEventListener('click', () => scegli(p.dataset.i, true));
+    p.addEventListener('keydown', e => {
+      const k = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+      if (!k) return; e.preventDefault();
+      const n = pins[(i + k + pins.length) % pins.length]; n.focus(); scegli(n.dataset.i, false);
+    });
+  });
+  if (pins.length) scegli(pins[0].dataset.i, false);
+}
+
+/* ---------- V2 fase 3 · confronto tra candidati */
+const cf = $('#cf');
+if (cf) {
+  const sa = $('#cf-a'), sb = $('#cf-b'), tb = $$('.cf-t button', cf), cols = $$('.cf-col', cf);
+  const temi = tb.map(b => b.textContent);
+  let t = 0;
+  if (sb.options.length > 1) sb.selectedIndex = 1;
+  const blocca = () => {
+    [...sa.options].forEach(o => { o.disabled = o.value === sb.value; });
+    [...sb.options].forEach(o => { o.disabled = o.value === sa.value; });
+  };
+  const mostra = () => {
+    blocca();
+    [sa.value, sb.value].forEach((c, i) => {
+      const d = $(`.cf-d [data-c="${c}"][data-t="${t}"]`, cf);
+      cols[i].innerHTML = d ? `<div class="cambia"><p class="cf-th">${esc(temi[t])}</p>${d.innerHTML}</div>` : '';
+    });
+  };
+  sa.addEventListener('change', mostra); sb.addEventListener('change', mostra);
+  tb.forEach((b, i) => b.addEventListener('click', () => { t = i; tb.forEach(x => x.setAttribute('aria-pressed', String(x === b))); mostra(); }));
+  mostra();
+}
+
+/* ---------- V2 fase 3 · la scheda, passo per passo */
+const gv = $('#gv');
+if (gv) {
+  const st = $$('.gv-s', gv), n = st.length;
+  const nav = document.createElement('div');
+  nav.className = 'gv-nav'; nav.setAttribute('role', 'group'); nav.setAttribute('aria-label', 'Passi della guida');
+  nav.innerHTML = st.map((s, i) => `<button type="button" data-s="${i + 1}" aria-controls="${s.id}" aria-label="Passo ${i + 1}: ${esc($('h3', s).textContent.replace(/^\d+\.\s*/, ''))}">${i + 1}</button>`).join('') +
+    '<span class="gv-pn"><button type="button" data-d="-1" aria-label="Passo precedente">←</button> <button type="button" data-d="1" aria-label="Passo successivo">→</button></span>';
+  $('#gv-steps').before(nav);
+  $('#gv-steps').setAttribute('aria-live', 'polite');
+  let cur = 1;
+  const vai = s => {
+    cur = Math.max(1, Math.min(n, s)); gv.dataset.s = cur;
+    st.forEach((x, i) => x.classList.toggle('on', i + 1 === cur));
+    $$('button[data-s]', nav).forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.s === cur)));
+    const [p, q] = $$('.gv-pn button', nav); p.disabled = cur === 1; q.disabled = cur === n;
+  };
+  nav.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vai(b.dataset.s ? +b.dataset.s : cur + +b.dataset.d); });
+  vai(1);
+}
+
+/* ---------- V2 fase 3 · aggiungi al calendario (.ics creato nel browser) */
+const icsB = $('.ics-b');
+if (icsB) {
+  icsB.addEventListener('click', () => {
+    let ev = [];
+    try { ev = JSON.parse(icsB.dataset.ev || '[]'); } catch (_) {}
+    const oggi = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
+    ev = ev.filter(e => e.f >= oggi);
+    const dd = s => s.replace(/-/g, '');
+    const dopo = s => { const d = pd(s); d.setDate(d.getDate() + 1); return `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`; };
+    const tx = s => String(s).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/[,;]/g, m => '\\' + m);
+    const piega = l => { const out = []; let r = l; while (r.length > 60) { out.push(r.slice(0, 60)); r = " " + r.slice(60); } out.push(r); return out.join('\r\n'); };
+    const now = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    const righe = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Il Faro di Como//Como 2027//IT', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Como 2027 · Il Faro di Como'];
+    ev.forEach((e, i) => {
+      righe.push('BEGIN:VEVENT', `UID:faro-como-2027-${dd(e.d)}-${i}@farodicomo.it`, `DTSTAMP:${now}`, `DTSTART;VALUE=DATE:${dd(e.d)}`, `DTEND;VALUE=DATE:${dopo(e.f)}`,
+        piega('SUMMARY:' + tx(e.t)), piega('DESCRIPTION:' + tx(e.n + ' Fonte: https://farodicomo.it/voto/#calendario')), 'TRANSP:TRANSPARENT', 'END:VEVENT');
+    });
+    righe.push('END:VCALENDAR');
+    const blob = new Blob([righe.join('\r\n') + '\r\n'], {type: 'text/calendar;charset=utf-8'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'como-2027-faro.ics';
+    B.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    say(ev.length === 1 ? 'File del calendario scaricato: 1 data' : `File del calendario scaricato: ${ev.length} date`);
+  });
+}
 })();
