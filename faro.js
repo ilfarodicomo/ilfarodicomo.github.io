@@ -238,31 +238,74 @@ if (ask && typeof ask.showModal === 'function') {
   const hl = (text, qs) => { let t = text; if (t.length > 320) { const w = NORM(t); let pos = -1; for (const q of qs) { const i = w.indexOf(q); if (i >= 0 && (pos < 0 || i < pos)) pos = i; } const st = Math.max(0, pos - 80); t = (st ? '… ' : '') + t.slice(st, st + 300) + (st + 300 < text.length ? ' …' : ''); }
     return t.split(/(\s+)/).map(x => { const n = NORM(x); return n && qs.includes(stem(n.split(' ')[0])) ? `<mark>${esc(x)}</mark>` : esc(x); }).join(''); };
   const log = $('#asklog'), inp = $('#askq');
-  const add = (cls, h) => { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = h; log.append(d); log.scrollTop = log.scrollHeight; return d; };
-  const answer = async q => {
+  const add = (cls, h) => { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = h; log.append(d); log.scrollTop = (cls === 'bot' && d.offsetHeight > log.clientHeight * .6) ? d.offsetTop - log.offsetTop - 64 : log.scrollHeight; return d; };
+  let QA = [];
+  try { QA = JSON.parse(($('#faro-qa') || {}).textContent || '[]'); } catch (_) {}
+  const PAG = document.body.dataset.pagina || 'home';
+  const chiesti = new Set();
+  const QSTOP = new Set(['chi', 'come', 'cosa', 'quanto', 'quanti', 'sindaco', 'comune', 'como']);
+  const qaMatch = q => {
+    const n = NORM(q);
+    const ex = QA.find(x => NORM(x.q) === n); if (ex) return ex;
+    const chi = who(q); if (chi && chi !== 'centrodestra') return null;
+    const tk = n.split(' ').filter(w => w && !STOP.has(w));
+    const has = w => { const nw = NORM(w); return nw.includes(' ') ? n.includes(nw) : tk.some(t => t === nw || (nw.length > 4 && t.length > 4 && t.slice(0, 5) === nw.slice(0, 5))); };
+    let best = null, bs = 0;
+    QA.forEach(x => { let sc = 0; x.w.forEach(w => { if (has(w)) sc += (w.length >= 5 && !QSTOP.has(w)) ? 1 : .5; }); if (sc > bs) { bs = sc; best = x; } });
+    const soglia = tk.length <= 2 ? 1 : 1.5;
+    return bs >= soglia ? best : null;
+  };
+  const piano = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pensa = () => new Promise(res => { if (piano) return res(null); const t = add('bot typing', '<i></i><i></i><i></i>'); t.setAttribute('aria-hidden', 'true'); setTimeout(() => { t.remove(); res(null); }, 550); });
+  const fontiHtml = f => f.filter(x => okUrl(x[1])).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' · ');
+  const sugg = () => {
+    const mie = QA.filter(x => x.p.includes(PAG) && !chiesti.has(x.id));
+    const altre = QA.filter(x => !x.p.includes(PAG) && !chiesti.has(x.id));
+    const lst = mie.concat(altre).slice(0, 6);
+    $('#asksug').innerHTML = lst.map(x => `<button type="button" data-qa="${esc(x.id)}">${esc(x.q)}</button>`).join('');
+    $('#asksug-h').textContent = chiesti.size ? 'Altre domande' : 'Domande frequenti';
+    $('#asksug-h').hidden = !lst.length;
+  };
+  const answer = async (q, id) => {
     add('me', esc(q));
-    try { await load(); } catch (_) { add('bot', 'La ricerca non si è caricata. Riprova tra poco.'); return; }
+    const qa = id ? QA.find(x => x.id === id) : qaMatch(q);
+    const attesa = pensa();
+    let ok = true;
+    try { await load(); } catch (_) { ok = false; }
+    await attesa;
+    if (qa) {
+      chiesti.add(qa.id); sugg();
+      const fo = fontiHtml(qa.f);
+      let h = `<p class="qa-r">${esc(qa.r)}</p>${fo ? `<div class="qa-fo"><b>Fonte:</b> ${fo}</div>` : ''}<a class="qa-go go" href="${esc(qa.l)}">${esc(qa.lt)} →</a>`;
+      if (ok) {
+        const [lp, la] = qa.l.split('#');
+        const extra = search(q).filter(x => !(x.b.p === lp && x.b.a === la)).slice(0, 2);
+        if (extra.length) h += '<p class="altro">Altro che potrebbe interessarti</p><ul class="altro-l">' + extra.map(x => `<li><a class="go" href="${esc(x.b.p + (x.b.a ? '#' + x.b.a : ''))}" data-k="${esc(x.b.k)}">${esc(x.b.c)} →</a></li>`).join('') + '</ul>';
+      }
+      add('bot', h);
+      return;
+    }
+    if (!ok) { add('bot', 'La ricerca non si è caricata. Riprova tra poco.'); return; }
     const r = search(q), qs = expand(q);
     const srcQ = /\b(dove|da dove)\b.*\b(pres|trova|vien)|\bfont[ei]\b/.test(NORM(q));
     if (!r.length) { add('bot', 'Non ho trovato un passaggio che risponda. Prova con parole diverse, per esempio il nome di un candidato o un tema (stadio, parcheggi, bilancio, turismo), oppure guarda <a href="/progetto/#fonti">l\'elenco delle fonti</a>.'); return; }
-    add('bot', `<p class="lead2">${srcQ ? 'Ogni dato ha accanto un numerino: cliccandolo apri la fonte originale. Qui sotto trovi i punti e le loro fonti:' : (r.length === 1 ? 'Ecco cosa dice il sito:' : 'Ecco i punti del sito più vicini alla tua domanda:')}</p>` + r.map(x => {
-      const b = x.b;
+    add('bot', `<p class="lead2">${srcQ ? 'Ogni dato ha accanto un numerino: cliccandolo apri la fonte originale. Qui sotto trovi i punti e le loro fonti:' : (r.length === 1 ? 'Ecco cosa dice il sito:' : 'Ecco i punti del sito più vicini alla tua domanda:')}</p>` + r.map(x => hit(x.b, qs)).join(''));
+  };
+  function hit(b, qs) {
       const fonti = (b.f || []).map(i => FONTI[i]).filter(Boolean).map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).concat(b.e && okUrl(b.e[1]) ? [`<a href="${esc(b.e[1])}" target="_blank" rel="noopener">${esc(b.e[0])}</a>`] : []);
       const href = b.p + (b.a ? '#' + b.a : '');
       return `<div class="hit"><span class="where">${esc(b.c)}</span><p>${hl(b.t, qs)}</p><div class="fo">${fonti.length ? '<b>Fonte:</b> ' + fonti.join(' · ') : '<b>Fonte:</b> vedi le fonti in fondo alla pagina'}</div><a class="go" href="${esc(href)}" data-k="${esc(b.k)}">Vai al punto →</a></div>`;
-    }).join(''));
-  };
+  }
   log.addEventListener('click', e => {
     const a = e.target.closest('a.go'); if (!a) return;
-    try { sessionStorage.setItem('faro-k', a.dataset.k); } catch (_) {}
-    if (a.pathname === location.pathname) { e.preventDefault(); ask.close(); history.replaceState(null, '', a.hash || location.pathname); jump(decodeURIComponent(a.hash.slice(1)), a.dataset.k); }
+    try { if (a.dataset.k) sessionStorage.setItem('faro-k', a.dataset.k); else sessionStorage.removeItem('faro-k'); } catch (_) {}
+    if (a.pathname === location.pathname) { e.preventDefault(); ask.close(); history.replaceState(null, '', a.hash || location.pathname); if (a.hash) jump(decodeURIComponent(a.hash.slice(1)), a.dataset.k); }
   });
-  const SUG = ['Quanto prende il sindaco?', 'Cosa propone Cosenza sullo stadio?', 'Quando si vota?', 'Perché la Ticosa è ferma?', 'Chi è Adam Clark?', 'Quanto incassa l\'imposta di soggiorno?', 'Quanti soldi ha il Comune?', 'Cos\'è il PUMS?'];
-  $('#asksug').innerHTML = SUG.map(s => `<button type="button">${esc(s)}</button>`).join('');
-  $('#asksug').addEventListener('click', e => { const b = e.target.closest('button'); if (b) answer(b.textContent); });
+  sugg();
+  $('#asksug').addEventListener('click', e => { const b = e.target.closest('button'); if (b) answer(b.textContent, b.dataset.qa); });
   $('#askf').addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); if (!q) return; inp.value = ''; answer(q); });
   let greeted = false, opener = null;
-  const openAsk = o => { opener = o; if (!greeted) { add('bot', 'Ciao! Fammi una domanda su candidati, temi, conti del Comune o regole del voto: ti mostro i punti del sito che rispondono, con la loro fonte.'); greeted = true; } ask.showModal(); inp.focus(); load().catch(() => {}); };
+  const openAsk = o => { opener = o; if (!greeted) { add('bot', 'Ciao, sono il Faro. Chiedimi di candidati, temi, conti del Comune o regole del voto: ti rispondo in breve, con la fonte, e ti porto al punto giusto del sito.'); greeted = true; } ask.showModal(); inp.focus(); load().catch(() => {}); };
   $$('.ask-open').forEach(b => b.addEventListener('click', () => openAsk(b)));
   ask.addEventListener('close', () => { if (opener && document.contains(opener)) opener.focus(); });
   $('.askx', ask).addEventListener('click', () => ask.close());
@@ -295,6 +338,102 @@ function jump(id, k) {
   setTimeout(() => { target.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'}); target.classList.add('flash'); setTimeout(() => target.classList.remove('flash'), 2600); }, 60);
 }
 try { const k = sessionStorage.getItem('faro-k'); if (k !== null) jump(decodeURIComponent(location.hash.slice(1)), k); } catch (_) {}
+
+/* ---------- V2 · il Faro che accompagna: pulsante fisso e suggerimento */
+const fab = $('.fab');
+if (fab && ask) {
+  let lastY = scrollY, tick = false;
+  const stretto = matchMedia('(max-width: 700px)');
+  addEventListener('scroll', () => {
+    if (tick) return; tick = true;
+    requestAnimationFrame(() => {
+      const y = scrollY, d = y - lastY;
+      if (stretto.matches && Math.abs(d) > 6) fab.classList.toggle('giu', d > 0 && y > 240);
+      if (!stretto.matches) fab.classList.remove('giu');
+      lastY = y; tick = false;
+    });
+  }, {passive: true});
+  const tip = $('#fab-tip');
+  let visto = true;
+  try { visto = !!localStorage.getItem('faro-tip'); } catch (_) {}
+  if (tip && !visto) {
+    const chiudi = () => { tip.hidden = true; try { localStorage.setItem('faro-tip', '1'); } catch (_) {} };
+    const t1 = setTimeout(() => {
+      if (ask.open) return;
+      fab.classList.remove('giu'); tip.hidden = false; fab.classList.add('ciao');
+      setTimeout(chiudi, 9000);
+    }, 6000);
+    $('.fab-tip-x', tip).addEventListener('click', e => { e.stopPropagation(); chiudi(); });
+    tip.addEventListener('click', () => { chiudi(); fab.click(); });
+    fab.addEventListener('click', () => { clearTimeout(t1); chiudi(); });
+  }
+}
+
+/* ---------- V2 · Como 2027 in 30 secondi: schede da scorrere */
+const storie = $('#storie');
+if (storie) {
+  const items = $$('.sto', storie);
+  const nav = document.createElement('div');
+  nav.className = 'st-nav';
+  nav.innerHTML = `<div class="st-dots" role="group" aria-label="Scegli la scheda">${items.map((_, i) => `<button type="button" aria-label="Scheda ${i + 1} di ${items.length}"></button>`).join('')}</div><button type="button" class="st-arr" data-d="-1" aria-label="Scheda precedente">←</button><button type="button" class="st-arr" data-d="1" aria-label="Scheda successiva">→</button>`;
+  storie.parentElement.after(nav);
+  const dots = $$('.st-dots button', nav), arr = $$('.st-arr', nav);
+  const cur = () => { const x = storie.scrollLeft; let best = 0, bd = 1e9; items.forEach((it, i) => { const dd = Math.abs(it.offsetLeft - storie.offsetLeft - x); if (dd < bd) { bd = dd; best = i; } }); return best; };
+  const upd = () => { const c = cur(); dots.forEach((d, i) => d.setAttribute('aria-current', i === c ? 'true' : 'false')); arr[0].disabled = storie.scrollLeft < 4; arr[1].disabled = storie.scrollLeft + storie.clientWidth >= storie.scrollWidth - 4; };
+  const vai = i => { const it = items[Math.max(0, Math.min(items.length - 1, i))]; storie.scrollTo({left: it.offsetLeft - storie.offsetLeft, behavior: reduce ? 'auto' : 'smooth'}); };
+  dots.forEach((d, i) => d.addEventListener('click', () => vai(i)));
+  arr.forEach(b => b.addEventListener('click', () => vai(cur() + +b.dataset.d)));
+  let t = 0; storie.addEventListener('scroll', () => { cancelAnimationFrame(t); t = requestAnimationFrame(upd); }, {passive: true});
+  addEventListener('resize', upd); upd();
+}
+
+/* ---------- V2 · novità dalla tua ultima visita */
+(() => {
+  const els = $$('[data-nk]');
+  let visti = null;
+  try { visti = JSON.parse(localStorage.getItem('faro-viste') || 'null'); } catch (_) {}
+  const prima = !Array.isArray(visti);
+  const set = new Set(prima ? [] : visti);
+  if (!els.length) { if (prima) try { localStorage.setItem('faro-viste', '[]'); } catch (_) {} return; }
+  let nuove = 0;
+  els.forEach(el => {
+    const k = el.dataset.nk;
+    if (!prima && set.size && !set.has(k)) {
+      if (el.closest('#lastn')) nuove++;
+      const dove = $('h4', el) || el;
+      const b = document.createElement('span'); b.className = 'nv-new'; b.textContent = 'nuovo';
+      dove.append(' ', b);
+    }
+  });
+  const lastn = $('#lastn');
+  if (lastn && nuove) { const p = document.createElement('p'); p.className = 'nv-cnt'; p.textContent = nuove === 1 ? '1 novità dalla tua ultima visita' : `${nuove} novità dalla tua ultima visita`; lastn.before(p); }
+  els.forEach(el => set.add(el.dataset.nk));
+  try { localStorage.setItem('faro-viste', JSON.stringify([...set].slice(-300))); } catch (_) {}
+})();
+
+/* ---------- V2 · numeri che contano e blocchi che compaiono */
+if (!reduce && 'IntersectionObserver' in window) {
+  const fmt = (v, dec, mil) => { let s = v.toFixed(dec); if (mil) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, '.'); return dec ? s.replace('.', ',') : s; };
+  const conta = el => {
+    const tn = [...el.childNodes].find(n => n.nodeType === 3 && /\d/.test(n.nodeValue)); if (!tn) return;
+    const m = tn.nodeValue.match(/^(\D*?)(\d{1,3}(?:\.\d{3})+|\d+(?:,\d+)?)([\s\S]*)$/); if (!m) return;
+    const mil = m[2].includes('.'), dec = m[2].includes(',') ? m[2].split(',')[1].length : 0;
+    const fine = parseFloat(m[2].replace(/\./g, '').replace(',', '.')); if (!(fine > 0)) return;
+    const t0 = performance.now(), dur = 1100;
+    const step = now => { const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3); tn.nodeValue = m[1] + fmt(fine * e, dec, mil) + m[3]; if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  const ioN = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ioN.unobserve(e.target); conta(e.target); } }), {threshold: .6});
+  $$('.kn div b, .cdn').forEach(el => ioN.observe(el));
+  const H = innerHeight;
+  const ioR = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { ioR.unobserve(e.target); e.target.classList.add('in'); } }), {rootMargin: '0px 0px -8% 0px'});
+  $$('.sto, .tile, .come-l > li, .ingressi > li, .ril, .sond-breve').forEach(el => {
+    if (el.getBoundingClientRect().top < H * .92) return;
+    const fr = [...el.parentElement.children].indexOf(el);
+    el.style.transitionDelay = Math.min(fr % 6, 4) * 70 + 'ms';
+    el.classList.add('rv'); ioR.observe(el);
+  });
+}
 
 /* ---------- modulo "Scrivi al Faro" (Web3Forms) */
 const f = $('#wf');

@@ -11,6 +11,7 @@ malformato, se una nota [[...]] non trova la sua fonte o se un termine
 ((...)) non è nel glossario.
 """
 import argparse
+import hashlib
 import datetime as dt
 import html
 import json
@@ -123,6 +124,7 @@ def carica(oggi):
     C.fonti = dati('fonti.json')
     C.sond = dati('sondaggi.json')
     C.glos = dati('glossario.json')
+    C.qa = dati('domande.json')
     C.dati = leggi_json(os.path.join(ROOT, 'dati.json'))
     d = C.dati
     C.aggiornato = pd(d.get('aggiornato') or oggi.isoformat())
@@ -278,9 +280,13 @@ def c_centrodestra_nomi(p, a):
         f'<div><b>{esc(n["nome"])}</b><span>{n["testo"]}</span></div>' for n in C.cand['centrodestra_nomi']) + '</div>'
 
 
+def nk(n):
+    return hashlib.md5(n['titolo'].encode('utf-8')).hexdigest()[:8]
+
+
 def li_novita(n):
     f = f' (<a href="{esc(n["fonte"])}" rel="noopener">{esc(n.get("fonte_nome") or "fonte")}</a>)' if ok_url(n.get('fonte')) else ''
-    return f'<li><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time> · {esc(n["titolo"])}{f}</li>'
+    return f'<li data-nk="{nk(n)}"><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time> · {esc(n["titolo"])}{f}</li>'
 
 
 def box_novita(c=None, t=None):
@@ -376,7 +382,7 @@ def c_decisioni(p, a):
 
 def item_novita(n):
     u = f'<a href="{esc(n["fonte"])}" rel="noopener">{esc(n.get("fonte_nome") or "Fonte")}</a>' if ok_url(n.get('fonte')) else ''
-    return (f'<article class="it" data-tema="{esc(n.get("tema", ""))}"><p class="it-m"><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time>'
+    return (f'<article class="it" data-nk="{nk(n)}" data-tema="{esc(n.get("tema", ""))}"><p class="it-m"><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time>'
             f'<span class="tg">{esc(TEMI.get(n.get("tema"), n.get("tema", "")))}</span></p><h4>{esc(n["titolo"])}</h4><p>{esc(n["testo"])}</p>{u}</article>')
 
 
@@ -427,7 +433,7 @@ def c_ultime(p, a):
     lst = C.novita[:4]
     if not lst:
         return '<ul class="mini" id="lastn"><li class="note">Nessuna novità.</li></ul>'
-    return '<ul class="mini" id="lastn">' + ''.join(f'<li><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time> · {esc(n["titolo"])}</li>' for n in lst) + '</ul>'
+    return '<ul class="mini" id="lastn">' + ''.join(f'<li data-nk="{nk(n)}"><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time> · {esc(n["titolo"])}</li>' for n in lst) + '</ul>'
 
 
 def c_prossime(p, a):
@@ -816,6 +822,22 @@ def indicizza(main_html, pagina, gruppi):
     return voci
 
 
+# ---------------------------------------------------------------- risposte pronte del Faro
+
+def qa_json():
+    out = []
+    for q in C.qa['domande']:
+        for k in ('id', 'pagine', 'domanda', 'risposta', 'link', 'link_testo', 'parole'):
+            if k not in q:
+                fail(f'domande.json: alla domanda {q.get("id", "?")} manca «{k}»')
+        if C.sondaggi_spenti and q.get('sondaggio'):
+            continue
+        f = [[C.src[i]['t'], C.src[i]['u']] for i in (trova_fonte(k, 'domande.json') for k in q.get('fonti', []))]
+        out.append({'id': q['id'], 'p': q['pagine'], 'q': q['domanda'], 'r': q['risposta'], 'f': f, 'l': q['link'],
+                    'lt': q['link_testo'], 'w': q['parole']})
+    return '<script type="application/json" id="faro-qa">' + json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
+
+
 # ---------------------------------------------------------------- pagine
 
 def nav_html(attiva):
@@ -923,7 +945,7 @@ def pagina_html(pagina, base):
         SHARE=condividi({'percorso': '/'}, '', 'Il Faro di Como: candidati, temi e conti di Como 2027'),
         GC=esc(C.sito['goatcounter']), SPENTO='1' if C.sondaggi_spenti else '0', SPEGNIMENTO=C.spegnimento.isoformat(),
         REDIRECT=leggi(os.path.join(SRC, 'modelli', 'vecchi-link.js')).strip() if home else '',
-        PRELOAD_SCENA='')
+        PRELOAD_SCENA='', QA=C.qa_html)
     out = base
     for k, v in rep.items():
         out = out.replace('%%' + k + '%%', v)
@@ -947,6 +969,7 @@ def main():
     oggi = pd(a.oggi) if a.oggi else dt.date.today()
     carica(oggi)
     base = leggi(os.path.join(SRC, 'modelli', 'base.html'))
+    C.qa_html = qa_json()
     indice = []
     pagine_out = []
     for pg in C.pagine['pagine']:
@@ -954,6 +977,15 @@ def main():
         scrivi(a.out, pg['file'], h)
         pagine_out.append((pg['file'], len(h.encode('utf-8'))))
         indice.extend(voci)
+    # i link delle risposte pronte devono portare a un punto che esiste
+    ancore = {}
+    for pg in C.pagine['pagine']:
+        with open(os.path.join(a.out, pg['file']), encoding='utf-8') as fh:
+            ancore[pg['percorso']] = set(re.findall(r'\bid="([^"]+)"', fh.read()))
+    for q in C.qa['domande']:
+        pth, _, anc = q['link'].partition('#')
+        if pth not in ancore or (anc and anc not in ancore[pth]):
+            fail(f'domande.json: il link {q["link"]} della domanda {q["id"]} non porta a nessun punto del sito')
     # indice di ricerca
     usate = sorted({i for v in indice for i in v.get('f', [])})
     remap = {g: n for n, g in enumerate(usate)}
