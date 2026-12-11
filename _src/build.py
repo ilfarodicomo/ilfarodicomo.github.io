@@ -159,6 +159,7 @@ TEMI = {'candidati': 'Candidati', 'centrodestra': 'Centrodestra', 'mobilita': 'M
 
 ICONE = {
     'link': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>',
+    'img': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 17l-5-5-9 8"/></svg>',
     'wa': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-1.9-.9-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-.9-1.9z" class="fill"/></svg>',
     'persone': '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="33" cy="18" r="5"/><path d="M6 38c0-7 5-12 11-12s11 5 11 12M27 38c0-5 2.5-10 6-10s9 3 9 10"/></svg>',
     'temi': '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="8" width="34" height="32" rx="3"/><path d="M7 18h34M18 18v22M13 13h.01M30 26h6M23 26h3M23 33h13"/></svg>',
@@ -175,12 +176,36 @@ FARO = ('<svg class="logo-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10
 # ---------------------------------------------------------------- componenti
 
 
-def condividi(pagina, id_, titolo):
+def condividi(pagina, id_, titolo, extra=''):
     url = C.sito['url'] + pagina['percorso'] + ('#' + id_ if id_ else '')
     testo = f'{html.unescape(titolo)} · Il Faro di Como {url}'
     wa = 'https://wa.me/?text=' + urllib.parse.quote(testo, safe='')
     return (f'<div class="share"><button type="button" class="cpy" data-url="{esc(url)}">{ICONE["link"]}<span>Copia link</span></button>'
-            f'<a class="wa" href="{esc(wa)}" target="_blank" rel="noopener">{ICONE["wa"]}<span>WhatsApp</span><span class="vh"> (si apre in una nuova finestra)</span></a></div>')
+            f'<a class="wa" href="{esc(wa)}" target="_blank" rel="noopener">{ICONE["wa"]}<span>WhatsApp</span><span class="vh"> (si apre in una nuova finestra)</span></a>{extra}</div>')
+
+
+def immagine_scheda(cid):
+    """Bottone per scaricare l'immagine della scheda, se generata da _src/schede_img.py."""
+    rel = f'candidati/schede/{cid}.png'
+    if not os.path.exists(os.path.join(ROOT, rel)):
+        return ''
+    return (f'<a class="img" href="/{rel}" download="faro-como-2027-{cid}.png">{ICONE["img"]}<span>Immagine da girare</span></a>')
+
+
+def passa(pagina):
+    """Riquadro in fondo a ogni pagina: messaggio WhatsApp gia' pronto."""
+    url = C.sito['url'] + pagina['percorso']
+    if pagina['id'] == 'home':
+        testo = f'Como 2027: chi si candida a sindaco e cosa propone, in una pagina e con le fonti 👉 {url}?ref=wa'
+    else:
+        testo = f'Como 2027, {html.unescape(pagina["h1"]).lower()}: tutto in una pagina, con le fonti 👉 {url}?ref=wa'
+    wa = 'https://wa.me/?text=' + urllib.parse.quote(testo, safe='')
+    return ('<section class="passa" aria-labelledby="passa-t"><div class="wrap passa-in"><div>'
+            '<p class="passa-h" id="passa-t">Ti è servito? Passalo a chi vota a Como</p>'
+            '<p class="passa-s">Il messaggio è già pronto: scegli la chat e invia. Nessun tracciamento.</p></div>'
+            f'<div class="passa-b"><a class="passa-wa" href="{esc(wa)}" target="_blank" rel="noopener">{ICONE["wa"]}<span>Manda su WhatsApp</span>'
+            '<span class="vh"> (si apre in una nuova finestra)</span></a>'
+            f'<button type="button" class="cpy passa-cp" data-url="{esc(url)}">{ICONE["link"]}<span>Copia il link</span></button></div></div></section>')
 
 
 def stato_cls(st):
@@ -267,7 +292,7 @@ def c_schede(p, a):
         out.append(
             f'<details class="card" id="{cid}"><summary><span class="sm-h"><h3>{esc(s["nome"])}</h3><span class="tag">{s["etichetta"]}</span></span>'
             f'<span class="sv">{s["sintesi"]}</span><span class="op2" aria-hidden="true"></span></summary>'
-            f'<div class="cardin"><div class="who">{condividi(p, cid, "Scheda di " + s["nome"])}<dl>{dl}</dl></div>'
+            f'<div class="cardin"><div class="who">{condividi(p, cid, "Scheda di " + s["nome"], immagine_scheda(c["id"]))}<dl>{dl}</dl></div>'
             f'<div><h4>{s["titolo_proposte"]}</h4><div class="tw"><table class="stack"><thead><tr>'
             + ''.join(f'<th scope="col">{x}</th>' for x in s['colonne']) +
             f'</tr></thead><tbody>{righe}</tbody></table></div><p class="verdict">{s["conclusione"]}</p>'
@@ -1072,8 +1097,7 @@ def pagina_html(pagina, base):
     rep = head_meta(pagina)
     rep.update(
         NAV=nav_html(pagina['id']), BODY=layout, POPOVER=''.join(stato['pop']), AGG=fdl(C.aggiornato),
-        AGGISO=C.aggiornato.isoformat(), PAGINA=pagina['id'], CONTATTI=contatti,
-        SHARE=condividi({'percorso': '/'}, '', 'Il Faro di Como: candidati, temi e conti di Como 2027'),
+        AGGISO=C.aggiornato.isoformat(), PAGINA=pagina['id'], CONTATTI=contatti, PASSA=passa(pagina),
         GC=esc(C.sito['goatcounter']), SPENTO='1' if C.sondaggi_spenti else '0', SPEGNIMENTO=C.spegnimento.isoformat(),
         REDIRECT=leggi(os.path.join(SRC, 'modelli', 'vecchi-link.js')).strip() if home else '',
         PRELOAD_SCENA='', QA=C.qa_html)

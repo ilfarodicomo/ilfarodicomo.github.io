@@ -430,10 +430,28 @@ details.more h3,details.more h4{font-size:17px;margin:14px 0 8px}
 .pn-n{grid-column:2;text-align:right}
 @media (max-width:520px){.pn{grid-template-columns:1fr}.pn-n{grid-column:1}}
 
+/* ---------- passalo (fondo pagina) */
+.passa{background:var(--lakebg,#0f3b57);color:#e6edf1;margin-top:40px;border-top:4px solid var(--gold)}
+.passa-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;padding-top:28px;padding-bottom:28px}
+.passa-h{font:800 clamp(20px,2.6vw,26px)/1.2 Archivo,sans-serif;color:#fff;margin:0 0 6px}
+.passa-s{margin:0;color:#bcd3e2;font-size:15px}
+.passa-b{display:flex;flex-wrap:wrap;gap:12px}
+.passa-b>*{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:12px;font:700 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.passa-b svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.passa-b svg .fill{fill:currentColor;stroke:none}
+.passa-wa{background:#25d366;color:#0b2e1b;border:0}
+.passa-wa:hover{background:#3be07a}
+.passa-cp{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+.passa-cp:hover{border-color:var(--gold);color:var(--gold)}
+html:not(.js) .passa-cp{display:none}
+@media (max-width:520px){.passa-b>*{flex:1;justify-content:center}}
+.passa+.ftr{margin-top:0}
+.passa :focus-visible{outline-color:var(--gold)}
+
 /* ---------- piè di pagina */
 .ftr{background:var(--deep);color:#c9d8e2;font-size:15px;padding:48px 0 28px;margin-top:24px}
 .ftr a{color:#fff}
-.ftr-g{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:28px 40px}
+.ftr-g{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:28px 40px}
 @media (max-width:900px){.ftr-g{grid-template-columns:1fr 1fr}.ftr-a{grid-column:1/-1}}
 @media (max-width:520px){.ftr-g{grid-template-columns:1fr}}
 .ftr-logo{display:flex;align-items:center;gap:10px;font:800 20px Archivo,sans-serif;color:#fff;margin-bottom:12px}
@@ -504,7 +522,7 @@ details.more h3,details.more h4{font-size:17px;margin:14px 0 8px}
 @media print{
  :root{color-scheme:light}
  body{font-size:11pt;color:#000;background:#fff}
- .hdr,.toc-w,.ask,.fab,.fab-tip,.hero-cta,.st-nav,.st-hint,.share,.chips,.pn,.ftr-g,.scene,.skip,.fnb,.ing-go,.op2,.come-more{display:none!important}
+ .hdr,.toc-w,.ask,.fab,.fab-tip,.hero-cta,.st-nav,.st-hint,.share,.passa,.chips,.pn,.ftr-g,.scene,.skip,.fnb,.ing-go,.op2,.come-more{display:none!important}
  .phero,.hero,.tile.cd{background:none!important;color:#000!important;padding:12pt 0}
  .phero::before,.phero::after,.hero::after{display:none}
  .phero h1,.hero h1,.phero .sub,.hero .lead,.hero .lead b,.phero .meta,.hero .meta,.tile.cd .big,.tile.cd p,.tile.cd h3{color:#000!important}
