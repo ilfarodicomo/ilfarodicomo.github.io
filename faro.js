@@ -142,7 +142,8 @@ const applyFilter = () => {
 const chips = $('.chips-f');
 if (chips) chips.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; flt = b.dataset.k; $$('button', chips).forEach(x => x.setAttribute('aria-pressed', String(x === b))); applyFilter(); });
 const liN = n => `<li><time datetime="${esc(n.data)}">${esc(fd(n.data))}</time> · ${esc(n.titolo)}${okUrl(n.fonte) ? ` (<a href="${esc(n.fonte)}" rel="noopener">${esc(n.fonte_nome || 'fonte')}</a>)` : ''}</li>`;
-const itN = n => `<article class="it" data-tema="${esc(n.tema || '')}"><p class="it-m"><time datetime="${esc(n.data)}">${esc(fd(n.data))}</time><span class="tg">${esc(TEMI[n.tema] || n.tema || '')}</span></p><h4>${esc(n.titolo)}</h4><p>${esc(n.testo)}</p>${okUrl(n.fonte) ? `<a href="${esc(n.fonte)}" rel="noopener">${esc(n.fonte_nome || 'Fonte')}</a>` : ''}</article>`;
+let AGG = '';
+const itN = n => `<article class="it${n.agg && n.agg === AGG ? ' it-new' : ''}" data-tema="${esc(n.tema || '')}"><p class="it-m">${n.agg && n.agg === AGG ? '<span class="nuovo">Nuovo</span>' : ''}<time datetime="${esc(n.data)}">${esc(fd(n.data))}</time><span class="tg">${esc(TEMI[n.tema] || n.tema || '')}</span></p><h4>${esc(n.titolo)}</h4><p>${esc(n.testo)}</p>${okUrl(n.fonte) ? `<a href="${esc(n.fonte)}" rel="noopener">${esc(n.fonte_nome || 'Fonte')}</a>` : ''}</article>`;
 const week = d => { const l = new Date(d); l.setDate(d.getDate() - (d.getDay() + 6) % 7); const s = new Date(l); s.setDate(l.getDate() + 6);
   const lab = l.getMonth() === s.getMonth() ? `${l.getDate()} al ${s.getDate()} ${MF[s.getMonth()]} ${s.getFullYear()}` : l.getFullYear() === s.getFullYear() ? `${l.getDate()} ${MF[l.getMonth()]} al ${s.getDate()} ${MF[s.getMonth()]} ${s.getFullYear()}` : `${l.getDate()} ${MF[l.getMonth()]} ${l.getFullYear()} al ${s.getDate()} ${MF[s.getMonth()]} ${s.getFullYear()}`;
   return [l.getTime(), 'Settimana dal ' + lab]; };
@@ -168,7 +169,7 @@ if ($('#lastn,.nv,#feed,.cdn,#corsa-svg')) {
     if (Array.isArray(d.corsa) && d.corsa.length && sv) { R = d.corsa.filter(r => r && r.n && r.from); draw(); }
     if (d.aggiornato && Array.isArray(d.novita) && d.aggiornato > (B.dataset.agg || '')) {
       const NV = d.novita.filter(n => n && n.titolo && n.data).sort((a, b) => String(b.data).localeCompare(String(a.data)));
-      renderNovita(NV);
+      AGG = NV.reduce((m, n) => (n.agg || '') > m ? n.agg : m, ''); renderNovita(NV);
       const u = pd(d.aggiornato); if (!isNaN(u)) $$('.upd').forEach(e => { e.textContent = `${u.getDate()} ${MF[u.getMonth()]} ${u.getFullYear()}`; });
     }
   });
@@ -398,7 +399,7 @@ if (storie) {
   let nuove = 0;
   els.forEach(el => {
     const k = el.dataset.nk;
-    if (!prima && set.size && !set.has(k)) {
+    if (!prima && set.size && !set.has(k) && !el.querySelector('.nuovo')) {
       if (el.closest('#lastn')) nuove++;
       const dove = $('h4', el) || el;
       const b = document.createElement('span'); b.className = 'nv-new'; b.textContent = 'nuovo';

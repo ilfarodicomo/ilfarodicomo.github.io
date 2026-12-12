@@ -405,9 +405,31 @@ def c_decisioni(p, a):
     return '<ul class="todo">' + ''.join(f'<li><b>{t["titolo"]}</b>{t["testo"]}</li>' for t in C.cal['decisioni']) + '</ul>'
 
 
+def e_nuova(n):
+    """Notizia dell'ultimo gruppo aggiunto (campo "agg" uguale al più recente): resta in evidenza fino al gruppo successivo."""
+    ult = max((x.get('agg') or '' for x in C.novita), default='')
+    return bool(ult) and n.get('agg') == ult
+
+
+def c_novita_aggiornamento(p, a):
+    """Riquadro in home: le notizie entrate con l'ultimo aggiornamento."""
+    lst = [n for n in C.novita if e_nuova(n)]
+    if not lst:
+        return ''
+    mostra = lst[:6]
+    piu = f': qui le {len(mostra)} più recenti' if len(lst) > len(mostra) else ''
+    return ('<section class="band nvb" id="nuovo" aria-labelledby="nuovo-h"><div class="wrap">'
+            f'<p class="sec-lab">Aggiornamento del {fdl(pd(lst[0]["agg"]))}</p>'
+            f'<h2 id="nuovo-h">Cosa c\'è di nuovo</h2>'
+            f'<p class="nvb-s">{len(lst)} {"notizia entrata" if len(lst) == 1 else "notizie entrate"} con l\'ultimo aggiornamento{piu}. Il Faro si aggiorna il lunedì mattina e il venerdì sera.</p>'
+            f'<div class="feed">{"".join(item_novita(n) for n in mostra)}</div>'
+            '<p class="nvb-l"><a href="/voto/#novita">Tutte le novità, settimana per settimana →</a></p></div></section>')
+
+
 def item_novita(n):
     u = f'<a href="{esc(n["fonte"])}" rel="noopener">{esc(n.get("fonte_nome") or "Fonte")}</a>' if ok_url(n.get('fonte')) else ''
-    return (f'<article class="it" data-nk="{nk(n)}" data-tema="{esc(n.get("tema", ""))}"><p class="it-m"><time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time>'
+    nuovo = '<span class="nuovo">Nuovo</span>' if e_nuova(n) else ''
+    return (f'<article class="it{" it-new" if nuovo else ""}" data-nk="{nk(n)}" data-tema="{esc(n.get("tema", ""))}"><p class="it-m">{nuovo}<time datetime="{esc(n["data"])}">{esc(fd(n["data"]))}</time>'
             f'<span class="tg">{esc(TEMI.get(n.get("tema"), n.get("tema", "")))}</span></p><h4>{esc(n["titolo"])}</h4><p>{esc(n["testo"])}</p>{u}</article>')
 
 
@@ -665,7 +687,7 @@ def c_calendario_ics(p, a):
 
 COMPONENTI = {
     'candidati_breve': c_candidati_breve, 'corsa': c_corsa, 'schede': c_schede, 'centrodestra_nomi': c_centrodestra_nomi,
-    'novita': c_novita, 'matrice': c_matrice, 'edifici': c_edifici, 'imposta_soggiorno': c_imposta,
+    'novita': c_novita, 'novita_aggiornamento': c_novita_aggiornamento, 'matrice': c_matrice, 'edifici': c_edifici, 'imposta_soggiorno': c_imposta,
     'investimenti': c_investimenti, 'spesa_per_area': c_spesa, 'entrate': c_entrate, 'indennita': c_indennita,
     'previsione': c_previsione, 'calendario': c_calendario, 'decisioni': c_decisioni, 'archivio_novita': c_archivio,
     'countdown': c_countdown, 'in_corsa': c_in_corsa, 'ultime_novita': c_ultime, 'prossime_scadenze': c_prossime,
