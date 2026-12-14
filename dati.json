@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-14",
  "data_voto": "",
  "telegram": "",
  "contatto": "",
@@ -45,6 +45,76 @@
  ],
  "novita": [
   {
+   "data": "2026-12-13",
+   "tema": "edifici",
+   "candidato": "cosenza",
+   "titolo": "Azione: in Ticosa fino a 620 alloggi al posto del parcheggio",
+   "testo": "A un incontro del centrosinistra Michele Dolcini (Azione) ha proposto un piano casa: in Ticosa tra 460 e 620 alloggi a canone convenzionato invece dei circa mille posti auto previsti dal Comune. Secondo i suoi dati Como ha perso oltre 3.000 residenti dal 2019.",
+   "fonte": "https://comozero.it/attualita/como-ha-perso-3mila-residenti-come-fossero-spariti-i-paesi-di-blevio-e-brunate-in-ticosa-fino-a-620-alloggi/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-13",
+   "tema": "mobilita",
+   "candidato": "rapinese",
+   "titolo": "Stazione San Giovanni: 2 milioni per rifare il piazzale",
+   "testo": "Il Comune ha messo a bilancio i 650mila euro del bando regionale: il progetto da 2 milioni per piazzale San Gottardo prevede scala mobile e ascensore, una velostazione coperta, nuove pensiline per i bus, corsie per taxi e una zona per la sosta breve.",
+   "fonte": "https://comozero.it/attualita/como-2-milioni-di-euro-per-la-piazza-della-stazione-centrale-bici-pensiline-scale-mobili-cambia-tutto/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-13",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "ZTL, gli Ncc contro il permesso annuale e il bollo da 16 euro",
+   "testo": "L'associazione dei noleggiatori con conducente Ancci contesta le nuove regole del Comune per l'accesso alla ZTL: permesso da rinnovare ogni anno e marca da bollo da 16 euro a ogni rinnovo. Il presidente chiede chiarimenti all'amministrazione.",
+   "fonte": "https://comozero.it/attualita/la-protesta-degli-ncc-con-appello-a-suwarso-per-le-nuove-regole-ztl-cose-inaudite-e-quei-16-euro/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-13",
+   "tema": "turismo",
+   "candidato": "rapinese",
+   "titolo": "Pontili: stop fino a due anni per chi usa i buttadentro",
+   "testo": "Il nuovo regolamento sui pontili, atteso in consiglio comunale, prevede lo stop all'uso dei pontili fino a due anni per gli operatori che si servono dei buttadentro. Lo ha anticipato il sindaco Rapinese sui suoi canali social.",
+   "fonte": "https://www.espansionetv.it/2026/12/13/stretta-sui-buttadentro-a-como-sospeso-lutilizzo-dei-pontili-per-chi-non-rispetta-le-regole/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-13",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Ferrovia Como-Lecco chiusa fino al 2029 per i lavori",
+   "testo": "Dal 13 dicembre la linea Como-Lecco è chiusa per l'elettrificazione di Rfi tra Albate e Molteno: lavori fino all'estate 2029. Al posto dei treni ci sono bus sostitutivi Trenord. Ogni giorno la usano circa 2.000 passeggeri; il comitato dei pendolari critica le soluzioni.",
+   "fonte": "https://www.espansionetv.it/2026/12/13/elettrificazione-della-como-lecco-da-oggi-treni-fermi-fino-al-2029/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-12",
+   "tema": "turismo",
+   "candidato": "rapinese",
+   "titolo": "Tavolini dei locali in centro: nuove regole per 56 attività",
+   "testo": "Con una delibera del 10 dicembre la giunta ha fissato gli spazi per i tavolini in città murata, centro storico e Lungo Lario Trieste: 42 attività su 2.690 mq e 14 su 933 mq. Obiettivi indicati: decoro, visuale sui monumenti, passaggio pedonale. In alcune piazze gli spazi si riducono.",
+   "fonte": "https://comozero.it/attualita/como-scatta-il-riordino-dei-tavolini-dei-locali-coinvolte-56-attivita-attenzione-a-decoro-e-edifici-monumentali/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-12",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Fontana di Villa Geno: lascito di 100mila euro al Comune",
+   "testo": "Il Comune ha accettato il lascito di un cittadino morto nel 2024: 100mila euro vincolati alla riqualificazione della fontana luminosa di Villa Geno, oggi spenta in attesa di manutenzione. La somma entra nel bilancio 2026-2028.",
+   "fonte": "https://www.espansionetv.it/2026/12/12/fontana-di-villa-geno-comasco-lascia-al-comune-100mila-euro-per-sistemarla/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-14"
+  },
+  {
    "data": "2026-12-12",
    "tema": "edifici",
    "candidato": "",
@@ -53,6 +123,26 @@
    "fonte": "https://comozero.it/attualita/caso-luna-park-a-lazzago-stiano-sereni-i-residenti-noi-quellarea-non-labbiamo-mai-chiesta-e-non-la-accetteremo-mai/",
    "fonte_nome": "ComoZero",
    "agg": "2026-12-12"
+  },
+  {
+   "data": "2026-12-11",
+   "tema": "conti",
+   "candidato": "",
+   "titolo": "Oltre 4 milioni per antincendio e manutenzione in 4 asili",
+   "testo": "Il Comune ha stanziato oltre 4 milioni per adeguamento antincendio e manutenzione dei nidi e della materna di via Zezio, via Giussani, via Segantini e via di Lora. Approvati i documenti di indirizzo: i cantieri sono previsti tra novembre e dicembre 2027.",
+   "fonte": "https://www.espansionetv.it/2026/12/11/manutenzione-e-prevenzione-incendi-in-4-asili-di-como-oltre-4-milioni-per-i-lavori-ma-cantieri-tra-un-anno/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-14"
+  },
+  {
+   "data": "2026-12-11",
+   "tema": "cultura",
+   "candidato": "",
+   "titolo": "Bicentenario di Volta: 500mila euro dalla Regione",
+   "testo": "Regione Lombardia dà 500mila euro al Comitato nazionale per il Bicentenario della morte di Alessandro Volta, nel 2027. Il contributo sosterrà interventi a Como, Brunate, Pavia e Milano. La presentazione è prevista il 14 dicembre a Palazzo Lombardia.",
+   "fonte": "https://www.espansionetv.it/2026/12/11/bicentenario-della-morte-di-volta-dalla-regione-500mila-euro-per-valorizzare-leredita-dello-scienziato/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-14"
   },
   {
    "data": "2026-12-11",
