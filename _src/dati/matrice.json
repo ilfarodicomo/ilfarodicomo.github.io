@@ -49,8 +49,11 @@
    "candidato": "Cecconi",
    "celle": [
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "g",
+     "testo": "Bus gratis per under 30 e over 65; traffico e sosta rinviati",
+     "fonti": [
+      "insemacomo.it/programma"
+     ]
     },
     {
      "tipo": "a",
@@ -58,31 +61,30 @@
     },
     {
      "tipo": "c",
-     "testo": "Tutele per chi lavora nel turismo",
+     "testo": "Salario minimo negli appalti, contratto territoriale",
      "fonti": [
-      "debutta-la-lista-civica"
+      "insemacomo.it/programma"
      ]
     },
     {
      "tipo": "g",
-     "testo": "Censimento e patti, ma su aree quasi tutte private",
+     "testo": "Piscine e bocciofila; aree dismesse rinviate",
      "fonti": [
-      "debutta-la-lista-civica",
-      "mappa-aree-dismesse"
-     ]
-    },
-    {
-     "tipo": "g",
-     "testo": "Riaprire impianti e musei sottoutilizzati",
-     "fonti": [
-      "debutta-la-lista-civica"
+      "insemacomo.it/programma"
      ]
     },
     {
      "tipo": "c",
-     "testo": "Edilizia pubblica e aiuti all'acquisto, senza cifre",
+     "testo": "Riaprire via del Dos e Muggiò",
      "fonti": [
-      "debutta-la-lista-civica"
+      "insemacomo.it/programma"
+     ]
+    },
+    {
+     "tipo": "c",
+     "testo": "Recupero sfitti, fondi di garanzia, \"modello Vienna\"",
+     "fonti": [
+      "insemacomo.it/programma"
      ]
     }
    ]

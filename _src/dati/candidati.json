@@ -52,13 +52,13 @@
    "stato": "ufficiale",
    "area": "Civica Inséma",
    "chi": "32 anni, ricercatore in filosofia all'USI di Lugano.",
-   "programma": "Tre pilastri (casa, lavoro, servizi); programma con costi promesso entro dicembre.",
-   "pro": "Mette al centro casa e lavoro povero.",
-   "contro": "Diverse proposte esistono già o non sono di competenza del Comune.",
+   "programma": "Programma online dall'11 dicembre 2026: casa, servizi, lavoro, energia. Mobilità e sicurezza ancora assenti.",
+   "pro": "Indica come finanziare ogni capitolo; al centro casa, servizi e lavoro povero.",
+   "contro": "Costi di bus gratis e nidi sottostimati; quasi tutto pesa sull'avanzo di bilancio.",
    "scheda": {
     "nome": "Alessandro Cecconi",
     "etichetta": "Civica Inséma",
-    "sintesi": "Programma centrato su casa e lavoro; diverse proposte esistono già o non sono di competenza del Comune.",
+    "sintesi": "Programma online dall'11 dicembre, con le coperture per capitolo. Bus gratis e nidi costano più di quanto indicato; quasi tutto pesa sull'avanzo di bilancio.",
     "dati": [
      {
       "voce": "Chi è",
@@ -69,11 +69,11 @@
       "testo": "Cofondatrice Ilaria Grignoli, 30 anni, economia dei beni culturali a Ca' Foscari. Lista nata in meno di un mese; gli altri componenti non sono ancora candidati."
      },
      {
-      "voce": "Finanziamento",
-      "testo": "Non dichiarato. Nessun sito ufficiale trovato."
+      "voce": "Programma e campagna",
+      "testo": "Programma su insemacomo.it dall'11 dicembre 2026, dichiarato \"bozza in continuo aggiornamento\". Finanziamento della campagna non dichiarato. [[insemacomo.it/programma]]"
      }
     ],
-    "titolo_proposte": "Le proposte, una per una",
+    "titolo_proposte": "Le proposte principali del programma",
     "colonne": [
      "Proposta",
      "Fattibilità",
@@ -81,61 +81,79 @@
     ],
     "proposte": [
      {
-      "testo": "Più edilizia residenziale pubblica",
-      "livello": "lo",
-      "giudizio": "bassa",
-      "perche": "Il Comune ha già 254 case popolari sfitte su 686 affidate ad ALER: prima di costruire va recuperato il patrimonio vuoto. Nessuna cifra indicata."
-     },
-     {
-      "testo": "Aiuti all'acquisto per redditi medio-bassi",
-      "livello": "lo",
-      "giudizio": "bassa",
-      "perche": "È spesa corrente nuova senza copertura indicata; con prezzi a 3.300 €/m² un contributo comunale sposta poco."
-     },
-     {
-      "testo": "Tutele contrattuali obbligatorie per ottenere concessioni comunali",
-      "livello": "lo",
-      "giudizio": "bassa",
-      "perche": "Negli appalti il contratto collettivo è già obbligatorio per legge (codice del 2023). Imporlo a bar e hotel per un dehors esce dalle competenze del Comune e rischia l'annullamento al TAR."
-     },
-     {
-      "testo": "Tavolo permanente con sindacati e associazioni",
+      "testo": "Censire e sistemare le case comunali sfitte nei primi 100 giorni",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "Costa poco, ma da solo non cambia salari e contratti."
+      "perche": "È patrimonio del Comune e la manutenzione straordinaria si può pagare con l'avanzo. Gli sfitti sono 254 su 686 alloggi affidati ad ALER; nel 2026 ne sono assegnabili solo 13. I lavori richiedono più di 100 giorni. [[como-il-comune-trasferisce-686|PIANO-ANNUALE-2026]]"
      },
      {
-      "testo": "Censimento degli immobili sfitti e dismessi",
-      "livello": "hi",
-      "giudizio": "alta",
-      "perche": "Esiste già dal 2021 (48 aree): va aggiornato, non rifatto."
-     },
-     {
-      "testo": "Restituire le 32 aree dismesse con patti di collaborazione",
-      "livello": "lo",
-      "giudizio": "bassa",
-      "perche": "Quasi tutte le 32 aree sono private, mentre i patti funzionano sui beni pubblici. Il regolamento comunale del 2023 vale solo per gli enti del terzo settore."
-     },
-     {
-      "testo": "Riaprire i nidi in gestione comunale",
-      "livello": "lo",
-      "giudizio": "bassa",
-      "perche": "Contratti in corso da rispettare e, secondo il Comune, un costo per bambino quasi doppio (16.786 € contro 8.341 €)."
-     },
-     {
-      "testo": "Riaprire piscine e impianti chiusi",
+      "testo": "Casa pubblica aperta anche al ceto medio, sul \"modello Vienna\"",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Muggiò è fermo dal 2013 sotto due giunte: servono decine di milioni e uffici capaci di gestire il cantiere."
+      "perche": "Vienna si regge su fondi e leggi nazionali che in Italia non ci sono, e l'edilizia pubblica in Lombardia è materia regionale. Il Comune può però usare aree proprie, edilizia convenzionata e quote nel PGT: fattibile in piccolo, non replicabile."
      },
      {
-      "testo": "\"Como seconda in Lombardia per affitti, ultima per stipendio mediano\"",
-      "livello": "na",
-      "giudizio": "n.v.",
-      "perche": "Dato senza fonte. I frontalieri pagano le tasse in Svizzera e abbassano le statistiche sui redditi."
+      "testo": "Fondi di garanzia comunali per gli affitti e per i giovani",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Strumento già usato da Milano e Torino; la dotazione iniziale può venire dall'avanzo come spesa una tantum. Cifra non indicata."
+     },
+     {
+      "testo": "Nidi con retta ridotta, fino alla gratuità per i redditi più bassi",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Con ISEE fino a 20.000 € la retta è già azzerata da bonus INPS e Nidi Gratis Plus regionale. Allargare gli sconti ha un costo per il Comune: il \"costo netto pressoché zero\" del programma non è dimostrato. [[servizi/Nidi-gratis]]"
+     },
+     {
+      "testo": "Bus gratis per due anni ai residenti under 30 e over 65 (4,5–5 mln)",
+      "livello": "lo",
+      "giudizio": "bassa",
+      "perche": "Gli aventi diritto sono circa 43.000 e l'abbonamento urbano annuale costa 313–341 €: a prezzo pieno servirebbero oltre 13 mln l'anno. La cifra indicata copre circa un avente diritto su sei. Le tariffe le fissa l'Agenzia TPL. [[popolazione-eta-sesso-stato-civile-2025|ASF_Carta_Mobilita]]"
+     },
+     {
+      "testo": "Riaprire la piscina di via del Dos e piscina e palazzetto di Muggiò",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Via del Dos ha già un progetto esecutivo da 566 mila € (marzo 2026), lavori non partiti. Muggiò è fermo dal 2013 e vale decine di milioni: due progetti tramontati, nuovo avviso fino a 25 mln. [[piscina-di-via-del-dos|muggio-nuovo-bando]]"
+     },
+     {
+      "testo": "Fermare la demolizione della bocciofila e farne un centro intergenerazionale",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Il programma non dice quale; l'unica con demolizione decisa è quella di via Balestra (2024), ancora in piedi. Fermarla dipende dal Comune, ma l'edificio è senza certificazioni e il recupero non ha un costo indicato. [[bocciofila-sacrificata]]"
+     },
+     {
+      "testo": "Orti urbani: primo bando entro un anno",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Si può fare, ma non sarebbe il primo: il bando del 2019 offrì 142 orti e ne assegnò 58. [[lorto-in-citta]]"
+     },
+     {
+      "testo": "Salario minimo negli appalti comunali, come Firenze, Genova e Napoli",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Quelle città lo applicano a 9 €/ora e nessuna delibera è stata annullata; la legittimità resta discussa perché il codice degli appalti rimanda ai contratti nazionali. [[i-comuni-col-salario-minimo]]"
+     },
+     {
+      "testo": "Tavolo per un contratto territoriale del turismo e un fondo per gli stagionali",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Costa poco, ma il contratto e il fondo li firmano associazioni e sindacati: il Comune può solo promuoverli. Il \"-35%\" sui redditi del turismo è un dato nazionale Istat. [[CST_2023]]"
+     },
+     {
+      "testo": "Comunità energetica cittadina (3 MW) e gruppo d'acquisto per luce e gas",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Como non risulta tra gli enti della comunità energetica provinciale; l'incentivo tariffario vale ovunque, il contributo PNRR solo sotto i 50.000 abitanti. Il risparmio di 80–150 € a famiglia è un massimo, non una media. Il Comune è socio di Acinque (9,6%), con cui il programma vuole trattare: possibile conflitto. [[cerprovinciacomo|Ricognizione-partecipazioni]]"
+     },
+     {
+      "testo": "Hub con le università su agritech e riciclo tessile (2030–2031)",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Gli attori locali ci sono (Centro Tessile Serico, Insubria); i fondi europei indicati sono a bando e i tempi vanno oltre il mandato."
      }
     ],
-    "conclusione": "Mette al centro casa, salari bassi nel turismo e una città che fatica a trattenere chi ci vive. Delle proposte presentate alcune esistono già, altre non sono di competenza del Comune e nessuna ha ancora una cifra: il programma con i costi è promesso entro dicembre. Sul traffico, il primo problema indicato dai comaschi, non si è ancora espresso."
+    "conclusione": "Il programma, pubblicato l'11 dicembre, è il primo a indicare come finanziare ogni capitolo, ma quasi tutto è affidato all'avanzo di bilancio. L'avanzo libero del rendiconto 2025 è di 39 mln (più 17 destinati agli investimenti) e per legge può pagare investimenti e spese una tantum, non costi che si ripetono come gestione di piscine, personale o rette. Il programma non fa la somma dei costi. Alcuni numeri non tornano: i 254 sfitti attribuiti a una delibera del 2023 che parla di \"circa un terzo\", la stima dei bus gratis, il costo dei nidi. Mobilità, sicurezza e aree dismesse, dicono loro stessi, devono ancora arrivare. [[Relazione-al-rendiconto-2025|insemacomo.it/programma]]"
    }
   },
   {
