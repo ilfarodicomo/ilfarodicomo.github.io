@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-18",
  "data_voto": "",
  "telegram": "",
  "contatto": "",
@@ -44,6 +44,106 @@
   }
  ],
  "novita": [
+  {
+   "data": "2026-12-18",
+   "tema": "centrodestra",
+   "candidato": "centrodestra",
+   "titolo": "Lega: Fermi e Locatelli nomi forti, ma si decide con gli alleati",
+   "testo": "Il segretario regionale della Lega, Massimiliano Romeo, indica per Como l'assessore regionale Alessandro Fermi e la ministra Alessandra Locatelli, se disponibile. Nessuna candidatura è ufficiale: secondo Romeo la scelta dipende da chi esprimerà il candidato a Milano.",
+   "fonte": "https://www.espansionetv.it/2026/12/18/elezioni-comunali-2027-romeo-lega-a-como-nomi-forti-come-fermi-e-locatelli-ma-lavoriamo-con-gli-alleati/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-17",
+   "tema": "centrodestra",
+   "candidato": "centrodestra",
+   "titolo": "Centrodestra, crescono le quotazioni di Enrico Gelpi",
+   "testo": "Secondo EspansioneTv il presidente dell'Automobile Club Como, senza tessere di partito, potrebbe mettere d'accordo la coalizione. Forza Italia ha aperto a un civico, FdI avrebbe accettato di discutere il nome, la Lega non si è espressa. Nessuna decisione ufficiale.",
+   "fonte": "https://www.espansionetv.it/2026/12/17/elezioni-como-2027/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-17",
+   "tema": "turismo",
+   "candidato": "rapinese",
+   "titolo": "Pontili, approvato il regolamento: stop di due anni ai trasgressori",
+   "testo": "Il consiglio comunale ha approvato con 18 sì, 7 no e 2 astenuti il regolamento dei pontili: chi viola il divieto di procacciare clienti in strada perde per due anni l'uso dei pontili, anche per violazioni passate. L'opposizione critica retroattività e assenza di gradualità. In vigore tra 15 giorni.",
+   "fonte": "https://www.espansionetv.it/2026/12/17/como-nuove-regole-per-i-pontili-in-vigore-tra-15-giorni-300mila-euro-di-lavori-per-quello-di-villa-margherita/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-17",
+   "tema": "turismo",
+   "candidato": "",
+   "titolo": "Viale Geno, 300mila euro per un nuovo pontile dei taxi boat",
+   "testo": "Csu ha stanziato 300mila euro per rifare il pontile di viale Geno, aperto a settembre al posto di quello di Sant'Agostino e contestato per la sicurezza. La scelta nasce dal tavolo con Prefettura e Questura. Il sindaco ha detto di non ritenere necessaria la spesa. Manca il via libera della Provincia.",
+   "fonte": "https://comozero.it/attualita/como-alla-fine-il-pontile-in-viale-geno-era-davvero-rischioso-300mila-euro-per-una-nuova-struttura/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-17",
+   "tema": "conti",
+   "candidato": "rapinese",
+   "titolo": "Approvati Dup e bilancio triennale, no all'emendamento sullo sport",
+   "testo": "Il consiglio comunale ha approvato Dup e bilancio triennale. Respinto l'emendamento del PD per dare contributi anche alle società sportive che non partecipano agli eventi del Comune. Il sindaco Rapinese ha difeso la scelta: secondo lui nessuna società è fallita senza i contributi a pioggia.",
+   "fonte": "https://comozero.it/politica/rapinese-i-contributi-alle-societa-sportive-non-servono-ce-solo-un-esponente-di-fdi-che-sobilla-per-fini-politici/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-17",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Funicolare Como-Brunate ferma dall'11 gennaio al 28 febbraio",
+   "testo": "La funicolare si ferma per la sostituzione dei quadri elettrici e per completare le barriere paramassi lungo la linea. Il servizio riprende lunedì 1 marzo. Durante lo stop ci saranno bus navetta, con orari ancora da comunicare.",
+   "fonte": "https://www.espansionetv.it/2026/12/17/funicolare-como-brunate-stop-di-quasi-2-mesi-da-lunedi-11-gennaio-a-domenica-28-febbraio/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-16",
+   "tema": "centrodestra",
+   "candidato": "centrodestra",
+   "titolo": "Noi Moderati sostiene ufficialmente Gioacchino Favara",
+   "testo": "Noi Moderati propone al tavolo del centrodestra Gioacchino Favara, presidente dello Yacht Club e promotore di Progetto Como. Favara si dice pronto a fare un passo indietro se la coalizione sceglierà un altro nome. FdI sostiene Molinari; l'annuncio prima di Natale appare lontano.",
+   "fonte": "https://www.espansionetv.it/2026/12/16/elezioni-como-2027-caos-nel-centrodestra-noi-moderati-ufficializza-il-sostegno-a-favara/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-16",
+   "tema": "candidati",
+   "candidato": "cecconi",
+   "titolo": "Inséma porta nei quartieri gli incontri sul bilancio comunale",
+   "testo": "La lista Inséma organizza incontri pubblici per imparare a leggere il bilancio del Comune e raccogliere proposte: dopo Rebbio il 9 dicembre, il 17 a Como Borghi con il candidato Alessandro Cecconi. In un'intervista Cecconi ha detto che Inséma punta a correre da sola.",
+   "fonte": "https://comozero.it/politica/elezioni-la-lista-insema-invita-tutti-in-particolare-il-quartiere-parola-ai-residenti-e-impariamo-a-leggere-il-bilancio-della-citta/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Ticosa, dubbi in consiglio sui costi della bonifica",
+   "testo": "Il consigliere Vittorio Nessi (Svolta Civica) ha citato una nota della società che verifica i costi per il Comune: la bonifica della cella 3 potrebbe essere sovrastimata, con effetti anche sulla quota pubblica. Cifre da accertare. L.opera complessiva vale 36 milioni, 17 a carico del Comune.",
+   "fonte": "https://www.espansionetv.it/2026/12/15/ticosa-giallo-sui-costi-di-bonifica-prime-indiscrezioni-sulla-verifica-svolta-dalla-societa-di-controllo/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "mobilita",
+   "candidato": "rapinese",
+   "titolo": "Como Agent: 2,3 milioni dal Ministero per traffico e sosta",
+   "testo": "Il Comune ha impegnato i primi 230mila euro del progetto Como Agent, finanziato interamente dal Ministero dell'Ambiente con 2,3 milioni. Prevede sette azioni su semafori, varchi ZTL, parcheggi, pensiline e biglietti digitali. Si parte dalla progettazione esecutiva.",
+   "fonte": "https://comozero.it/attualita/lintelligenza-artificiale-per-traffico-semafori-parcheggi-e-ztl-di-como-al-comune-23-milioni-da-roma/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-18"
+  },
   {
    "data": "2026-12-13",
    "tema": "edifici",
