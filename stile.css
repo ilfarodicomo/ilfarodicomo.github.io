@@ -936,3 +936,10 @@ html:not(.js) .ics{display:none}
  .tk-g,.gv,.mp-g{display:block}
  .mp-c,.tk-s,.gv-s{break-inside:avoid-page}
 }
+.lead-s{max-width:62ch;color:var(--mut);margin:.2em 0 1.2em}
+.dieci{list-style:none;counter-reset:d;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:0 0 1.2em;padding:0}
+.dieci li{counter-increment:d;display:grid;grid-template-columns:2em 1fr;align-items:baseline;gap:4px 10px;padding:14px 0;border-top:1px solid var(--rule)}
+.dieci li::before{content:counter(d);font:700 14px Archivo,sans-serif;color:var(--mut)}
+.dieci b{font:800 clamp(24px,2.6vw,32px)/1.05 Archivo,sans-serif;color:var(--lake);letter-spacing:-.02em;white-space:nowrap}
+.dieci span{grid-column:2;font-size:15px;line-height:1.45}
+@media (max-width:760px){.dieci{grid-template-columns:1fr}}

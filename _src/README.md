@@ -21,3 +21,5 @@ Marcatori nei testi e nei dati:
 4. Commit di sorgenti e file generati insieme.
 
 Opzioni: `--oggi AAAA-MM-GG` simula la data di generazione (utile per provare il divieto sui sondaggi), `--out CARTELLA` scrive altrove.
+
+Altre immagini: `python3 _src/fine2026_img.py` genera `immagini/como-fine-2026.png` (sezione "Como a fine 2026 in 10 numeri" in home, dati in `dati/fine2026.json`).

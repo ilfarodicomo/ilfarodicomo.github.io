@@ -119,6 +119,7 @@ def carica(oggi):
     C.cand = dati('candidati.json')
     C.matrice = dati('matrice.json')
     C.cal = dati('calendario.json')
+    C.fine2026 = dati('fine2026.json')
     C.edifici = dati('edifici.json')
     C.conti = dati('conti.json')
     C.fonti = dati('fonti.json')
@@ -538,7 +539,17 @@ def c_aggiornato(p, a):
 
 
 def c_condividi(p, a):
-    return condividi(p, a.get('id', ''), a.get('titolo', p.get('h1', '')))
+    extra = ''
+    img = a.get('immagine', '')
+    if img and os.path.exists(os.path.join(ROOT, img)):
+        extra = f'<a class="img" href="/{esc(img)}" download="{esc(os.path.basename(img))}">{ICONE["img"]}<span>Immagine da girare</span></a>'
+    return condividi(p, a.get('id', ''), a.get('titolo', p.get('h1', '')), extra)
+
+
+def c_dieci_numeri(p, a):
+    d = C.fine2026
+    li = ''.join(f'<li><b>{esc(x["n"])}</b><span>{esc(x["t"])} [[{x["f"]}]]</span></li>' for x in d['numeri'])
+    return f'<ol class="dieci">{li}</ol>'
 
 
 def c_glossario(p, a):
@@ -692,7 +703,7 @@ COMPONENTI = {
     'previsione': c_previsione, 'calendario': c_calendario, 'decisioni': c_decisioni, 'archivio_novita': c_archivio,
     'countdown': c_countdown, 'in_corsa': c_in_corsa, 'ultime_novita': c_ultime, 'prossime_scadenze': c_prossime,
     'sondaggi': c_sondaggi, 'pollnote': c_pollnote, 'ingressi': c_ingressi, 'scena': c_scena, 'aggiornato': c_aggiornato,
-    'condividi': c_condividi, 'glossario': c_glossario, 'fonti_complete': c_fonti_complete,
+    'condividi': c_condividi, 'dieci_numeri': c_dieci_numeri, 'glossario': c_glossario, 'fonti_complete': c_fonti_complete,
     'mappa_edifici': c_mappa_edifici, 'confronto': c_confronto, 'calendario_ics': c_calendario_ics,
 }
 
