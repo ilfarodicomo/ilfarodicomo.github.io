@@ -5,25 +5,29 @@
    "nome": "Luigi Bottone",
    "stato": "annunciato",
    "area": "Lista di centro",
-   "chi": "Ex consigliere comunale, uscito da Forza Italia.",
-   "programma": "Programma presentato a marzo 2026: parcheggi meno cari, sicurezza, periferie.",
-   "pro": "Conosce il consiglio comunale.",
-   "contro": "Pochi sostegni; potrebbe confluire nel centrodestra.",
+   "chi": "52 anni, funzionario pubblico, ex consigliere comunale di Como.",
+   "programma": "Programma sintetico sul sito ufficiale: periferie, sosta, sicurezza, lago, eventi, servizi.",
+   "pro": "Copre sei aree, con un'attenzione costante alle periferie.",
+   "contro": "Nella sintesi mancano costi e coperture; la versione completa non risultava scaricabile al 27 dicembre.",
    "scheda": {
     "nome": "Luigi Bottone",
     "etichetta": "Lista di centro",
-    "sintesi": "Lista di centro, programma su parcheggi e sicurezza senza dettagli.",
+    "sintesi": "Programma in sei aree, con le periferie al centro. Nella versione sintetica non ci sono costi né coperture.",
     "dati": [
      {
       "voce": "Chi è",
-      "testo": "Ex consigliere comunale, uscito da Forza Italia. Candidato da febbraio 2026, aperto a un candidato unico del centrodestra. [[luigi-bottone]]"
+      "testo": "Nato a Como nel 1974, ex consigliere comunale. Laurea in Scienze politiche; nel suo profilo indica incarichi da funzionario all'Agenzia delle Dogane, alla Provincia di Como e al Comune di Mozzate. Candidato da febbraio 2026 con l'Associazione dei Democristiani di Centro. [[spunta-un-nuovo-volto|Bottone-Sindaco-Como|bottonesindacocomo.it/candidato-sindaco]]"
      },
      {
       "voce": "Squadra",
-      "testo": "Nota solo un'insegnante della scuola Corridoni."
+      "testo": "Nomi annunciati finora: Romina Errico Rotellio, docente alla Corridoni ed ex assessore a Maslianico, Andrea Giordano, Francesca Moro, che lavora nella sanità, e Christina Solleder. [[nomi-candidati-sindaco-bottone|bottone-attacca-i-partiti]]"
+     },
+     {
+      "voce": "Programma e campagna",
+      "testo": "Sul sito ufficiale c'è la versione sintetica, 8 pagine, diffusa da settembre 2026: è quella usata qui. La versione completa, di quasi 40 pagine secondo il candidato, al 27 dicembre 2026 non risultava scaricabile dal sito: la aggiungeremo appena disponibile. [[bottonesindacocomo.it/programma-sintetico]]"
      }
     ],
-    "titolo_proposte": "Le proposte",
+    "titolo_proposte": "Le proposte principali del programma",
     "colonne": [
      "Proposta",
      "Fattibilità",
@@ -31,19 +35,73 @@
     ],
     "proposte": [
      {
-      "testo": "Parcheggi meno cari per i residenti",
+      "testo": "Stop alla tariffa Vulcano, agevolazioni per residenti, più posti auto",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Si può fare rivedendo le tariffe, ma riduce le entrate della sosta, che vanno compensate."
+      "perche": "Le tariffe le decide il Comune. Riduce però le entrate della sosta: quanto, e come compensarle, non è indicato. [[bottonesindacocomo.it/programma-sintetico|tariffa-vulcano]]"
      },
      {
-      "testo": "Più sicurezza e attenzione alle periferie",
-      "livello": "na",
-      "giudizio": "n.v.",
-      "perche": "Programma presentato a marzo 2026 senza dettagli disponibili."
+      "testo": "Assessorato per le Periferie, confronto con i quartieri ogni sei mesi",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Le deleghe degli assessori le assegna il sindaco. Risorse per i quartieri non indicate. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Consulta popolare: i cittadini si esprimono online con SPID o CIE",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Il Comune può istituirla con un proprio regolamento; le decisioni restano a giunta e consiglio. Costo del portale non indicato. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Polizia di Quartiere e controlli mirati, anche di sera e di notte",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Servono agenti: il concorso 2026 per 3 posti si è chiuso senza idonei. [[bottonesindacocomo.it/programma-sintetico|aspiranti-vigili]]"
+     },
+     {
+      "testo": "Bici libere in centro nei feriali, a mano nelle ore affollate e nei festivi",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Le regole di circolazione in centro le decide il Comune; servono nuova ordinanza e nuovi cartelli. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Rivedere l'ultima delibera su ZTL e area pedonale",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "È competenza del Comune. Quali vie cambierebbero non è indicato nella sintesi. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Imposta di soggiorno per la pulizia della città e per ridurre il peso della TARI",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "La legge permette di usare il gettito anche per i rifiuti, ma così si tolgono risorse ad altre voci. Importi non indicati. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Lungolago senza nuove barriere, scalinate sicure, studio di un porto-marina",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "I fondi per i parapetti definitivi li ha accantonati la Regione, quindi serve un accordo; per il porto si parla di uno studio. [[bottonesindacocomo.it/programma-sintetico|parapetti-semplici]]"
+     },
+     {
+      "testo": "Suolo pubblico gratuito in periferia per eventi e manifestazioni",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Il canone lo decide il Comune; il minore incasso non è indicato. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Palestre scolastiche aperte allo sport, sostegno alle associazioni",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Per le scuole comunali decide il Comune con gli istituti; quelle superiori dipendono dalla Provincia. Risorse non indicate. [[bottonesindacocomo.it/programma-sintetico]]"
+     },
+     {
+      "testo": "Ponte Chiasso: studio di un centro per anziani e disabili con poliambulatori",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Il Comune può fare lo studio e mettere gli spazi; gli ambulatori dipendono dalla sanità regionale. Costi non indicati. [[bottonesindacocomo.it/programma-sintetico]]"
      }
     ],
-    "conclusione": "Per ora senza alleanze dichiarate; si è detto aperto a un candidato unico del centrodestra, quindi potrebbe non arrivare alla scheda."
+    "conclusione": "Il programma tocca anche commercio, barriere architettoniche, manutenzione delle strade, piazza Cavour e piazza Perretta, bagni pubblici e recupero di immobili inutilizzati: qui ci sono le proposte principali, il testo è nella fonte. Le versioni di aprile e maggio 2026 contenevano misure che nella sintesi attuale non compaiono, come la sosta gratuita dalle 19 alle 8 e i 60 km/h in via Napoleona. A febbraio si è detto pronto a un passo indietro per un nome condiviso del centrodestra; a novembre ha previsto, in tono provocatorio, un ballottaggio con Rapinese. [[bottonesindacocomo.it/programma-sintetico|DZCE0L5j32v|spunta-un-nuovo-volto|bottone-attacca-i-partiti]]"
    }
   },
   {
@@ -52,17 +110,17 @@
    "stato": "ufficiale",
    "area": "Civica Inséma",
    "chi": "32 anni, ricercatore in filosofia all'USI di Lugano.",
-   "programma": "Programma online dall'11 dicembre 2026: casa, servizi, lavoro, energia. Mobilità e sicurezza ancora assenti.",
-   "pro": "Indica come finanziare ogni capitolo; al centro casa, servizi e lavoro povero.",
-   "contro": "Costi di bus gratis e nidi sottostimati; quasi tutto pesa sull'avanzo di bilancio.",
+   "programma": "Programma online: casa, servizi, lavoro, energia. Traffico, sosta e sicurezza rinviati a una fase successiva.",
+   "pro": "Indica una copertura per ogni capitolo; al centro casa, servizi e lavoro.",
+   "contro": "Stima dei bus gratis lontana dal prezzo pieno degli abbonamenti; costo dei nidi non documentato.",
    "scheda": {
     "nome": "Alessandro Cecconi",
     "etichetta": "Civica Inséma",
-    "sintesi": "Programma online dall'11 dicembre, con le coperture per capitolo. Bus gratis e nidi costano più di quanto indicato; quasi tutto pesa sull'avanzo di bilancio.",
+    "sintesi": "Una copertura per ogni capitolo, in gran parte l'avanzo di bilancio. Costo dei nidi non documentato.",
     "dati": [
      {
       "voce": "Chi è",
-      "testo": "32 anni, nato a Cantù. Dottorato in Filosofia a Ginevra, ricercatore all'USI di Lugano. Nessuna esperienza politica o amministrativa. [[debutta-la-lista-civica]]"
+      "testo": "32 anni, nato a Cantù. Dottorato in Filosofia a Ginevra, ricercatore all'USI di Lugano. [[debutta-la-lista-civica]]"
      },
      {
       "voce": "Squadra",
@@ -70,7 +128,7 @@
      },
      {
       "voce": "Programma e campagna",
-      "testo": "Programma su insemacomo.it dall'11 dicembre 2026, dichiarato \"bozza in continuo aggiornamento\". Finanziamento della campagna non dichiarato. [[insemacomo.it/programma]]"
+      "testo": "Programma su insemacomo.it, presentato come \"solo una bozza, in continua fase di aggiornamento\". Raccolta donazioni non ancora aperta; la lista promette di renderle tutte pubbliche. [[insemacomo.it/programma]]"
      }
     ],
     "titolo_proposte": "Le proposte principali del programma",
@@ -84,7 +142,7 @@
       "testo": "Censire e sistemare le case comunali sfitte nei primi 100 giorni",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "È patrimonio del Comune e la manutenzione straordinaria si può pagare con l'avanzo. Gli sfitti sono 254 su 686 alloggi affidati ad ALER; nel 2026 ne sono assegnabili solo 13. I lavori richiedono più di 100 giorni. [[como-il-comune-trasferisce-686|PIANO-ANNUALE-2026]]"
+      "perche": "È patrimonio del Comune e la manutenzione straordinaria si può pagare con l'avanzo. EspansioneTv riporta 254 alloggi sfitti sui 686 affidati ad ALER. Il piano 2026 ne indica 13 assegnabili; i lavori richiedono più di 100 giorni. [[como-il-comune-trasferisce-686|PIANO-ANNUALE-2026]]"
      },
      {
       "testo": "Casa pubblica aperta anche al ceto medio, sul \"modello Vienna\"",
@@ -96,7 +154,7 @@
       "testo": "Fondi di garanzia comunali per gli affitti e per i giovani",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "Strumento già usato da Milano e Torino; la dotazione iniziale può venire dall'avanzo come spesa una tantum. Cifra non indicata."
+      "perche": "Il Comune può istituirli e la dotazione iniziale può venire dall'avanzo, come spesa una tantum. Il programma non indica la cifra. [[insemacomo.it/programma]]"
      },
      {
       "testo": "Nidi con retta ridotta, fino alla gratuità per i redditi più bassi",
@@ -108,13 +166,13 @@
       "testo": "Bus gratis per due anni ai residenti under 30 e over 65 (4,5–5 mln)",
       "livello": "lo",
       "giudizio": "bassa",
-      "perche": "Gli aventi diritto sono circa 43.000 e l'abbonamento urbano annuale costa 313–341 €: a prezzo pieno servirebbero oltre 13 mln l'anno. La cifra indicata copre circa un avente diritto su sei. Le tariffe le fissa l'Agenzia TPL. [[popolazione-eta-sesso-stato-civile-2025|ASF_Carta_Mobilita]]"
+      "perche": "Gli aventi diritto sono circa 43.000 e l'abbonamento urbano annuale costa 313–341 €: a prezzo pieno servirebbero oltre 13 mln l'anno. Il programma stima il costo sulla convenzione con l'Agenzia TPL, che fissa le tariffe, senza mostrare il calcolo. [[popolazione-eta-sesso-stato-civile-2025|ASF_Carta_Mobilita]]"
      },
      {
       "testo": "Riaprire la piscina di via del Dos e piscina e palazzetto di Muggiò",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Via del Dos ha già un progetto esecutivo da 566 mila € (marzo 2026), lavori non partiti. Muggiò è fermo dal 2013 e vale decine di milioni: due progetti tramontati, nuovo avviso fino a 25 mln. [[piscina-di-via-del-dos|muggio-nuovo-bando]]"
+      "perche": "Via del Dos ha già un progetto esecutivo da 566 mila € (marzo 2026), lavori non partiti. A Muggiò il palazzetto è fermo dal 2013 e la piscina è chiusa dal 2019; nuovo avviso con contributo pubblico fino a 25 mln. [[piscina-di-via-del-dos|muggio-nuovo-bando]]"
      },
      {
       "testo": "Fermare la demolizione della bocciofila e farne un centro intergenerazionale",
@@ -132,19 +190,19 @@
       "testo": "Salario minimo negli appalti comunali, come Firenze, Genova e Napoli",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Quelle città lo applicano a 9 €/ora e nessuna delibera è stata annullata; la legittimità resta discussa perché il codice degli appalti rimanda ai contratti nazionali. [[i-comuni-col-salario-minimo]]"
+      "perche": "Quelle città lo applicano a 9 €/ora. Nel 2026 la Corte costituzionale ha però bocciato una norma simile della Regione Toscana: per i Comuni la legittimità resta discussa. [[i-comuni-col-salario-minimo|corte-costituzionale-illegittimo]]"
      },
      {
       "testo": "Tavolo per un contratto territoriale del turismo e un fondo per gli stagionali",
-      "livello": "hi",
-      "giudizio": "alta",
-      "perche": "Costa poco, ma il contratto e il fondo li firmano associazioni e sindacati: il Comune può solo promuoverli. Il \"-35%\" sui redditi del turismo è un dato nazionale Istat. [[CST_2023]]"
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Costa poco, ma il contratto e il fondo li firmano associazioni e sindacati: il Comune può solo promuoverli. [[insemacomo.it/programma]]"
      },
      {
       "testo": "Comunità energetica cittadina (3 MW) e gruppo d'acquisto per luce e gas",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Como non risulta tra gli enti della comunità energetica provinciale; l'incentivo tariffario vale ovunque, il contributo PNRR solo sotto i 50.000 abitanti. Il risparmio di 80–150 € a famiglia è un massimo, non una media. Il Comune è socio di Acinque (9,6%), con cui il programma vuole trattare: possibile conflitto. [[cerprovinciacomo|Ricognizione-partecipazioni]]"
+      "perche": "Il Comune può promuoverla. Il contributo PNRR era riservato ai comuni sotto i 50.000 abitanti; l'incentivo tariffario vale ovunque. Il risparmio di 80–150 € a famiglia è una stima della lista. [[cerprovinciacomo|insemacomo.it/programma]]"
      },
      {
       "testo": "Hub con le università su agritech e riciclo tessile (2030–2031)",
@@ -153,7 +211,7 @@
       "perche": "Gli attori locali ci sono (Centro Tessile Serico, Insubria); i fondi europei indicati sono a bando e i tempi vanno oltre il mandato."
      }
     ],
-    "conclusione": "Il programma, pubblicato l'11 dicembre, è il primo a indicare come finanziare ogni capitolo, ma quasi tutto è affidato all'avanzo di bilancio. L'avanzo libero del rendiconto 2025 è di 39 mln (più 17 destinati agli investimenti) e per legge può pagare investimenti e spese una tantum, non costi che si ripetono come gestione di piscine, personale o rette. Il programma non fa la somma dei costi. Alcuni numeri non tornano: i 254 sfitti attribuiti a una delibera del 2023 che parla di \"circa un terzo\", la stima dei bus gratis, il costo dei nidi. Mobilità, sicurezza e aree dismesse, dicono loro stessi, devono ancora arrivare. [[Relazione-al-rendiconto-2025|insemacomo.it/programma]]"
+    "conclusione": "Il programma indica una copertura per ogni capitolo, in gran parte l'avanzo di bilancio. L'avanzo libero del rendiconto 2025 è di 39 mln (più 17 destinati agli investimenti) e per legge può pagare investimenti e spese una tantum, non costi che si ripetono come gestione di piscine, personale o rette. Il programma non fa la somma dei costi. La lista rinvia a una fase successiva traffico, sosta, sicurezza e aree dismesse. [[Relazione-al-rendiconto-2025|insemacomo.it/programma]]"
    }
   },
   {
@@ -163,12 +221,12 @@
    "area": "Civica Como, E' tutti noi",
    "chi": "57 anni, ex manager Pfizer e Novartis, a Como dal 2013.",
    "programma": "Programma completo online, oltre 100 proposte.",
-   "pro": "Proposte puntuali, molte sul turismo.",
-   "contro": "Quasi nessun costo indicato; squadra non ancora nota.",
+   "pro": "Proposte puntuali, molte su turismo e servizi ai residenti.",
+   "contro": "Costi e tempi quasi mai indicati; squadra pubblicata solo in parte.",
    "scheda": {
     "nome": "Adam Christopher Clark",
     "etichetta": "Civica Como, E' tutti noi",
-    "sintesi": "Il programma con più proposte finora (oltre 100), quasi mai con costi e tempi.",
+    "sintesi": "Oltre 100 proposte, quasi mai con costi e tempi.",
     "dati": [
      {
       "voce": "Chi è",
@@ -176,7 +234,11 @@
      },
      {
       "voce": "Squadra",
-      "testo": "Nessun nome pubblicato; cerca 32 candidati consiglieri. Campagna autofinanziata."
+      "testo": "32 posti in lista: sul sito alcuni profili sono senza nome. [[adamsindacocomo]]"
+     },
+     {
+      "voce": "Programma e campagna",
+      "testo": "Programma su adamsindacocomo.it. Campagna autofinanziata; dichiara di non accettare donazioni. [[adamsindacocomo]]"
      }
     ],
     "titolo_proposte": "Le proposte principali del programma",
@@ -190,58 +252,70 @@
       "testo": "Ticket d'ingresso per i pullman turistici",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "Competenza del Comune; oggi si paga solo la sosta."
+      "perche": "Il Comune può introdurlo; oggi i pullman pagano la sosta. [[adamsindacocomo|vieta-i-buttadentro]]"
      },
      {
       "testo": "Più notti tassate e lotta all'evasione dell'imposta di soggiorno",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "In parte già fatto: la giunta ha portato le notti da 4 a 7; la lotta all'evasione resta da organizzare."
+      "perche": "Il Consiglio ha già approvato il passaggio da 4 a 7 notti, dal 1° marzo 2027; il regolamento prevede anche controlli e sanzioni. [[imposta-soggiorno-como-nuovo-regolamento]]"
      },
      {
       "testo": "Far rispettare il limite di 25 persone per gruppo",
       "livello": "md",
       "giudizio": "media",
-      "perche": "La regola esiste dal 2025; servono vigili, e il concorso 2026 non ha trovato idonei."
+      "perche": "La regola esiste dal 2025; servono agenti. Nel primo semestre 2026 ne sono entrati 25; il concorso per altri 3 posti si è chiuso senza idonei. [[vieta-i-buttadentro|157-anni|aspiranti-vigili]]"
      },
      {
       "testo": "Primo PUMS di Como, BiciPlan, navette per stadio e centro",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "Piani dovuti e finanziabili; le navette costano in spesa corrente."
+      "perche": "Il Comune può adottarli; sotto i 100.000 abitanti il PUMS non risulta obbligatorio. Le navette pesano sulla spesa corrente. [[adamsindacocomo]]"
      },
      {
       "testo": "Sconti per i residenti su sosta, bus, battelli e treni",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Sosta e impianti sì; battelli e treni dipendono da Navigazione Laghi, Trenord e Regione."
+      "perche": "Su sosta e impianti decide il Comune; battelli e treni dipendono da Navigazione Laghi, Trenord e Regione. [[adamsindacocomo]]"
      },
      {
       "testo": "Centralino per gli anziani aperto tutta la settimana, URP nei quartieri",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "Costi contenuti, ma con meno personale di prima."
+      "perche": "Il Comune può organizzarli con costi contenuti; serve personale dedicato. [[adamsindacocomo]]"
      },
      {
-      "testo": "Ticosa parcheggio in ghiaia, Politeama museo della seta",
+      "testo": "Ticosa: bonifica e parcheggio in ghiaia; Politeama: più usi possibili",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Soluzioni tampone o legate a fondi UE incerti; il Politeama è all'asta."
+      "perche": "Il parcheggio in ghiaia richiede prima la bonifica. Per il Politeama ipotizza centro commerciale, albergo o musei con fondi UE; oggi è all'asta. [[adamsindacocomo|politeama-di-como-terza-asta]]"
      },
      {
       "testo": "Malpensa Express diretto da Como",
       "livello": "lo",
       "giudizio": "bassa",
-      "perche": "Decidono Regione, Trenord e RFI."
+      "perche": "Decidono Regione, Trenord e RFI. [[adamsindacocomo]]"
      },
      {
-      "testo": "Nuovi musei, Palio del Baradello",
+      "testo": "Più pattuglie a piedi o in bici, luci e videosorveglianza",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Decide il Comune, ma servono agenti: il concorso 2026 per 3 posti si è chiuso senza idonei. [[adamsindacocomo|aspiranti-vigili]]"
+     },
+     {
+      "testo": "Nuovi musei con fondi europei",
       "livello": "lo",
       "giudizio": "bassa",
-      "perche": "Fondi europei senza importi né tempi, con i musei esistenti ancora chiusi."
+      "perche": "Importi e tempi non indicati; Museo archeologico e Museo storico sono ancora chiusi. [[adamsindacocomo|musei-cittadini-chiusi]]"
+     },
+     {
+      "testo": "Palio del Baradello",
+      "livello": "md",
+      "giudizio": "media",
+      "perche": "Il Comune può promuoverlo; costi e organizzatori non indicati. [[adamsindacocomo]]"
      }
     ],
-    "conclusione": "Finora è il programma con più proposte (oltre 100), ma quasi mai con costi e tempi. Una parte delle proposte sul turismo la giunta l'ha già attuata; molte altre richiedono personale che il Comune oggi non ha."
+    "conclusione": "Oltre 100 proposte, quasi mai con costi e tempi. Il passaggio a 7 notti tassate è già stato approvato dal Consiglio comunale; altre proposte dipendono da personale o da enti diversi dal Comune. [[adamsindacocomo|imposta-soggiorno-como-nuovo-regolamento]]"
    }
   },
   {
@@ -250,13 +324,13 @@
    "stato": "ufficiale",
    "area": "Centrosinistra, 8 sigle",
    "chi": "70 anni, architetto, ex dirigente dell'Urbanistica di Comune e Provincia.",
-   "programma": "Programma in costruzione; posizioni precise su stadio e mobilità.",
-   "pro": "Competenza tecnica sui grandi dossier urbanistici.",
-   "contro": "Otto sigle da tenere insieme; programma non ancora scritto.",
+   "programma": "Programma di coalizione in preparazione; primi impegni su scuole e giovani.",
+   "pro": "Esperienza tecnica nell'urbanistica di Comune e Provincia.",
+   "contro": "Programma di coalizione non ancora pubblicato; costi non indicati.",
    "scheda": {
     "nome": "Giuseppe \"Beppe\" Cosenza",
     "etichetta": "Centrosinistra · 8 sigle",
-    "sintesi": "Idee urbanistiche precise su stadio e mobilità, programma ancora da scrivere.",
+    "sintesi": "Posizioni su stadio e mobilità, primi impegni su scuole e giovani; programma di coalizione in preparazione.",
     "dati": [
      {
       "voce": "Chi è",
@@ -268,14 +342,10 @@
      },
      {
       "voce": "Squadra",
-      "testo": "PD, AVS, M5S, Azione, Italia Viva, PSI, Civitas, Svolta Civica. Nessun nome di squadra ancora."
-     },
-     {
-      "voce": "Da sapere",
-      "testo": "Nel 2016 figurava tra gli indagati, come dirigente, nell'inchiesta sulle paratie. Non risulta tra gli imputati del processo, chiuso in Cassazione nel 2024 con l'assoluzione di tutti perché il fatto non sussiste. [[fatto-non-sussiste]]"
+      "testo": "PD, AVS, M5S, Azione, Italia Viva, PSI, Civitas, Svolta Civica. Nessun nome di squadra; ha promesso un assessore giovane. [[sala-piena-per-il-candidato]]"
      }
     ],
-    "titolo_proposte": "Le posizioni espresse dal 2021 a oggi",
+    "titolo_proposte": "Le posizioni espresse dal 2024 a oggi",
     "colonne": [
      "Proposta",
      "Fattibilità",
@@ -283,31 +353,43 @@
     ],
     "proposte": [
      {
-      "testo": "Stadio dov'è, no a una concessione di 99 anni, piano economico che separi lo stadio dal commerciale",
+      "testo": "Revoca del piano scuole: Corridoni aperta, niente autosilo",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Il piano è un atto del Comune e una nuova giunta può revocarlo. Il 23 febbraio 2027 il Consiglio di Stato decide nel merito. [[corridoni-di-como-il-23-febbraio]]"
+     },
+     {
+      "testo": "Consulta 16–34 anni e un assessore giovane con un budget",
+      "livello": "hi",
+      "giudizio": "alta",
+      "perche": "Nomine e consulte dipendono da sindaco e Consiglio comunale; importo non indicato. [[sala-piena-per-il-candidato]]"
+     },
+     {
+      "testo": "Stadio dov'è, separando lo stadio dal commerciale; critica i 99 anni",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Il club ha già ridotto il commerciale e chiede 80 anni: resta un margine di trattativa, non un ribaltamento."
+      "perche": "Riguarda il progetto precedente: il nuovo riduce il commerciale e chiede 80 anni. Cosenza lo giudica più adeguato; la trattativa spetta al Comune. [[nuovo-stadio-a-como-si|sala-piena-per-il-candidato|concessione-di-80-anni]]"
      },
      {
       "testo": "Autosilo all'ex Stecav invece che al Pulesin e alla Corridoni",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Area più vicina allo stadio; il progetto di parcheggio lì è stato sospeso nel 2024, va capito perché."
+      "perche": "Area vicina allo stadio; il progetto di parcheggio lì è sospeso dal 2024. [[zona-stadio-il-pd|parlava-di-1000]]"
      },
      {
-      "testo": "Città libera dalle auto, viale Lecco e viale Varese senza traffico, più autosili (2025)",
+      "testo": "Viale Lecco e viale Varese senza auto, più autosili (2025)",
       "livello": "md",
       "giudizio": "media",
-      "perche": "Pedonalizzare è competenza del Comune; senza parcheggi di attestamento e un PUMS rischia di spostare le code."
+      "perche": "Pedonalizzare è competenza del Comune; servono parcheggi alternativi e uno studio degli effetti sul traffico. [[via-i-posti-blu]]"
      },
      {
-      "testo": "Zona stadio: ZTL, promenade in viale Puecher, niente grande distribuzione (2024)",
+      "testo": "Zona stadio: ZTL e promenade in viale Puecher (documento PD, 2024)",
       "livello": "hi",
       "giudizio": "alta",
-      "perche": "Scelte urbanistiche e di traffico di competenza del Comune."
+      "perche": "Scelte urbanistiche e di traffico di competenza del Comune. Il documento è del PD. [[zona-stadio-il-pd]]"
      }
     ],
-    "conclusione": "Ha posizioni urbanistiche precise, espresse tra il 2021 e il 2026 da dirigente e da cittadino; il programma della coalizione non è ancora scritto. Dal 2012 al 2017 ha diretto l'Urbanistica del Comune con la giunta Lucini."
+    "conclusione": "Ha espresso posizioni su stadio e mobilità e, il 19 dicembre 2026, i primi impegni su scuole e giovani. Il programma della coalizione è in preparazione. Dal 2012 al 2017 ha diretto l'Urbanistica del Comune con la giunta Lucini. [[sala-piena-per-il-candidato]]"
    }
   },
   {
@@ -317,12 +399,12 @@
    "area": "Sindaco uscente, civica",
    "chi": "50 anni, agente immobiliare, sindaco dal 2022.",
    "programma": "Nessun programma 2027: promette di completare gli iter avviati.",
-   "pro": "Conti in ordine: debito quasi azzerato, fornitori pagati in anticipo.",
-   "contro": "Grandi opere senza cantiere<span data-sondaggio>; 78% di giudizi negativi (Piepoli)</span>.",
+   "pro": "Debito del Comune quasi azzerato; Irpef comunale scesa dallo 0,80% allo 0,70%.",
+   "contro": "Ticosa e Muggiò senza cantiere; Museo archeologico e Museo storico ancora chiusi.",
    "scheda": {
     "nome": "Alessandro Rapinese",
     "etichetta": "Sindaco uscente · civica",
-    "sintesi": "Promesse del 2022: realizzate quelle che dipendevano da un atto, ferme quelle che richiedono un cantiere.",
+    "sintesi": "Per il sindaco uscente confrontiamo 10 promesse del 2022 con gli atti; per gli altri candidati stimiamo la fattibilità delle proposte.",
     "dati": [
      {
       "voce": "Chi è",
@@ -330,7 +412,7 @@
      },
      {
       "voce": "Come ha vinto",
-      "testo": "2022, solo con la sua lista: 27,3% al primo turno, 55% al ballottaggio contro Barbara Minghetti, con un'affluenza del 44%. [[wikipedia]]"
+      "testo": "2022, solo con la sua lista: 27,3% al primo turno, 55% al ballottaggio contro Barbara Minghetti. Affluenza 44,3% al primo turno, circa 36% al ballottaggio. [[wikipedia|affluenza-ballottaggio]]"
      },
      {
       "voce": "Squadra",
@@ -338,7 +420,11 @@
      },
      {
       "voce": "Consenso",
-      "testo": "Nel 2022 il 27,3% al primo turno e il 55% al ballottaggio.<span data-sondaggio> Piepoli, maggio 2026: 22% di giudizi positivi; il 18% ritiene probabile la sua rielezione. Lui ricorda che nel 2022 lo stesso istituto gli dava il 22% e prese il 27%. [[sondaggio-piepoli]]</span>"
+      "testo": "Nel 2022 il 27,3% al primo turno e il 55% al ballottaggio.<span data-sondaggio> Piepoli, maggio 2026: 22% di giudizi positivi. LAB21, novembre 2026: gradimento al 51,5%. Sono rilevazioni con metodi diversi. Il sindaco ricorda che nel 2022 Piepoli gli dava il 22% e prese il 27%. [[sondaggio-piepoli|indice-di-gradimento]]</span>"
+     },
+     {
+      "voce": "Cosa rivendica",
+      "testo": "Sul suo sito elenca oltre 150 interventi della giunta: è la sua versione, consultabile per intero. [[cosahafattorapinese]]"
      }
     ],
     "titolo_proposte": "Le promesse del 2022, oggi",
@@ -349,67 +435,67 @@
     ],
     "proposte": [
      {
-      "testo": "Almeno 1.000 posti auto per residenti (Ticosa, ex Stecav, Tavernola, Muggiò)",
-      "livello": "lo",
-      "giudizio": "ferma",
-      "perche": "Nessun posto nuovo; progetto all'ex Stecav sospeso, San Giovanni chiuso per ricorsi. Il sindaco: \"iter avviato, promessa mantenuta\"."
+      "testo": "Avviare in 100 giorni l'iter per almeno 1.000 posti auto",
+      "livello": "md",
+      "giudizio": "in parte",
+      "perche": "Il sindaco dice l'iter avviato e la promessa mantenuta. Ticosa senza cantiere, ex Stecav sospeso; a San Giovanni accordo per 295 posti, apertura da fissare. [[parlava-di-1000|parcheggio-san-giovanni-pronti]]"
      },
      {
       "testo": "Ticosa: parcheggio con fotovoltaico",
       "livello": "md",
       "giudizio": "avviata",
-      "perche": "Partenariato con Acinque; costo circa 36 mln, nessun cantiere."
+      "perche": "Partenariato con Acinque; costo circa 36 mln, nessun cantiere. [[vola-a-36]]"
      },
      {
       "testo": "Muggiò: quartiere dello sport",
       "livello": "lo",
       "giudizio": "ferma",
-      "perche": "Due progetti tramontati in quattro anni; nuovo avviso fino a 25 mln."
+      "perche": "Un progetto revocato nel 2023 e una proposta privata respinta nel 2026; nuovo avviso fino a 25 mln. [[muggio-nuovo-bando|bocciata-proposta-privati]]"
      },
      {
       "testo": "Stadio: concessione più tutelante per il Comune",
       "livello": "md",
       "giudizio": "avviata",
-      "perche": "Canone raddoppiato nel 2024; il nuovo stadio resta da decidere."
+      "perche": "Dal 2024 nuova concessione fino al 2032, con canone di 205.910 € l'anno; il nuovo stadio resta da decidere. [[fino-al-2032]]"
      },
      {
       "testo": "Vigile di quartiere",
-      "livello": "lo",
-      "giudizio": "non fatta",
-      "perche": "Organico in calo; il concorso 2026 per 3 posti si è chiuso senza idonei."
+      "livello": "na",
+      "giudizio": "non confermata",
+      "perche": "Assunti 2 ufficiali e 25 agenti nel primo semestre 2026; concorso per altri 3 posti senza idonei. Non abbiamo trovato conferma del servizio settimanale nei quartieri. [[157-anni|aspiranti-vigili]]"
      },
      {
       "testo": "Macchina comunale più snella",
       "livello": "hi",
       "giudizio": "fatta",
-      "perche": "Da 703 a 644 dipendenti; fornitori pagati in anticipo. Ma solo il 27% degli investimenti 2024 e il 18% di quelli 2025 è stato impegnato."
+      "perche": "Da 699 dipendenti (2022) a 644 (maggio 2025). [[DUP-2026]]"
      },
      {
-      "testo": "Meno tasse",
-      "livello": "md",
-      "giudizio": "in parte",
-      "perche": "Irpef dallo 0,80% allo 0,70%; Tari in aumento nel 2025, sosta più cara."
+      "testo": "Meno tasse: addizionale Irpef giù di 0,1 punti",
+      "livello": "hi",
+      "giudizio": "fatta",
+      "perche": "Dallo 0,80% (2022) allo 0,70% (2025). A parte, sono aumentate le tariffe della sosta ed è stata tolta un'esenzione Tari. [[addizionale-comunale-irpef-2026|rincari-dei-parcheggi|tari-2025]]"
      },
      {
       "testo": "Nidi con il \"modello Bologna\"",
       "livello": "hi",
       "giudizio": "fatta",
-      "perche": "Aperti a terzo settore e privati, chiuso il Magnolia."
+      "perche": "Gestione aperta a terzo settore e privati; chiuso il nido Magnolia. [[nidi-comunali-apertura|asilo-magnolia]]"
      },
      {
       "testo": "ZTL in Borgovico e centro",
-      "livello": "lo",
-      "giudizio": "non fatta",
-      "perche": "Dipendeva dai parcheggi, che non ci sono."
+      "livello": "na",
+      "giudizio": "non confermata",
+      "perche": "Il programma la legava ai nuovi parcheggi. Non abbiamo trovato un atto che la estenda a Borgovico. [[programma-elettorale-rapinese]]"
      },
      {
       "testo": "Strade e marciapiedi",
       "livello": "md",
       "giudizio": "avviata",
-      "perche": "4 mln nel 2023, 5,8 mln nel 2024: ordinaria amministrazione."
+      "perche": "Stanziati 4 mln nel 2023 e 5,8 mln nel 2024. [[stanziati-4-milioni|maxi-piano-asfalti]]"
      }
     ],
-    "conclusione": "Il bilancio completo del mandato è nella sezione dedicata più in alto. Per il secondo mandato non c'è ancora un programma: promette di completare gli iter avviati."
+    "conclusione": "Il quadro completo è nel <a href=\"/conti/#bilancio\">bilancio di mandato</a>. Per il secondo mandato non risulta ancora un programma pubblicato: il sindaco promette di completare gli iter avviati."
    }
   },
   {
@@ -417,36 +503,36 @@
    "nome": "Centrodestra",
    "stato": "in attesa",
    "area": "FdI, Lega, FI, Noi Moderati",
-   "chi": "Candidato atteso tra fine dicembre e gennaio.",
-   "programma": "Nomi in campo: Molinari, Gelpi, Tambini, Favara.",
-   "pro": "Ha governato Como dal 2017 al 2022 (giunta Landriscina)<span data-sondaggio>; prima coalizione nei sondaggi (35%)</span>.",
-   "contro": "Divisi sul nome a pochi mesi dal voto."
+   "chi": "Candidato non ancora scelto; Forza Italia punta a gennaio.",
+   "programma": "Nomi citati dalla stampa: Favara, Gelpi, Molinari, Tambini; la Lega indica Fermi e Locatelli.",
+   "pro": "Ha governato Como dal 2017 al 2022 (giunta Landriscina).",
+   "contro": "Candidato e programma non ancora annunciati."
   }
  ],
  "centrodestra_nomi": [
   {
    "nome": "Stefano Molinari",
-   "testo": "FdI, presidente provinciale, ex assessore comunale a viabilità e trasporti. Il candidato del partito, ma FI è tiepida. [[3-nomi-al-tavolo|progetto-como]]"
+   "testo": "FdI, presidente provinciale, ex assessore comunale a viabilità e trasporti. È il nome sostenuto dal suo partito. [[3-nomi-al-tavolo|progetto-como]]"
   },
   {
    "nome": "Enrico Gelpi",
-   "testo": "Presidente di ACI Como, passato nell'ala moderata del Pdl, oggi senza tessera. Gradito a parte di FI. [[progetto-como]]"
+   "testo": "Presidente di ACI Como, in passato nel Pdl, oggi senza tessera. A dicembre la stampa lo indica in crescita. [[progetto-como|forza-italia-diviso]]"
   },
   {
    "nome": "Patrizio Tambini",
-   "testo": "Proposto dall'area di Comunione e Liberazione dentro Forza Italia; a inizio dicembre la candidatura si raffredda. [[candidatura-di-tambini|almeno-otto-candidati]]"
+   "testo": "Proposto dall'area di Comunione e Liberazione dentro Forza Italia; a inizio dicembre la candidatura si raffredda. [[candidatura-di-tambini|almeno-otto-candidati-per-una]]"
   },
   {
    "nome": "Gioacchino Favara",
-   "testo": "Presidente dello Yacht Club, ex consigliere ed ex sindacalista UIL, guida \"Progetto Como\". Gradito a Noi Moderati. [[3-nomi-al-tavolo|progetto-como]]"
+   "testo": "Presidente dello Yacht Club, ex consigliere ed ex sindacalista UIL, guida \"Progetto Como\". Proposto ufficialmente da Noi Moderati il 16 dicembre. [[noi-moderati-ufficializza|progetto-como]]"
   },
   {
    "nome": "Nomi della Lega",
-   "testo": "Locatelli, Fermi e Negretti i più votati alle primarie interne di luglio; a ottobre la stampa ipotizzava la ministra Locatelli o l'assessore regionale Fermi. [[primarie-lega|elezioni-comunali-2027-ku8xu4ai]]"
+   "testo": "A dicembre il segretario regionale Romeo ha citato l'assessore regionale Alessandro Fermi e la ministra Alessandra Locatelli; nessuna candidatura ufficiale. [[romeo-lega-a-como]]"
   },
   {
    "nome": "Teresa Minniti",
-   "testo": "Civica, vicepresidente di Nova Como (presidente Vincenzo Falanga). Più probabile in lista che come candidata sindaca. [[nova-como-falanga]]"
+   "testo": "Civica, vicepresidente di Nova Como (presidente Vincenzo Falanga). [[nova-como-falanga]]"
   }
  ]
 }

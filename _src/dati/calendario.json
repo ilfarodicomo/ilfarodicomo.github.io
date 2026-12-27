@@ -3,7 +3,7 @@
   {
    "data": "2026-12-31",
    "quando": "31 dicembre",
-   "testo": "Scade la convenzione del Comune con il Teatro Sociale."
+   "testo": "Scade la convenzione del Comune con il Teatro Sociale. [[teatro-sociale-rinnovata]]"
   },
   {
    "data": "2027-01-01",
@@ -13,12 +13,17 @@
   {
    "data": "2027-01-31",
    "quando": "Gennaio",
-   "testo": "Atteso il candidato del centrodestra."
+   "testo": "Forza Italia indica gennaio per la scelta del candidato del centrodestra. [[forza-italia-diviso]]"
+  },
+  {
+   "data": "2027-02-23",
+   "quando": "23 febbraio",
+   "testo": "Udienza del Consiglio di Stato sulla chiusura della scuola Corridoni. [[corridoni-di-como-il-23-febbraio]]"
   },
   {
    "data": "2027-03-01",
    "quando": "1 marzo",
-   "testo": "Entra in vigore la nuova imposta di soggiorno su 7 notti."
+   "testo": "Entra in vigore la nuova imposta di soggiorno, fino a 7 notti. [[imposta-soggiorno-como-nuovo-regolamento]]"
   },
   {
    "data": "2027-03-20",
@@ -35,47 +40,47 @@
  "decisioni": [
   {
    "titolo": "Stadio",
-   "testo": "Dichiarare o no il pubblico interesse, decidere durata della concessione (80 anni) e parcheggi."
+   "testo": "Dichiarare o no il pubblico interesse, decidere durata della concessione e parcheggi. [[concessione-di-80-anni]]"
   },
   {
    "titolo": "Scuola Corridoni",
-   "testo": "Demolire per l'autosilo o tenerla: la chiusura è sospesa dal Consiglio di Stato."
+   "testo": "Demolirla per l'autosilo o tenerla: la chiusura è sospesa, udienza di merito il 23 febbraio 2027. [[corridoni-di-como-il-23-febbraio]]"
   },
   {
    "titolo": "Ticosa",
-   "testo": "Firmare o rivedere il partenariato con Acinque, salito a circa 36 milioni, e chiudere la bonifica."
+   "testo": "Firmare o rivedere il partenariato con Acinque, salito a circa 36 milioni, e chiudere la bonifica. [[vola-a-36]]"
   },
   {
    "titolo": "Muggiò",
-   "testo": "Trovare un privato con il nuovo avviso fino a 25 milioni, dopo due progetti falliti."
+   "testo": "Trovare un privato con il nuovo avviso, contributo pubblico fino a 25 milioni. [[muggio-nuovo-bando]]"
   },
   {
    "titolo": "Parcheggio San Giovanni",
-   "testo": "Aprire i 396 posti già pronti, bloccati dai ricorsi."
+   "testo": "Fissare l'apertura dei 295 posti pronti e realizzare gli altri 180 previsti dall'accordo. [[parcheggio-san-giovanni-pronti]]"
   },
   {
    "titolo": "Politeama",
-   "testo": "Terza asta attesa entro fine 2026, senza più vincoli d'uso, dopo due aste deserte."
+   "testo": "Terza asta pubblicata, base 4.393.000 €, dopo due aste deserte. [[politeama-di-como-terza-asta]]"
   },
   {
    "titolo": "Lungolago",
-   "testo": "Parapetti definitivi (1,7 milioni dalla Regione) e passaggio delle paratie al Comune."
+   "testo": "Parapetti definitivi (1,7 milioni dalla Regione) e passaggio delle paratie al Comune. [[parapetti-semplici]]"
   },
   {
    "titolo": "Traffico",
-   "testo": "Adottare il primo piano della mobilità sostenibile (PUMS), mai fatto."
+   "testo": "Decidere se adottare un piano della mobilità sostenibile (PUMS); l'ultimo piano del traffico è del 2022. [[PGTU]]"
   },
   {
    "titolo": "Musei civici",
-   "testo": "Riaprire Museo archeologico e Museo storico, chiusi dal 2023."
+   "testo": "Riaprire Museo archeologico e Museo storico, ancora chiusi per lavori. [[musei-cittadini-chiusi|museo-giovio-resta-chiuso]]"
   },
   {
    "titolo": "Case popolari",
-   "testo": "Recuperare i 254 alloggi comunali sfitti affidati ad ALER."
+   "testo": "Recuperare i 254 alloggi comunali sfitti affidati ad ALER. [[como-il-comune-trasferisce-686]]"
   },
   {
    "titolo": "Teatro Sociale",
-   "testo": "Rinnovare la convenzione in scadenza a fine 2026."
+   "testo": "Rinnovare la convenzione in scadenza a fine 2026. [[teatro-sociale-rinnovata]]"
   }
  ]
 }

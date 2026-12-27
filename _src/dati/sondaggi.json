@@ -1,7 +1,7 @@
 {
  "nota_legge": "Dal quindicesimo giorno prima del voto la legge vieta di pubblicare sondaggi (L. 28/2000, art. 8): li abbiamo tolti da tutto il sito.",
  "in_breve": [
-  "<b>Due rilevazioni, due quadri diversi sul sindaco.</b> Per Piepoli (maggio 2026) il 78% dà un giudizio negativo su Rapinese e il 68% vuole cambiare amministrazione. Per LAB21 (per Affaritaliani, 1–12 novembre 2026, 600 interviste per città) il gradimento è al 51,5%, 62° su 83 sindaci. [[sondaggio-piepoli|il-sondaggio-etv|indice-di-gradimento]]",
+  "<b>Due rilevazioni, due quadri diversi sul sindaco.</b> Per Piepoli (maggio 2026) il 78% dà un giudizio negativo su Rapinese e il 68% vuole cambiare amministrazione. Per LAB21 (per Affaritaliani, 1–12 novembre 2026, 600 interviste per città) il gradimento è al 51,5%. [[sondaggio-piepoli|il-sondaggio-etv|indice-di-gradimento]]",
   "<b>Il primo problema è il traffico.</b> Lo indica il 60%, seguito da viabilità e parcheggi; lo stadio il 7%. [[sondaggio-piepoli]]"
  ],
  "rilevazioni": [
@@ -62,7 +62,7 @@
     ],
     [
      "Risultato",
-     "gradimento del sindaco 51,5%, 62° su 83 sindaci"
+     "gradimento del sindaco 51,5%"
     ]
    ],
    "fonti": "[[indice-di-gradimento]]"
@@ -95,7 +95,7 @@
   {
    "id": "coalizioni",
    "titolo": "Coalizione preferita",
-   "nota": "Stesso sondaggio. Per partito: FdI 27%, PD 22%, Lega 10%, FI 9%, AVS 8,5%, M5S 7%.",
+   "nota": "Stesso sondaggio. Se si votasse per le politiche: FdI 27%, PD 22%, Lega 10%, FI 9%, AVS 8,5%, M5S 7%.",
    "righe": [
     {
      "voce": "Centrodestra",

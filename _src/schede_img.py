@@ -19,6 +19,7 @@ OUT = os.path.join(ROOT, 'candidati', 'schede')
 CHROME = os.environ.get('CHROME', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
 MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto',
         'settembre', 'ottobre', 'novembre', 'dicembre']
+SOLO = sys.argv[1:]  # es. python3 _src/schede_img.py bottone: rigenera solo quella scheda
 COLORI = {'hi': ('#2f7d5b', '#fff'), 'md': ('#f2c46d', '#0f3b57'), 'lo': ('#c9544a', '#fff'), 'na': ('#4d6b7f', '#e6edf1')}
 
 CSS = '''*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1350px}
@@ -54,6 +55,8 @@ def testo(s):
 def scheda_html(c, s, n, tot, data):
     prop = s['proposte']
     fs, pad = (28, 14) if len(prop) <= 5 else (24, 10) if len(prop) <= 8 else (22, 8)
+    # con molte proposte il nome va su una riga sola, altrimenti il fondo viene tagliato
+    nome = esc(s['nome']) if len(prop) > 10 else esc(s['nome']).replace(' ', '<br>', 1)
     righe = ''.join(
         f'<li style="font-size:{fs}px;padding:{pad}px 0"><span>{esc(testo(p["testo"]))}</span>'
         f'<span class="b" style="background:{COLORI[p["livello"]][0]};color:{COLORI[p["livello"]][1]}">{esc(p["giudizio"])}</span></li>'
@@ -63,7 +66,7 @@ def scheda_html(c, s, n, tot, data):
     faro = 'file://' + os.path.join(ROOT, 'favicon.svg')
     return (f'<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="{fonts}"><style>{CSS}</style></head><body>'
             f'<div class="top"><img src="{faro}" alt="">Il Faro di Como<span class="d">Como 2027 · scheda {n} di {tot} · {data}</span></div>'
-            f'<p class="k">Candidato sindaco</p><h1>{esc(s["nome"]).replace(" ", "<br>", 1)}</h1>'
+            f'<p class="k">Candidato sindaco</p><h1>{nome}</h1>'
             f'<p class="area">{esc(testo(c["area"]))}</p><p class="chi">{esc(testo(c["chi"]))}</p>'
             f'<p class="lab">{esc(lab)}</p><ul>{righe}</ul>'
             f'<p class="sint"><b>In sintesi:</b> {esc(testo(s["sintesi"]))}</p>'
@@ -81,6 +84,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         for n, c in enumerate(cand, 1):
+            if SOLO and c['id'] not in SOLO:
+                continue
             src = os.path.join(tmp, c['id'] + '.html')
             with open(src, 'w', encoding='utf-8') as f:
                 f.write(scheda_html(c, c['scheda'], n, len(cand), data))

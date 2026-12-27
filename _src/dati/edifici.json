@@ -11,7 +11,7 @@
    "nome": "Ex Ticosa",
    "proprieta": "Comune",
    "fermo_da": "Oltre 40 anni",
-   "situazione": "Parcheggio con fotovoltaico in partenariato con Acinque: presentato a 27 mln, ora circa 36 (quote indicate: circa 17 pubblici e 18 Acinque). Concessione di 32 anni e mezzo, circa 1.000 posti a 2,50 €/ora. Bonifica stimata in circa 11 mln, in verifica. Pubblico interesse non ancora dichiarato. [[vola-a-36|ticosa-aumento-tariffe|piovono-critiche]]",
+   "situazione": "Parcheggio con fotovoltaico in partenariato con Acinque: da 26 mln nella prima proposta a circa 36 (quote indicate: circa 17 pubblici e 18 Acinque). Concessione di 32 anni e mezzo, circa 1.000 posti a 2,50 €/ora. Bonifica stimata in circa 11 mln, in verifica. Pubblico interesse non ancora dichiarato. [[vola-a-36|ticosa-aumento-tariffe|piovono-critiche]]",
    "stato": "Nessun cantiere",
    "id": "ticosa",
    "mappa": {
@@ -23,8 +23,8 @@
    "nome": "Teatro Politeama",
    "proprieta": "Comune, dal 2023",
    "fermo_da": "—",
-   "situazione": "Il Comune vende invece di restaurare (recupero stimato 20 mln). Aste deserte a marzo e giugno 2026, base 3,82 e 3,25 mln. A novembre tolti i vincoli d'uso; nuova perizia: 4,39 mln. [[seconda-asta-deserta|terza-asta-il-valore-risale|approda-in-consiglio]]",
-   "stato": "Terza asta attesa entro fine 2026",
+   "situazione": "Il Comune ha scelto la vendita. Aste deserte a marzo e giugno 2026; a novembre tolti i vincoli d'uso. Terzo bando con base 4.393.000 €. [[politeama-di-como-terza-asta|seconda-asta-deserta]]",
+   "stato": "Terza asta in corso",
    "id": "politeama",
    "mappa": {
     "x": 40,
@@ -36,7 +36,7 @@
    "proprieta": "ASST Lariana e Regione",
    "fermo_da": "Accordo del 2003",
    "situazione": "Asta del 2016 da 22,5 mln senza esito. Edifici con cedimenti; recuperati solo monoblocco e Casa di Comunità.",
-   "stato": "La Regione prende tempo",
+   "stato": "In attesa della Regione",
    "id": "sant-anna",
    "mappa": {
     "x": 68,
@@ -47,7 +47,7 @@
    "nome": "Ex San Martino",
    "proprieta": "ASST Lariana",
    "fermo_da": "—",
-   "situazione": "Servono oltre 12 mln. La proposta PD di farne un parco è stata bocciata ad agosto 2026. [[ex-san-martino]]",
+   "situazione": "La proposta PD di farne un parco è stata bocciata ad agosto 2026. [[ex-san-martino]]",
    "stato": "Fermo",
    "id": "san-martino",
    "mappa": {
@@ -59,7 +59,7 @@
    "nome": "Palazzetto e piscina di Muggiò",
    "proprieta": "Comune",
    "fermo_da": "2013 e 2019",
-   "situazione": "Progetto da 10 mln revocato nel 2023, proposta privata da 55 mln bocciata a settembre 2026. Nuovo avviso fino a 25 mln. [[muggio-nuovo-bando]]",
+   "situazione": "Un progetto revocato nel 2023, una proposta privata respinta a settembre 2026. Nuovo avviso con contributo pubblico fino a 25 mln. [[muggio-nuovo-bando|bocciata-proposta-privati]]",
    "stato": "Nessun aggiudicatario",
    "id": "muggio",
    "mappa": {
@@ -71,8 +71,8 @@
    "nome": "Parcheggio ex scalo San Giovanni",
    "proprieta": "Comune",
    "fermo_da": "Pronto, mai aperto",
-   "situazione": "396 posti auto e 29 per bus a 1 €/ora, massimo 5 € al giorno. [[ex-scalo-merci]]",
-   "stato": "Bloccato dai ricorsi",
+   "situazione": "295 posti auto pubblici e 29 per bus; altri 180 da realizzare in base all'accordo di dicembre 2026 tra Comune e società. [[parcheggio-san-giovanni-pronti]]",
+   "stato": "Accordo raggiunto, apertura da fissare",
    "id": "scalo-san-giovanni",
    "mappa": {
     "x": 30,
@@ -107,7 +107,7 @@
    "nome": "Scuola Corridoni",
    "proprieta": "Comune",
    "fermo_da": "—",
-   "situazione": "La giunta vuole demolirla per un autosilo per quartiere e stadio. [[scuola-da-abbattere]]",
+   "situazione": "La giunta vuole demolirla per un autosilo; udienza di merito il 23 febbraio 2027. [[scuola-da-abbattere|corridoni-di-como-il-23-febbraio]]",
    "stato": "Chiusura sospesa dal Consiglio di Stato",
    "id": "corridoni",
    "mappa": {
@@ -119,8 +119,8 @@
    "nome": "Villa Olmo",
    "proprieta": "Comune",
    "fermo_da": "—",
-   "situazione": "Restauro PNRR da circa 9 mln, facciata conclusa a marzo 2026.",
-   "stato": "Riapertura non annunciata",
+   "situazione": "Restauro PNRR da circa 9 mln, facciata conclusa a marzo 2026. [[fiorisce-letteralmente-villa-olmo]]",
+   "stato": "In restauro",
    "id": "villa-olmo",
    "mappa": {
     "x": 26,

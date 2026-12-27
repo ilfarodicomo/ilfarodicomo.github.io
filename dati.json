@@ -289,7 +289,7 @@
    "tema": "edifici",
    "candidato": "",
    "titolo": "Ticosa, dubbi in consiglio sui costi della bonifica",
-   "testo": "Il consigliere Vittorio Nessi (Svolta Civica) ha citato una nota della società che verifica i costi per il Comune: la bonifica della cella 3 potrebbe essere sovrastimata, con effetti anche sulla quota pubblica. Cifre da accertare. L.opera complessiva vale 36 milioni, 17 a carico del Comune.",
+   "testo": "Il consigliere Vittorio Nessi (Svolta Civica) ha citato una nota della società che verifica i costi per il Comune: la bonifica della cella 3 potrebbe essere sovrastimata, con effetti anche sulla quota pubblica. Cifre da accertare. L'opera complessiva vale 36 milioni, 17 a carico del Comune.",
    "fonte": "https://www.espansionetv.it/2026/12/15/ticosa-giallo-sui-costi-di-bonifica-prime-indiscrezioni-sulla-verifica-svolta-dalla-societa-di-controllo/",
    "fonte_nome": "EspansioneTv",
    "agg": "2026-12-18"
@@ -552,7 +552,7 @@
    "tema": "cultura",
    "candidato": "rapinese",
    "titolo": "Apre la sede del Tesoro di Como",
-   "testo": "Le circa mille monete d'oro romane sono esposte nell'ex Oratorio delle Orfanelle, nel Museo Giovio, dopo vari rinvii. Aperto al pubblico dal 4 dicembre.",
+   "testo": "Una cinquantina delle circa mille monete d'oro romane è esposta nell'ex Oratorio delle Orfanelle, nel Museo Giovio, dopo vari rinvii. Aperto al pubblico dal 4 dicembre.",
    "fonte": "https://quifinanza.it/lifestyle/tesoro-como-monete-museo/1024133/",
    "fonte_nome": "QuiFinanza"
   },
@@ -591,6 +591,15 @@
    "testo": "Ex manager californiano, a Como dal 2013, campagna autofinanziata e programma già online.",
    "fonte": "https://comozero.it/attualita/lamericano-innamorato-di-como-si-candida-a-sindaco-la-curiosa-storia-del-californiano-adam/",
    "fonte_nome": "ComoZero"
+  },
+  {
+   "data": "2026-11-28",
+   "tema": "candidati",
+   "candidato": "bottone",
+   "titolo": "Bottone: i partiti in ritardo sui candidati",
+   "testo": "In diretta su CiaoComo con due candidati della sua lista, Christina Solleder e Andrea Giordano, Bottone critica destra e sinistra per non avere ancora scelto un nome e prevede, in tono provocatorio, un ballottaggio tra lui e Rapinese.",
+   "fonte": "https://www.ciaocomo.it/2026/11/28/bottone-attacca-i-partiti-che-non-hanno-ancora-scelto-i-candidatimi-sa-che-vado-al-ballottaggio-con-rapinese/349049/",
+   "fonte_nome": "CiaoComo"
   },
   {
    "data": "2026-11-23",

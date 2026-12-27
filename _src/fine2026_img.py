@@ -36,7 +36,7 @@ def main():
                     for i, x in enumerate(d['numeri'], 1))
     pagina = (f'<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="file://{ROOT}/fonts.css">'
               f'<style>{CSS}</style></head><body>'
-              f'<div class="top"><img src="file://{ROOT}/favicon.svg" alt="">Il Faro di Como<span class="d">Como 2027 · dati al 22 dic 2026</span></div>'
+              f'<div class="top"><img src="file://{ROOT}/favicon.svg" alt="">Il Faro di Como<span class="d">Como 2027 · dati al 27 dic 2026</span></div>'
               f'<p class="k">Fine anno</p><h1>{e(d["titolo"])}</h1><ol>{righe}</ol>'
               '<div class="foot"><div><div class="u">farodicomo.it</div><div class="p">Le fonti di ogni numero, in homepage.</div></div>'
               '<div class="s">Osservatorio indipendente.<br>Passalo a chi vota a Como.</div></div></body></html>')

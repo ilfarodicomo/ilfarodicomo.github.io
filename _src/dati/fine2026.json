@@ -1,16 +1,56 @@
 {
  "titolo": "Como a fine 2026 in 10 numeri",
- "intro": "Dieci cifre per capire che città trova chi vincerà le comunali del 2027. Ognuna con la sua fonte; dati al 22 dicembre 2026.",
+ "intro": "Dieci cifre per capire che città trova chi vincerà le comunali del 2027. Ognuna con la sua fonte; dati al 27 dicembre 2026.",
  "numeri": [
-  {"n": "5", "t": "candidati sindaco annunciati. Il centrodestra non ha ancora scelto il suo.", "f": "almeno-otto-candidati|e-ufficiale-giuseppe-cosenza"},
-  {"n": "0,70%", "t": "l'addizionale Irpef comunale nel 2026, scesa dallo 0,80%.", "f": "addizionale-comunale-irpef-2026"},
-  {"n": "3 € l'ora", "t": "la tariffa “Vulcano” in 11 vie, giorno e notte. Altri 120 posti gratuiti diventano blu dal 1° gennaio.", "f": "tariffa-vulcano|parcheggi-pagamento-pd"},
-  {"n": "4,85 mln", "t": "di imposta di soggiorno incassati nel 2025, erano 1,9 nel 2022. Da marzo 2027 si paga fino a 7 notti.", "f": "vieta-i-buttadentro|multe-record-per-la-tassa"},
-  {"n": "39,1 mln", "t": "di avanzo libero nel bilancio del Comune, a disposizione di chi governerà.", "f": "Parere-Revisori"},
-  {"n": "18%", "t": "degli investimenti previsti nel 2025 effettivamente impegnati.", "f": "Relazione-sulla-gestione-Rendiconto-2025"},
-  {"n": "96 mln", "t": "il nuovo progetto dello stadio presentato a novembre (erano 165), con una concessione chiesta per 80 anni.", "f": "ecco-il-nuovo-progetto|nuovo-sinigaglia-quanto-costa"},
-  {"n": "36 mln", "t": "il costo stimato per la Ticosa, partito da 27. Nessun cantiere aperto.", "f": "vola-a-36"},
-  {"n": "396", "t": "posti auto del parcheggio di San Giovanni: pronti, ma chiusi per i ricorsi.", "f": "ex-scalo-merci"},
-  {"n": "dal 2023", "t": "chiusi il Museo archeologico e il Museo storico, riapertura rinviata più volte.", "f": "musei-cittadini-chiusi"}
+  {
+   "n": "5",
+   "t": "candidati sindaco annunciati. Il centrodestra non ha ancora scelto il suo.",
+   "f": "almeno-otto-candidati-per-una|e-ufficiale-giuseppe-cosenza"
+  },
+  {
+   "n": "0,70%",
+   "t": "l'addizionale Irpef comunale nel 2026, scesa dallo 0,80%.",
+   "f": "addizionale-comunale-irpef-2026"
+  },
+  {
+   "n": "3 € l'ora",
+   "t": "la tariffa “Vulcano”, giorno e notte. Altri 120 posti gratuiti diventano blu dal 1° gennaio.",
+   "f": "tariffa-vulcano|pagamento-decine-di-parcheggi"
+  },
+  {
+   "n": "4,85 mln",
+   "t": "di imposta di soggiorno accertati nel 2025, erano 1,9 nel 2022. Da marzo 2027 si paga fino a 7 notti.",
+   "f": "Relazione-sulla-gestione-Rendiconto-2025|imposta-soggiorno-como-nuovo-regolamento"
+  },
+  {
+   "n": "39,1 mln",
+   "t": "di avanzo libero nel bilancio del Comune, a disposizione di chi governerà.",
+   "f": "Parere-Revisori"
+  },
+  {
+   "n": "18%",
+   "t": "degli investimenti previsti impegnati nel 2025; il 60% con le somme vincolate agli anni dopo.",
+   "f": "Relazione-sulla-gestione-Rendiconto-2025|Parere-Revisori"
+  },
+  {
+   "n": "96 mln",
+   "t": "il nuovo progetto dello stadio (erano 165), con una concessione di 80 anni secondo la stampa.",
+   "f": "ecco-il-nuovo-progetto|concessione-di-80-anni"
+  },
+  {
+   "n": "36 mln",
+   "t": "il costo stimato per la Ticosa, partito da 26. Nessun cantiere aperto.",
+   "f": "vola-a-36"
+  },
+  {
+   "n": "295",
+   "t": "posti auto pubblici pronti a San Giovanni: accordo raggiunto, apertura da fissare.",
+   "f": "parcheggio-san-giovanni-pronti"
+  },
+  {
+   "n": "dal 2020",
+   "t": "chiuso il Museo archeologico; ancora chiuso per lavori anche il Museo storico.",
+   "f": "museo-giovio-resta-chiuso|musei-cittadini-chiusi"
+  }
  ]
 }

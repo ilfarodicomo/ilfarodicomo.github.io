@@ -17,10 +17,10 @@
    "candidato": "Bottone",
    "celle": [
     {
-     "tipo": "g",
-     "testo": "Parcheggi meno cari, sicurezza",
+     "tipo": "c",
+     "testo": "Stop alla tariffa Vulcano, rivedere ZTL e area pedonale, Polizia di Quartiere",
      "fonti": [
-      "luigi-bottone"
+      "bottonesindacocomo.it/programma-sintetico"
      ]
     },
     {
@@ -28,20 +28,32 @@
      "testo": "Non si è espresso"
     },
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "g",
+     "testo": "Gestione ordinata dei flussi, imposta di soggiorno per pulizia e TARI",
+     "fonti": [
+      "bottonesindacocomo.it/programma-sintetico"
+     ]
     },
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "g",
+     "testo": "Recuperare gli immobili inutilizzati o abbandonati",
+     "fonti": [
+      "bottonesindacocomo.it/programma-sintetico"
+     ]
     },
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "c",
+     "testo": "Eventi nei quartieri, area polifunzionale ai giardini a lago, palestre scolastiche aperte",
+     "fonti": [
+      "bottonesindacocomo.it/programma-sintetico"
+     ]
     },
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "g",
+     "testo": "Incentivi per gli immobili degradati, nessuna misura sulla casa",
+     "fonti": [
+      "bottonesindacocomo.it/programma-sintetico"
+     ]
     }
    ]
   },
@@ -56,8 +68,11 @@
      ]
     },
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "g",
+     "testo": "Chiede di vedere il progetto",
+     "fonti": [
+      "lunderdog"
+     ]
     },
     {
      "tipo": "c",
@@ -101,9 +116,10 @@
     },
     {
      "tipo": "g",
-     "testo": "Gestire gli effetti, navetta per lo stadio",
+     "testo": "Riconosce i progressi, chiede benefici per i residenti",
      "fonti": [
-      "adamsindacocomo"
+      "adamsindacocomo",
+      "clark-il-turismo-deve-portare"
      ]
     },
     {
@@ -115,7 +131,7 @@
     },
     {
      "tipo": "c",
-     "testo": "Ticosa parcheggio, Politeama museo",
+     "testo": "Ticosa: bonifica e parcheggio in ghiaia; Politeama: più usi possibili",
      "fonti": [
       "adamsindacocomo"
      ]
@@ -148,10 +164,10 @@
     },
     {
      "tipo": "c",
-     "testo": "Sì allo stadio, no a Pulesin, Corridoni e 99 anni",
+     "testo": "Sì allo stadio; no ad autosilo alla Corridoni e al Pulesin",
      "fonti": [
       "nuovo-stadio-a-como-si",
-      "zona-stadio-il-pd"
+      "corridoni-di-como-il-23-febbraio"
      ]
     },
     {
@@ -168,7 +184,7 @@
     },
     {
      "tipo": "a",
-     "testo": "Nessuna proposta specifica trovata"
+     "testo": "Nessuna posizione personale trovata"
     }
    ]
   },
@@ -177,10 +193,10 @@
    "celle": [
     {
      "tipo": "c",
-     "testo": "Sosta più cara, bici a mano in centro, autosili",
+     "testo": "Sosta più cara, limiti alle bici in centro, autosili",
      "fonti": [
       "tariffa-vulcano",
-      "divieto-bici"
+      "stop-alle-bici"
      ]
     },
     {
@@ -195,12 +211,12 @@
      "testo": "Limiti ai gruppi, più notti tassate",
      "fonti": [
       "vieta-i-buttadentro",
-      "multe-record-per-la-tassa"
+      "imposta-soggiorno-como-nuovo-regolamento"
      ]
     },
     {
      "tipo": "c",
-     "testo": "Iter avviati, nessun cantiere",
+     "testo": "Partenariati e vendite: Ticosa, Muggiò, Politeama",
      "fonti": [
       "vola-a-36",
       "muggio-nuovo-bando"
@@ -214,8 +230,11 @@
      ]
     },
     {
-     "tipo": "a",
-     "testo": "Nessuna misura di rilievo"
+     "tipo": "g",
+     "testo": "686 alloggi comunali affidati in gestione ad ALER",
+     "fonti": [
+      "como-il-comune-trasferisce-686"
+     ]
     }
    ]
   },
