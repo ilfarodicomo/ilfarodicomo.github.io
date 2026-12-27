@@ -10,7 +10,7 @@
  "legenda": {
   "c": "posizione chiara",
   "g": "generica o indiretta",
-  "a": "non si è espresso"
+  "a": "nessuna posizione trovata"
  },
  "righe": [
   {
@@ -24,8 +24,11 @@
      ]
     },
     {
-     "tipo": "a",
-     "testo": "Non si è espresso"
+     "tipo": "g",
+     "testo": "Chiede di rendere pubblico il progetto e incontri con i cittadini",
+     "fonti": [
+      "Bottone-Sindaco-Como"
+     ]
     },
     {
      "tipo": "g",
@@ -50,7 +53,7 @@
     },
     {
      "tipo": "g",
-     "testo": "Incentivi per gli immobili degradati, nessuna misura sulla casa",
+     "testo": "Incentivi per recuperare gli immobili degradati",
      "fonti": [
       "bottonesindacocomo.it/programma-sintetico"
      ]
@@ -145,7 +148,7 @@
     },
     {
      "tipo": "g",
-     "testo": "\"Casa Como\" senza dettagli",
+     "testo": "Case di qualità a prezzi accessibili, alloggi per studenti",
      "fonti": [
       "adamsindacocomo"
      ]
@@ -172,19 +175,19 @@
     },
     {
      "tipo": "a",
-     "testo": "Nessuna proposta specifica"
+     "testo": "Nessuna posizione trovata finora"
     },
     {
      "tipo": "a",
-     "testo": "Nessuna proposta specifica trovata"
+     "testo": "Nessuna posizione trovata finora"
     },
     {
      "tipo": "a",
-     "testo": "Nulla di specifico"
+     "testo": "Nessuna posizione trovata finora"
     },
     {
      "tipo": "a",
-     "testo": "Nessuna posizione personale trovata"
+     "testo": "Nessuna posizione trovata finora"
     }
    ]
   },
@@ -264,7 +267,7 @@
     },
     {
      "tipo": "a",
-     "testo": "Nessuna linea"
+     "testo": "Nessuna posizione trovata finora"
     },
     {
      "tipo": "g",
@@ -275,7 +278,7 @@
     },
     {
      "tipo": "a",
-     "testo": "Nessuna linea"
+     "testo": "Nessuna posizione trovata finora"
     }
    ]
   }
