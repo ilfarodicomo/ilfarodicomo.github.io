@@ -24,9 +24,10 @@
      ]
     },
     {
-     "tipo": "g",
-     "testo": "Chiede di rendere pubblico il progetto e incontri con i cittadini",
+     "tipo": "c",
+     "testo": "Sì alla riqualificazione «non a qualsiasi costo»: piano del traffico, tutela del paesaggio; chiede di pubblicare il progetto",
      "fonti": [
+      "DXv49KqCP0r",
       "Bottone-Sindaco-Como"
      ]
     },
@@ -53,9 +54,10 @@
     },
     {
      "tipo": "g",
-     "testo": "Incentivi per recuperare gli immobili degradati",
+     "testo": "Affitti a lungo termine, recupero di immobili abbandonati, sconti IMU a chi riqualifica",
      "fonti": [
-      "bottonesindacocomo.it/programma-sintetico"
+      "DfRS5KejJx4",
+      "DbNHvMTCaz_"
      ]
     }
    ]
@@ -86,8 +88,9 @@
     },
     {
      "tipo": "g",
-     "testo": "Piscine e bocciofila; aree dismesse rinviate",
+     "testo": "Ticosa, Politeama e Muggiò tra i punti da cui partire, senza un piano; piscine e bocciofila",
      "fonti": [
+      "DfZ1Jf5Daiz",
       "insemacomo.it/programma"
      ]
     },
@@ -178,12 +181,18 @@
      "testo": "Nessuna posizione trovata finora"
     },
     {
-     "tipo": "a",
-     "testo": "Nessuna posizione trovata finora"
+     "tipo": "g",
+     "testo": "Chiede conto della Ticosa ferma",
+     "fonti": [
+      "cinema-strapieno-per-cosenza"
+     ]
     },
     {
-     "tipo": "a",
-     "testo": "Nessuna posizione trovata finora"
+     "tipo": "g",
+     "testo": "Chiede perché Muggiò e via del Dos sono ancora chiuse",
+     "fonti": [
+      "cinema-strapieno-per-cosenza"
+     ]
     },
     {
      "tipo": "a",
@@ -196,9 +205,10 @@
    "celle": [
     {
      "tipo": "c",
-     "testo": "Sosta più cara, limiti alle bici in centro, autosili",
+     "testo": "Sosta più cara, più posti riservati ai residenti, limiti alle bici in centro, autosili",
      "fonti": [
       "tariffa-vulcano",
+      "posti-auto-per-i-residenti",
       "stop-alle-bici"
      ]
     },

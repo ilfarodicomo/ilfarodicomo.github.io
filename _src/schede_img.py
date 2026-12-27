@@ -54,7 +54,7 @@ def testo(s):
 
 def scheda_html(c, s, n, tot, data):
     prop = s['proposte']
-    fs, pad = (28, 14) if len(prop) <= 5 else (24, 10) if len(prop) <= 8 else (22, 8)
+    fs, pad = (28, 14) if len(prop) <= 5 else (24, 10) if len(prop) <= 8 else (22, 8) if len(prop) <= 12 else (22, 6)
     # con molte proposte il nome va su una riga sola, altrimenti il fondo viene tagliato
     nome = esc(s['nome']) if len(prop) > 10 else esc(s['nome']).replace(' ', '<br>', 1)
     righe = ''.join(
