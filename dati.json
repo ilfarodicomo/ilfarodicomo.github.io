@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-27",
  "data_voto": "",
  "telegram": "",
  "contatto": "",
@@ -44,6 +44,96 @@
   }
  ],
  "novita": [
+  {
+   "data": "2026-12-26",
+   "tema": "mobilita",
+   "candidato": "rapinese",
+   "titolo": "ZTL e bici in centro: i divieti scattano a giugno 2027",
+   "testo": "La giunta ha approvato il 23 dicembre il progetto dei nuovi cartelli in centro: 62mila euro, posa da metà marzo. I divieti per le bici e i nuovi orari per le consegne, decisi in estate, entrano in vigore solo a segnaletica completata, a giugno.",
+   "fonte": "https://www.espansionetv.it/2026/12/26/stop-alle-bici-e-stretta-sulle-consegne-62mila-euro-e-sei-mesi-per-i-cartelli/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-26",
+   "tema": "cultura",
+   "candidato": "",
+   "titolo": "Piscina Sinigaglia, gestione a Csu prorogata a gennaio",
+   "testo": "Il Comune proroga di un mese la gestione di Csu, per 33mila euro più IVA, ed evita la chiusura dal 1° gennaio. La gara per il nuovo gestore non è conclusa: sono in corsa Ice Club Como e il raggruppamento tra Como Nuoto e Como 1907.",
+   "fonte": "https://comozero.it/attualita/non-sono-bastati-60-giorni-per-scegliere-il-vincitore-tra-i-grandi-sfidanti-per-la-piscina-sinigaglia-scatta-la-proroga/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-24",
+   "tema": "candidati",
+   "candidato": "cosenza",
+   "titolo": "Senzatetto, Cosenza sullo sgombero: il problema si sposta",
+   "testo": "Dopo gli interventi della polizia locale all'ex stamperia Napoleona e al Crocifisso, Cosenza ringrazia le forze dell'ordine ma sostiene che così il problema non si risolve. Chiede percorsi distinti caso per caso, con un letto e un pasto per chi ne ha bisogno.",
+   "fonte": "https://comozero.it/attualita/como-e-lo-sgombero-nellex-stamperia-cosenza-una-citta-si-misura-anche-da-come-tratta-chi-non-ha-nulla/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-24",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Permessi ZTL azzerati al 31 dicembre: la protesta di Nova Como",
+   "testo": "Tutti i permessi ZTL cessano il 31 dicembre, anche quelli con scadenza successiva, e vanno richiesti di nuovo. Teresa Minniti, vicepresidente di Nova Como, chiede al Comune di rispettare le scadenze originarie per famiglie, insegnanti e persone con disabilità.",
+   "fonte": "https://www.espansionetv.it/2026/12/24/como-nuove-regole-per-i-permessi-ztl-minniti-nova-como-famiglie-e-disabili-nellincertezza/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-22",
+   "tema": "cultura",
+   "candidato": "rapinese",
+   "titolo": "Rapinese: la Cruyff Court di via dei Mille sarà eliminata",
+   "testo": "Il sindaco annuncia che il Comune sta preparando un progetto per eliminare il campo da calcio dedicato a Stefano Borgonovo, inaugurato nel 2014 e oggi con buche e manto sollevato. Era stata la prima Cruyff Court aperta in Italia.",
+   "fonte": "https://www.espansionetv.it/2026/12/22/cruyff-court-di-como-dedicata-a-borgonovo-rapinese-la-elimineremo-stiamo-realizzando-un-progetto/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-22",
+   "tema": "turismo",
+   "candidato": "",
+   "titolo": "Turismo, oltre 5,2 milioni di pernottamenti nel Comasco",
+   "testo": "Secondo i dati diffusi dalla Regione, Como è terza tra le province lombarde con 5.243.430 pernottamenti, dopo Milano e Brescia. In Lombardia il 2026 dovrebbe chiudersi a +8,8%. Per San Silvestro le strutture sui laghi sono prenotate al 69%.",
+   "fonte": "https://www.espansionetv.it/2026/12/22/turismo-prenotazioni-record-a-natale-e-capodanno-como-e-la-terza-meta-piu-scelta-della-lombardia/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Lazzago, depositate 528 firme contro luna park e circhi",
+   "testo": "I residenti hanno consegnato in Comune 528 firme contro l'area per giostre e circhi in via Venturino, costo previsto un milione di euro. Contestano traffico, rumore e perdita di verde, e chiedono di revocare la scelta e trovare un altro spazio.",
+   "fonte": "https://www.espansionetv.it/2026/12/21/como-528-firme-per-dire-no-al-luna-park-a-lazzago-i-residenti-al-comune-ascoltateci-prima-di-scelte-irreversibili/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Parcheggio San Giovanni: accordo fatto, apertura vicina",
+   "testo": "C'è l'intesa tra Comune e società dopo il contenzioso: 295 posti auto e 29 per bus, più altri 180 da realizzare accanto. La tariffa prevista è di 1 euro l'ora, massimo 5 al giorno. La data di apertura non è ancora fissata.",
+   "fonte": "https://www.espansionetv.it/2026/12/21/parcheggio-san-giovanni-pronti-295-posti-accordo-tra-societa-e-comune-si-aggiungeranno-altri-180-stalli/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Politeama, terza asta: la base sale a 4,39 milioni",
+   "testo": "Dopo due aste deserte il Comune rimette in vendita l'ex cineteatro, chiuso dal 2005. La base passa da 3.247.000 a 4.393.000 euro, dopo la variazione approvata in consiglio a novembre. L'edificio resta tutelato dalla Soprintendenza.",
+   "fonte": "https://www.espansionetv.it/2026/12/21/politeama-di-como-terza-asta-nuovo-tentativo-di-vendita-per-quasi-44-milioni-di-euro/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-27"
+  },
   {
    "data": "2026-12-20",
    "tema": "centrodestra",
