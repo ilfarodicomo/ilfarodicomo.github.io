@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27",
+ "aggiornato": "2026-12-29",
  "data_voto": "",
  "telegram": "",
  "contatto": "",
@@ -44,6 +44,86 @@
   }
  ],
  "novita": [
+  {
+   "data": "2026-12-29",
+   "tema": "candidati",
+   "candidato": "cosenza",
+   "titolo": "Capodanno, Cosenza propone droni e musica al posto dei fuochi",
+   "testo": "Il candidato del centrosinistra propone, dal prossimo Capodanno, uno spettacolo di droni luminosi e musica invece dei fuochi sul lago. Cita i residui nell'ambiente e gli animali domestici. Quest'anno lo spettacolo pirotecnico si tiene, autorizzato dal Comune.",
+   "fonte": "https://www.espansionetv.it/2026/12/29/capodanno-a-como-lappello-del-candidato-sindaco-cosenza-piu-droni-e-musica-meno-fuochi-dartificio/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Fontana di viale Geno, affidati i lavori: 200mila euro",
+   "testo": "Il Comune ha affidato la manutenzione straordinaria della fontana, ferma per l'usura degli impianti. Il quadro economico è di 200mila euro, metà dal lascito di un cittadino. I lavori dovrebbero durare cinque mesi.",
+   "fonte": "https://www.espansionetv.it/2026/12/29/fontana-di-viale-geno-affidati-i-lavori-da-200mila-euro-se-ne-occupera-unazienda-comasca/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "cultura",
+   "candidato": "",
+   "titolo": "Spazio Gloria, un contributo dal Como 1907 per riaprire",
+   "testo": "Il Como 1907 e Fondazione Como ETS sostengono i lavori antincendio dello Spazio Gloria di via Varesina, chiuso da ottobre per un'ordinanza. La cifra non è indicata. L'obiettivo è riaprire la sala da 360 posti all'inizio del 2027.",
+   "fonte": "https://comozero.it/attualita/il-calco-como-partecipa-alla-raccolta-fondi-per-la-riapertura-del-gloria/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-28",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Lungolago, 190mila euro per aiuole e tigli",
+   "testo": "Affidati i lavori sul verde tra piazza Cavour, Lungo Lario Trento e Trieste e viale Mafalda di Savoia: 13 nuovi tigli, arbusti sempreverdi e prato da ripristinare. Spesa complessiva di 189.888 euro, cantiere da febbraio.",
+   "fonte": "https://www.espansionetv.it/2026/12/28/lungolago-di-como-190mila-euro-per-le-aiuole-affidati-i-lavori-cantiere-al-via-a-febbraio/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-27",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "San Giovanni, approvato il regolamento del parcheggio",
+   "testo": "La giunta ha approvato il 23 dicembre il nuovo regolamento. Auto a 1 euro l'ora dalle 8 alle 19, massimo 5 al giorno; bus turistici a 10 euro l'ora; bici e moto gratis. Aperto 24 ore su 24. La data di apertura non è ancora fissata.",
+   "fonte": "https://www.espansionetv.it/2026/12/27/como-parcheggio-san-giovanni-approvato-il-nuovo-regolamento-e-confermate-le-tariffe/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-27",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Via per San Fermo, senso unico alternato per tutto il 2027",
+   "testo": "Dal 7 gennaio al 31 dicembre 2027 si passerà a senso unico alternato dalle 9 alle 17, per i lavori al viadotto dell'A9. Sono previste pause, tra cui la settimana prima di Pasqua, i 15 giorni prima di Natale e le partite del Como.",
+   "fonte": "https://www.espansionetv.it/2026/12/27/nuovi-lavori-sulle-strade-di-como-da-domani-in-viale-giulio-cesare-un-altro-anno-di-senso-unico-alternato-in-via-per-san-fermo/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-27",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Divieti per le bici in centro, Nova Como chiede di rivederli",
+   "testo": "Il presidente dell'associazione Nova Como, Vincenzo Falanga, contesta i 62mila euro per i cartelli e i divieti in 31 vie, a suo dire senza alternative adeguate. Chiede di usare i sei mesi di lavori per un confronto con i cittadini.",
+   "fonte": "https://www.espansionetv.it/2026/12/27/nuova-ztl-62mila-euro-per-la-segnaletica-lappello-di-nova-como-rivedere-il-provvedimento-e-aprire-un-confronto-con-i-cittadini/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-27",
+   "tema": "candidati",
+   "candidato": "cosenza",
+   "titolo": "Cosenza alla sua coalizione: basta divisioni",
+   "testo": "Ospite dei socialisti comaschi, il candidato del centrosinistra chiede agli alleati di evitare distinzioni e «bandierine», di cui dice di aver già visto i primi segnali. Si dice convinto di poter vincere, chiunque sia il candidato del centrodestra.",
+   "fonte": "https://comozero.it/politica/elezioni-como-dai-socialisti-il-monito-di-cosenza-protagonismi-e-divisioni-sul-nulla-ho-le-avvisaglie-basta/",
+   "fonte_nome": "ComoZero",
+   "agg": "2026-12-29"
+  },
   {
    "data": "2026-12-26",
    "tema": "mobilita",
@@ -293,6 +373,16 @@
    "fonte": "https://comozero.it/politica/elezioni-la-lista-insema-invita-tutti-in-particolare-il-quartiere-parola-ai-residenti-e-impariamo-a-leggere-il-bilancio-della-citta/",
    "fonte_nome": "ComoZero",
    "agg": "2026-12-18"
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "mobilita",
+   "candidato": "rapinese",
+   "titolo": "Lazzago, sì all'acquisto dell'area del deposito dei bus Asf",
+   "testo": "Il 14 dicembre il consiglio ha approvato l'acquisto con 26 sì e un no; stanziati 1,55 milioni. Per Rapinese è un'area strategica e un affare: Asf paga un canone di 245mila euro l'anno. Vittorio Nessi (Svolta Civica), contrario, chiede perché manchi una perizia sui fabbricati.",
+   "fonte": "https://www.quicomo.it/politica/como-acquisto-area-lazzago-deposito-autobus-asf-rapinese-affare.html",
+   "fonte_nome": "QuiComo",
+   "agg": "2026-12-29"
   },
   {
    "data": "2026-12-15",
