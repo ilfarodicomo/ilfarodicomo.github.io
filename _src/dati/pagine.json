@@ -68,6 +68,22 @@
    "priority": "0.8"
   },
   {
+   "id": "stadio",
+   "genitore": "temi",
+   "percorso": "/temi/stadio/",
+   "file": "temi/stadio/index.html",
+   "testo": "stadio.html",
+   "menu": "Stadio",
+   "h1": "Il nuovo stadio Sinigaglia: chi dice cosa",
+   "sottotitolo": "Le posizioni dei candidati sindaco una accanto all'altra, in ordine alfabetico, con le fonti.",
+   "title": "Nuovo stadio Sinigaglia: cosa dicono i candidati · Como 2027",
+   "description": "Nuovo stadio, concessione, parcheggi e scuola Corridoni: cosa dice ogni candidato sindaco di Como 2027, in ordine alfabetico e con le fonti.",
+   "og_title": "Como 2027 · Il nuovo stadio Sinigaglia: chi dice cosa",
+   "og_immagine": "/temi/stadio/anteprima.png",
+   "changefreq": "weekly",
+   "priority": "0.8"
+  },
+  {
    "id": "conti",
    "percorso": "/conti/",
    "file": "conti/index.html",

@@ -71,5 +71,78 @@
    }
   ],
   "aggiornata": "2026-12-29"
+ },
+ "stadio": {
+  "titolo": "Il nuovo stadio Sinigaglia",
+  "occhiello": "Chi dice cosa",
+  "colonne": [
+   "Il nuovo stadio",
+   "Concessione e spazi commerciali",
+   "Parcheggi, traffico e scuola Corridoni"
+  ],
+  "righe": [
+   {
+    "nome": "Bottone",
+    "ruolo": "Lista di centro",
+    "breve": "Sì alla riqualificazione, «non a qualsiasi costo». Vuole un piano del traffico garantito, no a un centro commerciale «per ricchi».",
+    "celle": [
+     "Sì alla riqualificazione, «non a qualsiasi costo», nel rispetto del paesaggio (aprile 2026). A marzo aveva chiesto al Comune di rendere pubblico il progetto e di incontrare la popolazione. [[DXv49KqCP0r|Bottone-Sindaco-Como]]",
+     "No a un centro commerciale «per ricchi» (aprile 2026). [[DXv49KqCP0r]]",
+     "Chiede un piano del traffico garantito (aprile 2026). [[DXv49KqCP0r]]"
+    ]
+   },
+   {
+    "nome": "Cecconi",
+    "ruolo": "Civica Inséma",
+    "breve": "Ha detto che gli piacerebbe vedere il progetto (dicembre 2026). Sul merito nessuna posizione trovata finora.",
+    "celle": [
+     "Ha detto che gli piacerebbe poter vedere il progetto (dicembre 2026). [[lunderdog]]",
+     "Nessuna posizione trovata finora.",
+     "Nessuna posizione trovata finora."
+    ]
+   },
+   {
+    "nome": "Clark",
+    "ruolo": "Civica Como, E' tutti noi",
+    "breve": "Riconosce i passi avanti dello stadio. Priorità all'uso sportivo dell'area, sconti per i residenti, navetta stadio–Camerlata.",
+    "celle": [
+     "Riconosce i passi avanti dello stadio; nel programma dà priorità all'uso sportivo dell'area e al suo valore storico. [[clark-il-turismo-deve-portare|adamsindacocomo]]",
+     "Sconti per i residenti nelle strutture che il Comune dà in concessione, stadio compreso. [[adamsindacocomo]]",
+     "Una navetta tra lo stadio e Camerlata, più posti per bici e moto. [[adamsindacocomo]]"
+    ]
+   },
+   {
+    "nome": "Cosenza",
+    "ruolo": "Centrosinistra",
+    "breve": "Sì allo stadio dov'è. Critico sui 99 anni e sugli spazi commerciali del primo progetto. Nessun autosilo alla Corridoni.",
+    "celle": [
+     "Sì allo stadio nella sede attuale. Giudica «sproporzionata» la prima versione e si augura che la nuova sia adeguata (dicembre 2026). [[nuovo-stadio-a-como-si|sala-piena-per-il-candidato]]",
+     "Del primo progetto criticava i 99 anni di concessione e il peso degli spazi commerciali (maggio 2025). [[nuovo-stadio-a-como-si]]",
+     "No all'autosilo al Pulesin, meglio l'ex Stecav (maggio 2025). La Corridoni resta aperta, nessun autosilo (dicembre 2026). [[nuovo-stadio-a-como-si|corridoni-di-como-il-23-febbraio]]"
+    ]
+   },
+   {
+    "nome": "Rapinese",
+    "ruolo": "Sindaco uscente",
+    "breve": "Vuole lo stadio dov'è: «si farà lì». Sì al progetto se i conti sono in regola. Al posto della Corridoni, un autosilo.",
+    "celle": [
+     "«Lo stadio lo voglio lì. E si farà lì»: non intende cambiare linea dopo le richieste dei comitati (gennaio 2026). [[il-sindaco-non-ascolto-i-comitati]]",
+     "Il piano economico va valutato dagli esperti: se rispetta le regole della contabilità pubblica «per noi è già sì» (febbraio 2026). [[rapinese-andiamo-avanti]]",
+     "Vuole demolire la Corridoni e costruire un autosilo per il quartiere e lo stadio. La chiusura della scuola è sospesa dal Consiglio di Stato. [[scuola-da-abbattere|corridoni-di-como-il-23-febbraio]]"
+    ]
+   },
+   {
+    "nome": "Centrodestra",
+    "ruolo": "Candidato non ancora indicato",
+    "attesa": true,
+    "breve": "Fratelli d'Italia: «pieno sostegno» al nuovo stadio, con più ascolto dei cittadini (aprile 2025).",
+    "celle": [
+     "Fratelli d'Italia dà «pieno sostegno» al nuovo stadio e chiede più ascolto dei cittadini (aprile 2025). [[pieno-si-al-nuovo-stadio]]",
+     "Nessuna posizione comune trovata finora.",
+     "Paola Ceriello, consigliera di Forza Italia, è contraria alla chiusura della Corridoni (luglio 2026). [[ceriello-preliminare]]"
+    ]
+   }
+  ],
+  "aggiornata": "2026-12-29"
  }
 }
