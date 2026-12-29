@@ -121,6 +121,7 @@ def carica(oggi):
     C.cal = dati('calendario.json')
     C.fine2026 = dati('fine2026.json')
     C.edifici = dati('edifici.json')
+    C.tavole = dati('tavole.json')
     C.conti = dati('conti.json')
     C.fonti = dati('fonti.json')
     C.sond = dati('sondaggi.json')
@@ -343,6 +344,19 @@ def c_matrice(p, a):
     return tabella(cols, rows, 'stack mx') + f'<div class="key">{key}</div>'
 
 
+def c_tavola(p, a):
+    """Tavola di un tema: immagine da girare (da _src/tavole_img.py) e tabella con le fonti."""
+    t = C.tavole[a['id']]
+    img = f'{p["percorso"]}tavola.png'
+    if not os.path.exists(os.path.join(ROOT, img.lstrip('/'))):
+        fail(f'Manca {img}: lancia python3 _src/tavole_img.py')
+    alt = t['titolo'] + ': ' + t['occhiello'].lower() + '. ' + ' '.join(f'{r["nome"]}: {r["breve"]}' for r in t['righe'])
+    fig = (f'<figure class="tavola"><img src="{img}" width="1080" height="1350" loading="lazy" alt="{esc(alt)}">'
+           f'<figcaption><a href="{img}" download="faro-como-2027-{esc(a["id"])}.png">Scarica l\'immagine da girare</a></figcaption></figure>')
+    rows = [[f'<b>{esc(r["nome"])}</b><br><span class="note">{esc(r["ruolo"])}</span>'] + r['celle'] for r in t['righe']]
+    return tabella(['Candidato'] + t['colonne'], rows) + fig
+
+
 def c_edifici(p, a):
     e = C.edifici
     rows = [[f'<b>{x["nome"]}</b>', x['proprieta'], x['fermo_da'], x['situazione'], x['stato']] for x in e['edifici']]
@@ -523,7 +537,7 @@ def c_pollnote(p, a):
 def c_ingressi(p, a):
     out = []
     for pg in C.pagine['pagine']:
-        if pg['id'] == 'home':
+        if pg['id'] == 'home' or pg.get('genitore'):
             continue
         out.append(f'<li><a class="ing" href="{pg["percorso"]}"><span class="ing-n">{pg["numero"]}</span>{ICONE[pg["icona"]]}'
                    f'<b>{esc(pg["menu"])}</b><span class="ing-t">{esc(pg["ingresso"])}</span><span class="ing-go" aria-hidden="true">→</span></a></li>')
@@ -698,7 +712,7 @@ def c_calendario_ics(p, a):
 
 COMPONENTI = {
     'candidati_breve': c_candidati_breve, 'corsa': c_corsa, 'schede': c_schede, 'centrodestra_nomi': c_centrodestra_nomi,
-    'novita': c_novita, 'novita_aggiornamento': c_novita_aggiornamento, 'matrice': c_matrice, 'edifici': c_edifici, 'imposta_soggiorno': c_imposta,
+    'tavola': c_tavola, 'novita': c_novita, 'novita_aggiornamento': c_novita_aggiornamento, 'matrice': c_matrice, 'edifici': c_edifici, 'imposta_soggiorno': c_imposta,
     'investimenti': c_investimenti, 'spesa_per_area': c_spesa, 'entrate': c_entrate, 'indennita': c_indennita,
     'previsione': c_previsione, 'calendario': c_calendario, 'decisioni': c_decisioni, 'archivio_novita': c_archivio,
     'countdown': c_countdown, 'in_corsa': c_in_corsa, 'ultime_novita': c_ultime, 'prossime_scadenze': c_prossime,
@@ -1022,7 +1036,7 @@ def qa_json():
 def nav_html(attiva):
     out = []
     for pg in C.pagine['pagine']:
-        if pg['id'] == 'home':
+        if pg['id'] == 'home' or pg.get('genitore'):
             continue
         cur = ' aria-current="page"' if pg['id'] == attiva else ''
         out.append(f'<li><a href="{pg["percorso"]}"{cur}>{esc(pg["menu"])}</a></li>')
@@ -1054,7 +1068,11 @@ def fonti_pagina(stato):
 
 
 def prevnext(pagina):
-    pp = C.pagine['pagine']
+    if pagina.get('genitore'):
+        g = next(p for p in C.pagine['pagine'] if p['id'] == pagina['genitore'])
+        return (f'<nav class="pn" aria-label="Torna alla sezione"><a class="pn-p" href="{g["percorso"]}"><span>← Torna alla sezione</span>'
+                f'<b>{esc(g["menu"])}</b></a></nav>')
+    pp = [p for p in C.pagine['pagine'] if not p.get('genitore')]
     i = [p['id'] for p in pp].index(pagina['id'])
     out = ''
     if i > 0:
@@ -1077,7 +1095,7 @@ def head_meta(pagina):
         ld = ('<script type="application/ld+json">' + json.dumps({
             '@context': 'https://schema.org', '@type': 'WebSite', 'name': C.sito['nome'], 'url': C.sito['url'] + '/',
             'inLanguage': 'it-IT', 'description': desc}, ensure_ascii=False) + '</script>')
-    return dict(TITLE=esc(title), DESC=esc(desc), URL=esc(url), OGT=esc(ogt), OGD=esc(ogd),
+    return dict(TITLE=esc(title), DESC=esc(desc), URL=esc(url), OGT=esc(ogt), OGD=esc(ogd), OGIMG=esc(C.sito['url'] + pagina.get('og_immagine', '/og.png')),
                 OGTYPE='website' if pagina['id'] == 'home' else 'article', JSONLD=ld)
 
 
@@ -1112,7 +1130,8 @@ def pagina_html(pagina, base):
         main = f'<main id="main" class="home">{corpo}{coda}</main>'
         layout = main
     else:
-        hero = (f'<div class="phero"><div class="wrap"><p class="kicker">Sezione {pagina["numero"]} di 5</p>'
+        kicker = 'I temi della città' if pagina.get('genitore') else f'Sezione {pagina["numero"]} di 5'
+        hero = (f'<div class="phero"><div class="wrap"><p class="kicker">{kicker}</p>'
                 f'<h1>{esc(pagina["h1"])}</h1><p class="sub">{esc(pagina["sottotitolo"])}</p>'
                 f'<p class="meta">Aggiornato al {fdl(C.aggiornato)} · {minuti_lettura(corpo)}fonti in fondo alla pagina</p></div></div>')
         inner = corpo + fp + prevnext(pagina)
@@ -1129,7 +1148,7 @@ def pagina_html(pagina, base):
         contatti += f'<li><a href="mailto:{esc(ct)}">{esc(ct)}</a></li>'
     rep = head_meta(pagina)
     rep.update(
-        NAV=nav_html(pagina['id']), BODY=layout, POPOVER=''.join(stato['pop']), AGG=fdl(C.aggiornato),
+        NAV=nav_html(pagina.get('genitore') or pagina['id']), BODY=layout, POPOVER=''.join(stato['pop']), AGG=fdl(C.aggiornato),
         AGGISO=C.aggiornato.isoformat(), PAGINA=pagina['id'], CONTATTI=contatti, PASSA=passa(pagina),
         GC=esc(C.sito['goatcounter']), SPENTO='1' if C.sondaggi_spenti else '0', SPEGNIMENTO=C.spegnimento.isoformat(),
         REDIRECT=leggi(os.path.join(SRC, 'modelli', 'vecchi-link.js')).strip() if home else '',

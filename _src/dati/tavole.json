@@ -1,0 +1,75 @@
+{
+ "parcheggi": {
+  "titolo": "Auto, parcheggi e ZTL",
+  "occhiello": "Chi propone cosa",
+  "colonne": [
+   "Sosta e tariffe",
+   "ZTL, bici e strade senza auto",
+   "Traffico e bus"
+  ],
+  "righe": [
+   {
+    "nome": "Bottone",
+    "ruolo": "Lista di centro",
+    "breve": "Stop alla tariffa Vulcano, più posti dove possibile. Rivedere la ZTL; bici libere nei feriali, a mano nelle ore affollate e nei festivi.",
+    "celle": [
+     "Stop alla tariffa Vulcano, agevolazioni per residenti e categorie fragili, più posti auto dove possibile. Sui social anche la sosta serale gratuita. [[bottonesindacocomo.it/programma-sintetico|Dcs0nOnjIPd]]",
+     "Rivedere l'ultima delibera su ZTL e area pedonale. In centro bici libere nei feriali, a mano nelle ore più affollate e nei festivi. [[bottonesindacocomo.it/programma-sintetico]]",
+     "Interventi su via Gramsci e viale Geno, soluzioni per Ponte Chiasso e Tavernola, fermate dei bus più protette e accessibili. [[bottonesindacocomo.it/programma-sintetico]]"
+    ]
+   },
+   {
+    "nome": "Cecconi",
+    "ruolo": "Civica Inséma",
+    "breve": "Bus gratis per due anni ai residenti under 30 e over 65. Su sosta e ZTL nessuna posizione trovata finora: il programma rimanda la mobilità.",
+    "celle": [
+     "Nessuna posizione trovata finora. Il programma, presentato come bozza in aggiornamento, dice che la mobilità è tra i temi ancora da aggiungere. [[insemacomo.it/programma]]",
+     "Nessuna posizione trovata finora.",
+     "Due anni di mezzi pubblici gratuiti per i residenti under 30 e over 65. [[insemacomo.it/programma]]"
+    ]
+   },
+   {
+    "nome": "Clark",
+    "ruolo": "Civica Como, E' tutti noi",
+    "breve": "Sosta oraria scontata per i residenti, parcheggi in ghiaia, navetta attorno alle mura. Un piano per la mobilità e uno per le bici.",
+    "celle": [
+     "Tariffa oraria agevolata per i residenti in tutti i parcheggi comunali a pagamento; parcheggi in ghiaia a basso costo, per esempio alla Ticosa dopo la bonifica o alla stazione di Albate. [[adamsindacocomo]]",
+     "Un piano per le bici (BiciPlan) e una ZTL per i bus turistici, con tariffa d'accesso. [[adamsindacocomo]]",
+     "Il primo piano della mobilità di Como (((PUMS))), con priorità ai punti dove si forma la coda; una navetta attorno alla città murata e una verso Camerlata. [[adamsindacocomo]]"
+    ]
+   },
+   {
+    "nome": "Cosenza",
+    "ruolo": "Centrosinistra",
+    "breve": "Nel 2025: più autosili, viale Lecco e viale Varese liberi dalle auto. A dicembre 2026: nessun autosilo alla Corridoni.",
+    "celle": [
+     "Più autosili per togliere le auto dalla strada: «almeno un autosilo ogni tre o quattro anni» (luglio 2025). Nessun autosilo al posto della scuola Corridoni (dicembre 2026). [[via-i-posti-blu|corridoni-di-como-il-23-febbraio]]",
+     "Viale Lecco e viale Varese liberi dalle auto (luglio 2025). Zona a traffico limitato attorno allo stadio e viale Puecher senza auto (maggio 2024). [[via-i-posti-blu|zona-stadio-il-pd]]",
+     "Ripensare il nodo di Sant'Agostino, per esempio spostando il capolinea dei bus (luglio 2025). [[via-i-posti-blu]]"
+    ]
+   },
+   {
+    "nome": "Rapinese",
+    "ruolo": "Sindaco uscente",
+    "breve": "Da sindaco: tariffa Vulcano a 3 € l'ora, 1.312 posti per residenti dal 2027, bici a mano in circa 30 vie da giugno. In progetto l'autosilo alla Corridoni.",
+    "celle": [
+     "Decisioni prese: tariffa Vulcano a 3 € l'ora, anche di notte; altri 120 posti gratuiti a pagamento e posti per residenti da 1.167 a 1.312, dal 1° gennaio 2027. In progetto un autosilo alla Corridoni e circa mille posti alla Ticosa. [[tariffa-vulcano|parcheggi-pagamento-pd|posti-auto-per-i-residenti|scuola-da-abbattere|vola-a-36]]",
+     "Bici a mano in circa 30 vie del centro e consegne solo dalle 6 alle 11: le regole sono approvate e scattano con i nuovi cartelli, a giugno 2027. [[divieto-bici|stop-alle-bici|nuova-ztl-negozianti]]",
+     "Rivendica il sostegno al nuovo bus serale a chiamata, attivo nel fine settimana. [[110-asf-flex-urbano]]"
+    ]
+   },
+   {
+    "nome": "Centrodestra",
+    "ruolo": "Candidato non ancora indicato",
+    "attesa": true,
+    "breve": "Fratelli d'Italia: rivedere la politica della sosta «a partire dalle tariffe Vulcano» (ottobre 2026).",
+    "celle": [
+     "Fratelli d'Italia promette di intervenire sulla sosta «a partire dalle tariffe Vulcano» (ottobre 2026). [[non-sono-un-bancomat]]",
+     "Sergio Gaddi, consigliere regionale di Forza Italia, è contrario al divieto per le bici in centro (agosto 2026). [[como-e-la-nuova-ztl]]",
+     "Nessuna posizione comune trovata finora."
+    ]
+   }
+  ],
+  "aggiornata": "2026-12-29"
+ }
+}

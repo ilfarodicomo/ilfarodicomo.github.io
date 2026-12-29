@@ -52,6 +52,22 @@
    "priority": "0.8"
   },
   {
+   "id": "parcheggi",
+   "genitore": "temi",
+   "percorso": "/temi/parcheggi/",
+   "file": "temi/parcheggi/index.html",
+   "testo": "parcheggi.html",
+   "menu": "Auto e parcheggi",
+   "h1": "Auto, parcheggi e ZTL: chi propone cosa",
+   "sottotitolo": "Le posizioni dei candidati sindaco una accanto all'altra, in ordine alfabetico, con le fonti.",
+   "title": "Auto, parcheggi e ZTL: cosa propongono i candidati · Como 2027",
+   "description": "Sosta, tariffa Vulcano, ZTL, bici e bus: cosa propone ogni candidato sindaco di Como 2027, in ordine alfabetico e con la fonte di ogni posizione.",
+   "og_title": "Como 2027 · Auto, parcheggi e ZTL: chi propone cosa",
+   "og_immagine": "/temi/parcheggi/anteprima.png",
+   "changefreq": "weekly",
+   "priority": "0.8"
+  },
+  {
    "id": "conti",
    "percorso": "/conti/",
    "file": "conti/index.html",
