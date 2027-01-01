@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29",
+ "aggiornato": "2027-01-01",
  "data_voto": "",
  "telegram": "",
  "contatto": "",
@@ -45,6 +45,86 @@
  ],
  "novita": [
   {
+   "data": "2027-01-01",
+   "tema": "candidati",
+   "candidato": "rapinese",
+   "titolo": "Rapinese, a Capodanno il video-bilancio del mandato",
+   "testo": "Nella rubrica RapiNews24 il sindaco, in corsa per un secondo mandato, difende il piano di razionalizzazione delle scuole ed elenca i risultati della giunta, dalla piscina Sinigaglia ai parcheggi. Su Ticosa e Muggiò dichiara di voler portare tutto a termine.",
+   "fonte": "https://www.laprovinciadicomo.it/stories/premium/como-citta/elezioni-como-2027-cosenza-rapinese-o_4025237_11/",
+   "fonte_nome": "La Provincia di Como",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "ZTL, in vigore le nuove regole per consegne e permessi",
+   "testo": "Dal 1° gennaio le merci si consegnano ai negozi dalle 6 alle 11; a domicilio anche dalle 19 alle 22. Il pass giornaliero costa 3 euro. Decaduti i vecchi permessi, tranne quelli legati al contrassegno disabili. Il divieto per le bici scatterà con i cartelli, attesi entro giugno.",
+   "fonte": "https://www.quicomo.it/attualita/nuova-ztl-como-2027-costi-permessi-lavoratori-consegne.html",
+   "fonte_nome": "QuiComo",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Bike sharing, i Giovani Democratici ne chiedono il ritorno",
+   "testo": "Il servizio è fermo da agosto, quando la concessione non è stata rinnovata. I Giovani Democratici, che sostengono Cosenza, lo vogliono con bici anche elettriche e postazioni nei quartieri. Chiedono alla giunta di ripensare il divieto per le bici in una trentina di vie del centro.",
+   "fonte": "https://comozero.it/attualita/a-como-deve-tornare-il-bike-sharing-e-no-alle-vie-blindate-per-le-bici-le-nostre-proposte/",
+   "fonte_nome": "ComoZero",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "candidati",
+   "candidato": "",
+   "titolo": "Data del voto: si parla del 23 o del 30 maggio",
+   "testo": "Secondo La Provincia le ipotesi per votare insieme alle politiche sono domenica 23 o domenica 30 maggio. La conferma è ancora attesa e dipende dalle scelte del governo. Con Como andranno al voto anche Milano, Monza, Varese e Lodi.",
+   "fonte": "https://www.laprovinciadicomo.it/stories/premium/como-citta/elezioni-como-2027-cosenza-rapinese-o_4025237_11/",
+   "fonte_nome": "La Provincia di Como",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Faro Voltiano, affidata la progettazione dei lavori",
+   "testo": "Il Comune ha affidato progettazione e direzione dei lavori a un gruppo guidato da una società di Tirano, per circa 85mila euro. L'intervento vale 450mila euro e riguarda scala interna, ringhiera e pareti. Il collaudo è previsto a luglio 2027, anno del bicentenario della morte di Volta.",
+   "fonte": "https://www.espansionetv.it/2026/12/31/faro-voltiano-450mila-euro-di-lavori-il-comune-affida-la-progettazione-collaudo-atteso-per-luglio-2027/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "cultura",
+   "candidato": "",
+   "titolo": "Piscina Sinigaglia a Como Nuoto e Como 1907",
+   "testo": "Il raggruppamento tra Como Nuoto e Como 1907 ha vinto la gara per la gestione, con un canone di 78mila euro l'anno su una base di 10mila. Subentra a Csu il 1° febbraio 2027 per due anni, rinnovabili di uno. Manca ancora la firma del contratto.",
+   "fonte": "https://comozero.it/attualita/la-piscina-sinigaglia-va-allalleanza-como-nuoto-como-1907-canone-annuo-da-78mila-euro/",
+   "fonte_nome": "ComoZero",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Strade sicure, i militari a Como passano da 32 a 50",
+   "testo": "Lo annuncia il sottosegretario all'Interno Nicola Molteni (Lega): i 18 militari in più serviranno a vigilare su luoghi sensibili, stazioni e piazze. La distribuzione sul territorio sarà decisa nel comitato provinciale per la sicurezza.",
+   "fonte": "https://comozero.it/attualita/operazione-strade-sicure-a-como-50-militari/",
+   "fonte_nome": "ComoZero",
+   "agg": "2027-01-01"
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "edifici",
+   "candidato": "",
+   "titolo": "Ex Combattenti di via Balestra: 520mila euro per il giardino",
+   "testo": "La giunta ha approvato il piano di fattibilità per l'area accanto a Palazzo Lucini, chiusa dall'aprile 2024. L'ex bocciofila sarà demolita per fare posto a uno spazio per eventi, a un'area per la caffetteria e a nuovo verde. Lavori dalla primavera 2027, per circa quattro mesi.",
+   "fonte": "https://www.espansionetv.it/2026/12/30/area-ex-combattenti-di-via-balestra-nulla-osta-al-progetto-di-riqualificazione/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2027-01-01"
+  },
+  {
    "data": "2026-12-29",
    "tema": "candidati",
    "candidato": "cosenza",
@@ -73,6 +153,16 @@
    "fonte": "https://comozero.it/attualita/il-calco-como-partecipa-alla-raccolta-fondi-per-la-riapertura-del-gloria/",
    "fonte_nome": "ComoZero",
    "agg": "2026-12-29"
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "mobilita",
+   "candidato": "",
+   "titolo": "Polizia locale, nuovo concorso per 12 agenti",
+   "testo": "Il Comune cerca 12 agenti a tempo indeterminato; le domande si presentano entro le 12 dell'8 gennaio. Nel concorso precedente, per tre posti, nessuno dei 51 candidati presenti aveva superato la prova scritta.",
+   "fonte": "https://www.espansionetv.it/2026/12/29/como-nuovo-concorso-per-la-polizia-locale-nel-bando-precedenti-tutti-i-candidati-bocciati-alla-prova-scritta/",
+   "fonte_nome": "EspansioneTv",
+   "agg": "2027-01-01"
   },
   {
    "data": "2026-12-28",
@@ -129,7 +219,7 @@
    "tema": "mobilita",
    "candidato": "rapinese",
    "titolo": "ZTL e bici in centro: i divieti scattano a giugno 2027",
-   "testo": "La giunta ha approvato il 23 dicembre il progetto dei nuovi cartelli in centro: 62mila euro, posa da metà marzo. I divieti per le bici e i nuovi orari per le consegne, decisi in estate, entrano in vigore solo a segnaletica completata, a giugno.",
+   "testo": "La giunta ha approvato il 23 dicembre il progetto dei nuovi cartelli in centro: 62mila euro, posa da metà marzo. I divieti per le bici, decisi in estate, entrano in vigore solo a segnaletica completata, a giugno.",
    "fonte": "https://www.espansionetv.it/2026/12/26/stop-alle-bici-e-stretta-sulle-consegne-62mila-euro-e-sei-mesi-per-i-cartelli/",
    "fonte_nome": "EspansioneTv",
    "agg": "2026-12-27"
